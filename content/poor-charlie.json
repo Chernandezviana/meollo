@@ -1,0 +1,670 @@
+{
+  "id": "poor-charlie",
+  "titulo": "Poor Charlie's Almanack",
+  "autor": "Charlie Munger (ed. Peter Kaufman)",
+  "subtitulo": "El ingenio y la sabiduría de Charlie Munger",
+  "tema": "un entramado de modelos mentales de muchas disciplinas",
+  "marca": {
+    "motivoId": "lattice",
+    "paleta": {
+      "fondo": "#EDEAE0",
+      "tinta": "#201E19",
+      "primario": "#26405C",
+      "secundario": "#8A8576",
+      "foco": "#A8863C",
+      "tenue": "#8A8576"
+    },
+    "tipografiaDisplay": "serif clásico de aire de almanaque antiguo",
+    "tipografiaLectura": "serif humanista para lectura larga",
+    "fondoLectura": "marfil frío, tono de papel antiguo sin calidez excesiva",
+    "motivo": "un entramado (latticework) de líneas cruzadas: los modelos mentales que se sostienen entre sí",
+    "notaDireccion": "Sabiduría de viejo almanaque, entramado de modelos. Navy y oro sobre marfil frío. Distinto del crema cálido de marca genérica."
+  },
+  "capitulos": [
+    {
+      "id": "cap-01",
+      "numero": 1,
+      "titulo": "El entramado de modelos mentales",
+      "tesis": "El conocimiento útil no son datos sueltos, sino una red de modelos tomados de muchas disciplinas que se sostienen entre sí. Quien solo domina una herramienta acaba deformando cada problema para que encaje en ella.",
+      "tarjetas": [
+        {
+          "id": "cap-01-t01",
+          "texto": "Munger no acumula datos sueltos: los cuelga de una estructura. Imagina un entramado de líneas que se cruzan y se sostienen unas a otras. Cada línea es un modelo mental venido de una disciplina distinta, y cada uno explica una parte del mundo. Cuando aparece un hecho nuevo, lo colocas en esa rejilla y ves al instante con qué encaja y qué contradice. Sin la rejilla, la información se olvida, porque no tiene de dónde colgar ni con qué conectarse.",
+          "casoId": "lattice"
+        },
+        {
+          "id": "cap-01-t02",
+          "texto": "La clave está en cruzar disciplinas. Los grandes problemas no respetan las fronteras entre física, biología, economía o psicología. Si solo estudias tu campo, te pierdes las causas que vienen de fuera. Munger insiste en robar sin complejos las mejores ideas de cada área: la masa crítica de la física, la selección de la biología, los incentivos de la economía, los sesgos de la psicología. Combinadas, esas ideas se refuerzan y explican fenómenos que ninguna sola alcanzaría a describir."
+        },
+        {
+          "id": "cap-01-t03",
+          "texto": "Hay un peligro clásico: para quien solo tiene un martillo, todo problema parece un clavo. El especialista que domina una sola herramienta la aplica a todo, incluso donde no sirve, porque es lo único que sabe usar. Así fuerza la realidad para que encaje en su modelo favorito. El remedio no es tener más datos, sino tener más herramientas: varios modelos de varias disciplinas para elegir el adecuado según el problema, en vez de repetir siempre el mismo golpe."
+        },
+        {
+          "id": "cap-01-t04",
+          "texto": "No hace falta dominar cada disciplina entera. Munger propone quedarse con las grandes ideas de cada una, las que hacen el trabajo pesado, y aprenderlas tan bien que se vuelvan automáticas. Son relativamente pocas: quizá ochenta o cien modelos verdaderamente potentes cargan con la mayor parte del peso. El resto es detalle. Aprender esas pocas ideas fundamentales, y saber cuándo aplicarlas, rinde mucho más que memorizar mil hechos aislados que nunca llegas a conectar entre sí."
+        },
+        {
+          "id": "cap-01-t05",
+          "texto": "Tener muchos modelos no significa opinar de todo. Cada persona conoce a fondo un terreno limitado, y fuera de él su juicio vale poco. Munger llama a eso el círculo de competencia: la zona donde de verdad entiendes lo que ocurre. La disciplina no está en agrandar el círculo a la fuerza, sino en conocer su borde con honestidad y no cruzarlo. Actuar dentro del círculo y abstenerse fuera evita la mayoría de los errores graves.",
+          "casoId": "circulo-competencia"
+        },
+        {
+          "id": "cap-01-t06",
+          "texto": "Los modelos sirven de percha para la memoria. Un hecho suelto se evapora; un hecho enganchado a un principio se queda. Cuando entiendes por qué algo funciona, no necesitas memorizarlo: lo reconstruyes desde el modelo. Por eso Munger desconfía de quien recita datos sin entender las causas. La comprensión comprime: reemplaza cientos de casos por una idea que los genera a todos. Así el entramado no solo explica el mundo, también aligera lo que tienes que recordar."
+        },
+        {
+          "id": "cap-01-t07",
+          "texto": "Cuando varios modelos apuntan en la misma dirección, la conclusión se refuerza. Si la física, la economía y la psicología coinciden en que una decisión es mala, la señal es fuerte. Y si se contradicen, ahí hay algo que no entiendes todavía y conviene detenerse. Munger usa el entramado como un sistema de comprobación cruzada: no confía en un solo ángulo, busca que varias disciplinas independientes confirmen o refuten la misma idea antes de comprometerse con ella."
+        },
+        {
+          "id": "cap-01-t08",
+          "texto": "Construir el entramado es trabajo de toda la vida y no se delega. No basta con leer un resumen: hay que entender cada gran idea hasta poder explicarla y usarla bajo presión. Munger dedicó décadas a leer biografías, ciencia e historia con este fin. La recompensa es que, con los años, los modelos empiezan a hablar entre sí solos, y ante un problema nuevo la mente ofrece varias explicaciones en lugar de una sola respuesta ensayada."
+        }
+      ],
+      "casos": [
+        {
+          "id": "lattice",
+          "titulo": "El entramado de modelos mentales",
+          "entradilla": "Por qué Munger construye una rejilla de ideas de muchas disciplinas en vez de coleccionar datos.",
+          "cuerpo": "La idea central de Munger es que el mundo no está organizado por materias académicas. Los problemas reales mezclan física, biología, economía, psicología e historia al mismo tiempo. Por eso propone construir lo que llama un entramado o latticework: una estructura mental donde las grandes ideas de cada disciplina se cruzan y se sostienen unas a otras, como las líneas de una celosía.\n\nEl mecanismo es sencillo. Cada disciplina aporta unos pocos modelos verdaderamente potentes. De la ingeniería, los sistemas de respaldo y los puntos de ruptura. De la biología, la selección y la adaptación. De la economía, la oferta, la demanda y los incentivos. De la psicología, los sesgos que deforman el juicio. Aprendidos a fondo, esos modelos dejan de ser conocimiento inerte y se vuelven herramientas que la mente ofrece sola ante un problema nuevo.\n\nLa ventaja práctica es doble. Primero, la comprensión: cuando varios modelos apuntan a la misma conclusión, la confianza es alta; cuando se contradicen, has encontrado algo que aún no entiendes. Segundo, la memoria: un hecho suelto se olvida, pero un hecho colgado de un principio se queda, porque tiene de dónde sostenerse.\n\nEl reverso es el hombre con un martillo, que solo posee una herramienta y deforma cada situación para poder golpearla. El especialista que domina un único modelo lo aplica incluso donde no sirve. El entramado es el antídoto: tener suficientes herramientas para elegir la adecuada según el caso, en lugar de repetir siempre el mismo golpe. Construirlo lleva décadas de lectura curiosa y no se puede delegar."
+        },
+        {
+          "id": "circulo-competencia",
+          "titulo": "El círculo de competencia",
+          "entradilla": "Saber dónde termina lo que de verdad entiendes es más útil que fingir que lo entiendes todo.",
+          "cuerpo": "El círculo de competencia describe la zona en la que una persona conoce de verdad cómo funcionan las cosas. Dentro de ese círculo su juicio es fiable; fuera de él, por mucha inteligencia que tenga, opina a ciegas. Munger sostiene que lo importante no es el tamaño del círculo, sino conocer con honestidad dónde está su borde.\n\nEl mecanismo protege contra el error más caro: creer que sabes cuando no sabes. La mayoría de las ruinas no vienen de no entender el propio terreno, sino de aventurarse con confianza en un terreno ajeno. Un experto en una industria pierde dinero al invertir en otra que no comprende, seducido por la moda o por el éxito de otros. El remedio es tener una casilla mental de demasiado difícil: si un problema cae fuera del círculo, se descarta sin culpa, en lugar de forzar una opinión.\n\nEsto exige una honestidad incómoda. Es tentador estirar el círculo para no parecer limitado, sobre todo cuando alrededor todos ganan dinero con algo que no entiendes. Munger prefiere renunciar a esas oportunidades antes que actuar sin criterio. Renunciar no cuesta nada; equivocarse fuera de tu terreno puede costarlo todo.\n\nEl círculo también puede crecer, pero despacio y con trabajo real: estudiando a fondo un campo hasta dominar sus causas, no leyendo titulares. La combinación ideal es un círculo bien delimitado y la paciencia de esperar dentro de él las pocas ocasiones en que de verdad entiendes lo que está en juego. Ahí es donde conviene actuar con decisión; en todo lo demás, abstenerse."
+        }
+      ],
+      "examen": {
+        "preguntas": [
+          {
+            "q": "¿Cómo organiza Munger el conocimiento útil?",
+            "opciones": [
+              "Como una lista ordenada de datos memorizados",
+              "Como un entramado de modelos mentales de varias disciplinas que se sostienen entre sí",
+              "Especializándose a fondo en una sola disciplina",
+              "Descartando la teoría y confiando solo en la experiencia"
+            ],
+            "correcta": 1,
+            "porque": "Munger cuelga cada hecho de una rejilla de modelos de distintas disciplinas para que se sostenga y se conecte."
+          },
+          {
+            "q": "Según el capítulo, ¿cuál es el remedio para el peligro del hombre con un martillo?",
+            "opciones": [
+              "Conseguir más datos sobre el problema",
+              "Aplicar con más fuerza el modelo que uno ya domina",
+              "Especializarse todavía más en una única herramienta",
+              "Tener varios modelos de varias disciplinas para elegir el adecuado"
+            ],
+            "correcta": 3,
+            "porque": "El capítulo dice que el remedio no es más datos, sino más herramientas mentales entre las que elegir."
+          },
+          {
+            "q": "¿En qué consiste la disciplina del círculo de competencia?",
+            "opciones": [
+              "Conocer con honestidad su borde y no cruzarlo",
+              "Agrandar el círculo a la fuerza todo lo posible",
+              "Opinar de todo con seguridad",
+              "Evitar por completo actuar en cualquier terreno"
+            ],
+            "correcta": 0,
+            "porque": "Munger dice que lo importante no es el tamaño del círculo, sino conocer su borde y abstenerse fuera de él."
+          },
+          {
+            "q": "¿Qué plantea Munger sobre la cantidad de modelos necesarios?",
+            "opciones": [
+              "Hay que dominar por completo cada disciplina",
+              "Basta con memorizar mil hechos aislados",
+              "Unos ochenta o cien modelos potentes cargan con la mayor parte del peso",
+              "Un solo modelo bien elegido explica todo el mundo"
+            ],
+            "correcta": 2,
+            "porque": "Munger sostiene que unos ochenta o cien modelos verdaderamente potentes, bien aprendidos, hacen el trabajo pesado."
+          }
+        ],
+        "reflexion": "Con tus palabras, explica por qué a Munger le sirve más un entramado de modelos de varias disciplinas que una simple colección de datos sueltos."
+      }
+    },
+    {
+      "id": "cap-02",
+      "numero": 2,
+      "titulo": "La sabiduría mundana elemental",
+      "tesis": "Las grandes ideas de las disciplinas básicas, bien entendidas, resuelven la mayoría de los problemas prácticos de la vida y de los negocios. No hace falta ser un genio: basta con evitar errores tontos de forma constante.",
+      "tarjetas": [
+        {
+          "id": "cap-02-t01",
+          "texto": "Munger llama sabiduría mundana elemental al conjunto de ideas básicas de las disciplinas fundamentales que cualquier persona sensata debería dominar. No es filosofía elevada ni conocimiento esotérico: son los principios que de verdad hacen funcionar el mundo. Matemáticas simples, economía, algo de física y biología, y sobre todo psicología. Bien aprendidas y combinadas, esas nociones resuelven la mayor parte de los problemas prácticos. El fracaso de mucha gente inteligente viene de no manejar bien estos rudimentos, no de ignorar cosas complicadas.",
+          "casoId": "sabiduria-mundana"
+        },
+        {
+          "id": "cap-02-t02",
+          "texto": "El interés compuesto es, para Munger, uno de los modelos más importantes que existen. No solo se aplica al dinero: el conocimiento, la reputación y las relaciones también se acumulan y se multiplican con el tiempo. La consecuencia práctica es doble. Primero, empieza pronto, porque el tiempo hace casi todo el trabajo. Segundo, no interrumpas la acumulación sin una razón enorme, porque romper la cadena sacrifica todo lo que habría venido después. La paciencia deja de ser una virtud abstracta y se vuelve aritmética."
+        },
+        {
+          "id": "cap-02-t03",
+          "texto": "Hay que saber leer probabilidades sin necesidad de fórmulas complejas. Munger recomienda el pensamiento del apostador prudente: pesar la probabilidad de acertar contra lo que ganas o pierdes si aciertas o fallas. La mayoría de las oportunidades no valen la pena; unas pocas son claramente favorables. La disciplina consiste en pasar la mayor parte del tiempo sin apostar y cargar fuerte solo cuando las probabilidades están a tu favor con un margen amplio. Actuar por actuar es el error más común."
+        },
+        {
+          "id": "cap-02-t04",
+          "texto": "De la economía y la biología toma la idea de las ventajas de escala y de los ecosistemas competitivos. Algunas empresas se fortalecen al crecer; otras se vuelven lentas y burocráticas. Ciertos mercados se parecen a nichos ecológicos donde solo sobreviven unos pocos. Entender estas dinámicas ayuda a distinguir un buen negocio de uno mediocre disfrazado. Munger prefiere un negocio excelente comprado a precio razonable antes que uno mediocre comprado barato: la calidad del sistema pesa más que el descuento."
+        },
+        {
+          "id": "cap-02-t05",
+          "texto": "La psicología es, para Munger, la disciplina que más gente ignora y más falta le hace. Los errores de juicio no son aleatorios: siguen patrones predecibles, como la tendencia a imitar a los demás o a dejarse arrastrar por los incentivos. Quien no estudia estos patrones los sufre sin darse cuenta. Por eso la incluye entre los pilares de la sabiduría mundana: sin ella, el resto de modelos se aplican con una mente que se engaña a sí misma sin advertirlo."
+        },
+        {
+          "id": "cap-02-t06",
+          "texto": "El fenómeno más potente, y el más peligroso, aparece cuando varias fuerzas actúan a la vez en la misma dirección. Munger lo llama el efecto Lollapalooza. Un solo sesgo o un solo incentivo produce un empujón moderado; tres o cuatro combinados producen resultados extremos, buenos o catastróficos. Las subastas, las estafas piramidales o las burbujas funcionan así. Entender que las causas se suman y a veces se multiplican, en vez de aparecer de una en una, explica los desenlaces desproporcionados.",
+          "casoId": "efecto-lollapalooza"
+        },
+        {
+          "id": "cap-02-t07",
+          "texto": "La sabiduría mundana también es una actitud moral hacia el conocimiento. Munger considera casi una obligación entender las grandes ideas que la humanidad ya descubrió, porque están disponibles y son gratis. No aprovecharlas, teniendo la capacidad, es una forma de negligencia. No pide originalidad: pide tomar lo mejor que otros ya pensaron y usarlo bien. La persona culta no es la que más sabe de un tema, sino la que maneja con soltura los pocos principios que de verdad importan."
+        },
+        {
+          "id": "cap-02-t08",
+          "texto": "Todo esto solo sirve si se practica hasta volverse un hábito. Los modelos deben estar tan disponibles en la mente que aparezcan solos ante un problema, sin tener que buscarlos. Eso exige aplicarlos una y otra vez a casos reales, revisar los propios errores y ajustar. Munger describe su método como una rutina de toda la vida: leer, observar, comprobar y corregir. La sabiduría mundana no se hereda ni se compra; se construye con repetición paciente y honestidad con uno mismo."
+        }
+      ],
+      "casos": [
+        {
+          "id": "sabiduria-mundana",
+          "titulo": "La sabiduría mundana elemental",
+          "entradilla": "Las pocas ideas básicas que, bien dominadas, cargan con casi todo el peso de las decisiones sensatas.",
+          "cuerpo": "Munger usa la expresión sabiduría mundana elemental para referirse a las ideas fundamentales de las disciplinas básicas que toda persona instruida debería manejar con soltura. No habla de conocimiento raro ni de talento excepcional, sino de rudimentos: aritmética y probabilidad, algo de física y de ingeniería, los principios de la economía y la biología, y sobre todo la psicología de por qué la gente se equivoca. Su tesis es que la mayoría de los problemas prácticos se resuelven con este puñado de herramientas, y que gran parte de los fracasos vienen de no dominarlas.\n\nEl mecanismo es la combinación. Cada disciplina aporta unos pocos modelos potentes, y su valor real aparece cuando se aplican juntos al mismo problema. El interés compuesto explica por qué empezar pronto y no interrumpir importa tanto. La probabilidad enseña a apostar solo cuando las cifras favorecen con margen. La economía revela qué negocios se fortalecen al crecer. La psicología advierte de los sesgos que corrompen el juicio mientras uno decide.\n\nUn ejemplo típico es la decisión de inversión: exige estimar probabilidades, entender las ventajas competitivas de un negocio, respetar el interés compuesto y, al mismo tiempo, protegerse de los propios sesgos. Ninguna disciplina basta por separado; el resultado sensato surge de cruzarlas.\n\nPara Munger hay incluso un deber moral en esto. Estas grandes ideas ya fueron descubiertas, están disponibles y son gratuitas. Quien tiene capacidad para aprenderlas y no lo hace comete una especie de negligencia intelectual. No pide originalidad, sino aprovechar lo mejor que otros ya pensaron. La persona verdaderamente culta no es la que acumula datos, sino la que maneja con fluidez los pocos principios que de verdad deciden los resultados."
+        },
+        {
+          "id": "efecto-lollapalooza",
+          "titulo": "El efecto Lollapalooza",
+          "entradilla": "Cuando varias fuerzas psicológicas empujan a la vez en la misma dirección, el resultado se dispara.",
+          "cuerpo": "El efecto Lollapalooza es el nombre que Munger da a lo que ocurre cuando varias causas o sesgos actúan al mismo tiempo y en el mismo sentido. Su punto es que las fuerzas psicológicas rara vez se presentan de una en una. Cuando se acumulan, no se suman de forma lineal: se refuerzan entre sí y producen desenlaces extremos, muy por encima de lo que cualquiera provocaría por separado.\n\nEl mecanismo es la confluencia. Un solo incentivo mueve algo; un incentivo más la presión del grupo, más el compromiso previo, más la escasez aparente, más la autoridad de quien lo propone, producen un empujón desproporcionado. Cada factor amplifica a los demás, y por eso los resultados parecen inexplicables si se analiza una sola causa.\n\nMunger usa ejemplos muy concretos. La fiesta de Tupperware combina reciprocidad (te han invitado y agasajado), prueba social (todas compran) y compromiso (has participado en juegos): esa mezcla vende plástico a precios altos. La subasta a viva voz junta la competencia visible, el miedo a perder, el compromiso de haber pujado y la prueba social de ver a otros pujar, y así la gente paga de más. Las estafas piramidales y las burbujas funcionan igual: varios sesgos alineados arrastran incluso a personas inteligentes.\n\nEl efecto también puede ser benéfico. Munger cita Alcohólicos Anónimos: su eficacia inusual viene de sumar a la vez varias fuerzas psicológicas favorables (prueba social del grupo, compromiso público, autoridad del padrino, negación desmontada). Cuando muchas palancas empujan hacia el bien, el resultado también se dispara.\n\nLa lección es doble. Para entender un fenómeno extremo, busca todas las fuerzas que actúan, no solo la más visible. Y para protegerte, desconfía precisamente de las situaciones donde demasiados factores empujan a la misma decisión con demasiada facilidad: ahí la mente deja de razonar y solo sigue la corriente."
+        }
+      ],
+      "examen": {
+        "preguntas": [
+          {
+            "q": "¿Qué es la sabiduría mundana elemental para Munger?",
+            "opciones": [
+              "Filosofía elevada y conocimiento esotérico",
+              "Las ideas básicas de las disciplinas fundamentales que resuelven la mayoría de los problemas prácticos",
+              "Un secreto reservado a los genios",
+              "La acumulación de mil datos especializados"
+            ],
+            "correcta": 1,
+            "porque": "Son los principios básicos de las disciplinas fundamentales que, bien combinados, resuelven casi todo lo práctico."
+          },
+          {
+            "q": "¿Qué consecuencia práctica saca Munger del interés compuesto?",
+            "opciones": [
+              "Empezar pronto y no interrumpir la acumulación sin una razón enorme",
+              "Buscar atajos para multiplicar rápido",
+              "Interrumpir la cadena cada vez que convenga",
+              "Aplicarlo solo al dinero y nunca al conocimiento"
+            ],
+            "correcta": 0,
+            "porque": "Como el tiempo hace casi todo el trabajo, Munger recomienda empezar pronto y no romper la acumulación."
+          },
+          {
+            "q": "Según el pensamiento del apostador prudente, ¿qué disciplina recomienda Munger?",
+            "opciones": [
+              "Apostar en cada oportunidad para no quedarse quieto",
+              "Confiar únicamente en fórmulas matemáticas complejas",
+              "Pasar la mayor parte del tiempo sin apostar y cargar fuerte solo cuando las probabilidades favorecen con margen amplio",
+              "Repartir siempre la misma cantidad en todas las apuestas"
+            ],
+            "correcta": 2,
+            "porque": "La mayoría de las oportunidades no valen la pena; hay que esperar y apostar fuerte solo cuando las probabilidades están claramente a favor."
+          },
+          {
+            "q": "¿Qué describe el efecto Lollapalooza?",
+            "opciones": [
+              "Un único sesgo que actúa de forma aislada",
+              "La tendencia a olvidar los datos sin una estructura",
+              "Un método para memorizar cifras",
+              "Lo que ocurre cuando varias fuerzas actúan a la vez en la misma dirección y producen resultados extremos"
+            ],
+            "correcta": 3,
+            "porque": "Munger llama efecto Lollapalooza a la confluencia de varias fuerzas que, combinadas, disparan resultados extremos."
+          }
+        ],
+        "reflexion": "Resume en tus palabras por qué Munger cree que dominar unas pocas ideas básicas y evitar errores tontos rinde más que perseguir conocimientos complicados."
+      }
+    },
+    {
+      "id": "cap-03",
+      "numero": 3,
+      "titulo": "Invertir siempre el problema",
+      "tesis": "Muchos problemas se resuelven mejor al revés: en lugar de preguntar cómo tener éxito, pregunta cómo fracasar sin remedio y evita hacer eso. Evitar la estupidez consistente rinde más que perseguir la brillantez.",
+      "tarjetas": [
+        {
+          "id": "cap-03-t01",
+          "texto": "Invierte, siempre invierte. Munger toma prestada del álgebra la idea de darle la vuelta al problema. Muchas cuestiones que resisten el ataque frontal se rinden cuando se plantean al revés. En vez de preguntar cómo lograr algo, pregunta qué lo haría imposible, y luego evita esas causas. En lugar de buscar la felicidad, estudia qué garantiza una vida miserable y no lo hagas. Pensar hacia atrás desde el desastre suele ser más claro y más seguro que pensar hacia delante desde el éxito.",
+          "casoId": "invertir"
+        },
+        {
+          "id": "cap-03-t02",
+          "texto": "El motivo es que evitar errores es más fácil que acertar. Las formas de arruinar algo son pocas y conocidas; las formas de triunfar son muchas, inciertas y dependen de la suerte. Si eliminas las causas seguras de fracaso, lo que queda tiende a ir bien casi solo. Munger resume su ambición con humildad deliberada: le basta con saber dónde va a morir para no ir nunca allí. No es derrotismo, es una estrategia de supervivencia."
+        },
+        {
+          "id": "cap-03-t03",
+          "texto": "En los negocios, invertir significa listar todo lo que hundiría a la empresa y protegerse de ello antes de soñar con crecer. Deuda excesiva, un cliente único, un fraude interno, perder la confianza del público. Blindar esos flancos vale más que cualquier plan brillante de expansión. Una compañía sólida no es la que tiene la mejor idea, sino la que ha eliminado las maneras conocidas de morir. Primero no perder; ganar viene después y con menos esfuerzo del que se cree."
+        },
+        {
+          "id": "cap-03-t04",
+          "texto": "En la vida personal, el método es igual de útil. Si quieres una buena reputación, pregunta qué la destruye: mentir, incumplir, traicionar la confianza. Si quieres un buen matrimonio, estudia qué lo arruina. Si quieres salud, mira qué la mina. Munger sostiene que gran parte de la sabiduría consiste en saber qué no hacer. La lista de conductas que garantizan el desastre es corta y bastante universal; evitarlas de forma constante ya te coloca por delante de la mayoría."
+        },
+        {
+          "id": "cap-03-t05",
+          "texto": "Munger admira a quienes construyen su éxito sobre no ser tontos de manera fiable, más que sobre destellos de genio. En una carrera larga, un error grave puede borrar años de aciertos. Por eso prefiere la constancia sin catástrofes a la brillantez intermitente con desastres. La ventaja se acumula no por dar golpes espectaculares, sino por evitar las pérdidas que obligan a empezar de cero. Sobrevivir intacto el tiempo suficiente es, en sí mismo, una forma de ganar.",
+          "casoId": "evitar-estupidez"
+        },
+        {
+          "id": "cap-03-t06",
+          "texto": "Invertir el problema también desnuda los incentivos ocultos. Ante una propuesta, en vez de preguntar por qué es buena, pregunta a quién beneficia y qué pasaría si sale mal. Ante un consejo, mira cómo cobra quien te lo da. Ante una previsión optimista, imagina el escenario que la haría estallar. Dar la vuelta a la pregunta obliga a mirar el lado que el entusiasmo esconde, y suele revelar riesgos que el análisis directo, siempre más complaciente, deja pasar."
+        },
+        {
+          "id": "cap-03-t07",
+          "texto": "La técnica sirve para depurar planes antes de ejecutarlos. Munger recomienda imaginar de antemano que el proyecto ya fracasó y preguntarse por qué. Ese ejercicio, hecho antes de arrancar, saca a la luz debilidades que el optimismo del comienzo suele tapar. Es más barato encontrar los fallos en la cabeza que en la realidad. Pensar el desastre por adelantado no atrae la mala suerte: la previene, porque permite corregir mientras todavía hay tiempo y margen."
+        },
+        {
+          "id": "cap-03-t08",
+          "texto": "Invertir no sustituye al pensamiento directo, lo complementa. Munger recomienda atacar cada problema por los dos lados: qué lo haría funcionar y qué lo haría fracasar. Cuando ambos análisis coinciden, la confianza crece; cuando chocan, hay algo que revisar. La mente humana prefiere de forma natural el camino optimista hacia delante, así que el esfuerzo consciente de pensar al revés corrige ese sesgo. Es una disciplina incómoda, pero es justamente por eso por lo que resulta tan valiosa."
+        }
+      ],
+      "casos": [
+        {
+          "id": "invertir",
+          "titulo": "Piensa siempre al revés",
+          "entradilla": "Darle la vuelta al problema: en vez de buscar el éxito, elimina las causas seguras del fracaso.",
+          "cuerpo": "Invertir el problema es uno de los hábitos mentales más característicos de Munger. La idea la toma del matemático alemán Carl Jacobi, que repetía a sus alumnos «invert, always invert» (invierte, siempre invierte). Es sencilla: muchos problemas que resisten el ataque directo se vuelven manejables si los planteas al revés. En lugar de preguntar cómo conseguir algo, preguntas qué lo haría imposible y luego te dedicas a evitarlo. En lugar de perseguir la felicidad, estudias qué garantiza una vida desdichada y no lo haces.\n\nEl mecanismo se apoya en una asimetría real. Las maneras de arruinar algo son pocas, conocidas y bastante universales; las maneras de triunfar son muchas, inciertas y dependen de factores fuera de tu control, incluida la suerte. Por eso eliminar las causas seguras de fracaso es más fiable que intentar diseñar el éxito paso a paso. Si quitas del camino los errores que hunden a la mayoría, lo que queda tiende a salir bien casi por sí solo.\n\nMunger lo aplica en todos los planos. En los negocios, empieza por listar todo lo que podría destruir la empresa (deuda excesiva, dependencia de un solo cliente, fraude, pérdida de confianza) y se protege de ello antes de pensar en crecer. En la vida personal, para lograr una buena reputación estudia lo que la destruye y evita hacerlo. Para depurar un plan, imagina que ya ha fracasado y se pregunta por qué, sacando a la luz debilidades que el optimismo del arranque suele ocultar.\n\nLa técnica no reemplaza al pensamiento directo; lo complementa. Atacar cada problema por los dos lados, hacia delante y hacia atrás, y comprobar si coinciden, ofrece una seguridad que ninguno de los dos alcanza por separado. Como la mente prefiere el camino optimista, invertir a conciencia corrige ese sesgo."
+        },
+        {
+          "id": "evitar-estupidez",
+          "titulo": "Evitar la estupidez, no buscar la genialidad",
+          "entradilla": "En una carrera larga, no cometer errores graves vence a los destellos de brillantez intermitente.",
+          "cuerpo": "Munger repite que su objetivo no es ser consistentemente brillante, sino simplemente no ser tonto de forma fiable. Puede sonar modesto, pero encierra una estrategia profunda. En cualquier actividad que se extiende en el tiempo (invertir, dirigir, vivir) un solo error grave puede borrar años de buenas decisiones. Por eso evitar la estupidez rinde más que perseguir la genialidad.\n\nEl razonamiento es matemático antes que moral. Los resultados se acumulan por interés compuesto, y el interés compuesto castiga con dureza las interrupciones. Una pérdida catastrófica no solo resta lo perdido: destruye todo el crecimiento futuro que habría venido de esa base. Quien evita las caídas grandes conserva intacta la máquina de acumular, y con el tiempo eso supera a quien alterna aciertos espectaculares con desastres.\n\nEl mecanismo práctico es la disciplina de la abstención. Munger prefiere pasar la mayor parte del tiempo sin actuar, esperando las pocas ocasiones claramente favorables, en lugar de forzar decisiones para sentirse productivo. Rechaza lo que no entiende, evita el apalancamiento que puede arruinarlo y desconfía de las oportunidades que exigen ignorar riesgos evidentes. No perder es la prioridad; ganar es la consecuencia.\n\nEsta actitud también reduce la dependencia de la suerte. Los golpes brillantes suelen requerir que muchas cosas salgan bien a la vez, algo que no se controla. Evitar los errores conocidos, en cambio, depende sobre todo de la propia conducta, que sí se controla. Por eso Munger dice, medio en broma, que le basta con saber dónde va a morir para no ir nunca allí. Sobrevivir intacto el tiempo suficiente, sin catástrofes que obliguen a empezar de cero, es en sí mismo una de las formas más seguras de ganar."
+        }
+      ],
+      "examen": {
+        "preguntas": [
+          {
+            "q": "¿En qué consiste 'invertir el problema'?",
+            "opciones": [
+              "Preguntar qué haría imposible algo y evitar esas causas, en vez de preguntar cómo lograrlo",
+              "Repetir el mismo plan hasta que funcione",
+              "Buscar directamente la fórmula del éxito",
+              "Ignorar los riesgos y confiar en el optimismo"
+            ],
+            "correcta": 0,
+            "porque": "Munger, siguiendo a Jacobi, plantea el problema al revés: identificar lo que lo haría fracasar y evitarlo."
+          },
+          {
+            "q": "¿Por qué prefiere Munger evitar la estupidez antes que buscar la genialidad?",
+            "opciones": [
+              "Porque la brillantez está prohibida en los negocios",
+              "Porque las formas de triunfar son pocas y seguras",
+              "Porque en una carrera larga un solo error grave puede borrar años de aciertos",
+              "Porque nunca conviene tomar decisiones"
+            ],
+            "correcta": 2,
+            "porque": "Un error catastrófico destruye el crecimiento acumulado, así que evitar desastres rinde más que los destellos de genio."
+          },
+          {
+            "q": "¿Por qué es más fiable eliminar causas de fracaso que diseñar el éxito?",
+            "opciones": [
+              "Porque el éxito nunca depende de la suerte",
+              "Porque las formas de arruinar algo son pocas y conocidas, y las de triunfar muchas e inciertas",
+              "Porque el fracaso es imposible de prever",
+              "Porque nadie ha fracasado nunca en los negocios"
+            ],
+            "correcta": 1,
+            "porque": "Existe una asimetría real: los modos de fracaso son pocos y universales; los de éxito, muchos e inciertos."
+          },
+          {
+            "q": "¿Qué ejercicio recomienda Munger para depurar un plan antes de ejecutarlo?",
+            "opciones": [
+              "Confiar en que el optimismo inicial resuelva los fallos",
+              "Esperar a que el proyecto fracase en la realidad para aprender",
+              "No revisar el plan para no atraer mala suerte",
+              "Imaginar de antemano que el proyecto ya fracasó y preguntarse por qué"
+            ],
+            "correcta": 3,
+            "porque": "Imaginar el fracaso por adelantado saca a la luz debilidades que el optimismo del comienzo suele tapar."
+          }
+        ],
+        "reflexion": "Explica con tus palabras cómo aplicarías la inversión a una meta personal: ¿qué garantizaría el fracaso y cómo lo evitarías?"
+      }
+    },
+    {
+      "id": "cap-04",
+      "numero": 4,
+      "titulo": "La psicología del juicio erróneo",
+      "tesis": "La mente humana funciona con atajos que fueron útiles en la evolución pero que producen errores predecibles. Conocer estas tendencias permite anticiparlas en los demás y, con más esfuerzo, corregirlas en uno mismo.",
+      "tarjetas": [
+        {
+          "id": "cap-04-t01",
+          "texto": "Munger reunió un catálogo de las tendencias psicológicas que llevan a juzgar mal. Su tesis es que estos errores no son aleatorios ni fruto de la estupidez: son atajos que el cerebro usa para decidir rápido, y que la mayoría de las veces funcionan, pero que en ciertas situaciones fallan de forma sistemática. Como son predecibles, se pueden estudiar. Quien los conoce anticipa el comportamiento ajeno, detecta cuándo lo están manipulando y aprende a desconfiar de sus propias conclusiones fáciles."
+        },
+        {
+          "id": "cap-04-t02",
+          "texto": "La fuerza que más subestima la gente son los incentivos. Munger sostiene que si quieres entender por qué alguien actúa así, mires cómo cobra. Las personas, incluso honestas, tienden a creer lo que les conviene creer y a hacer aquello por lo que se las premia. No hace falta suponer maldad: basta el interés. Por eso desconfía de los consejos de quien gana con ellos y diseña sistemas donde el incentivo apunte al comportamiento correcto, en vez de confiar en la buena voluntad.",
+          "casoId": "incentivos"
+        },
+        {
+          "id": "cap-04-t03",
+          "texto": "El ser humano siente la pérdida con mucha más fuerza que una ganancia del mismo tamaño. Esa aversión a perder deforma las decisiones: la gente se aferra a lo que va mal para no admitir el error, rechaza riesgos razonables y reacciona de forma desmedida ante lo que le quitan. También explica por qué defendemos con uñas y dientes lo que ya poseemos, aunque no lo hubiéramos comprado a ese precio. Reconocer este sesgo ayuda a soltar a tiempo lo que conviene soltar."
+        },
+        {
+          "id": "cap-04-t04",
+          "texto": "Ante la duda, la gente hace lo que hacen los demás. La prueba social fue útil cuando imitar al grupo salvaba la vida, pero hoy propaga modas, pánicos y burbujas. Cuanto mayor es la incertidumbre y más se parecen los otros a nosotros, más fuerte es el impulso de copiar. El problema es que la multitud puede estar equivocada a la vez. Munger recomienda desconfiar precisamente cuando todos coinciden sin pensar, porque esa unanimidad suele ser contagio, no juicio.",
+          "casoId": "prueba-social-compromiso"
+        },
+        {
+          "id": "cap-04-t05",
+          "texto": "Una vez que nos comprometemos con algo en público, tendemos a mantenernos coherentes con ello aunque aparezcan pruebas en contra. Esta tendencia al compromiso y la coherencia hace que la gente defienda decisiones ya tomadas en lugar de revisarlas. Por eso conviene evitar declaraciones rotundas prematuras: cada afirmación pública nos ata. Munger valora la capacidad de destruir las propias ideas cuando los hechos cambian, y considera un signo de madurez cambiar de opinión ante buenos argumentos, por incómodo que resulte."
+        },
+        {
+          "id": "cap-04-t06",
+          "texto": "Tendemos a creer y a obedecer a las figuras de autoridad, a veces más allá de lo razonable. Un uniforme, un título o un tono seguro bastan para que la gente suspenda su propio juicio. Fue útil para aprender de los mayores, pero hoy permite que un jefe equivocado arrastre a todo un equipo que ve el error y calla. Munger anima a cuestionar la autoridad cuando los hechos la contradicen, y a construir entornos donde discrepar no se castigue, sino que se agradezca."
+        },
+        {
+          "id": "cap-04-t07",
+          "texto": "La mente evita el malestar de sostener a la vez una creencia y su contradicción. Para no sufrir esa disonancia, distorsiona la realidad: inventa justificaciones, niega lo evidente o cambia el recuerdo. Así, tras esforzarnos mucho por algo, tendemos a sobrevalorarlo para que el esfuerzo parezca justificado. Este mecanismo protege el ánimo pero corrompe el juicio. Reconocer que la mente miente para sentirse coherente es el primer paso para no dejarse engañar por las propias racionalizaciones cómodas."
+        },
+        {
+          "id": "cap-04-t08",
+          "texto": "Estas tendencias rara vez actúan solas. Su verdadero peligro aparece cuando varias coinciden: incentivos, prueba social, autoridad y compromiso empujando a la vez producen conductas extremas que ninguna causaría por separado. Ahí reaparece el efecto Lollapalooza. Por eso Munger insiste en repasar la lista entera ante una decisión importante, como un piloto revisa su checklist. No basta con conocer los sesgos en abstracto: hay que buscarlos activamente, uno por uno, justo cuando más seguros nos sentimos.",
+          "casoId": "coca-cola-glotz"
+        },
+        {
+          "id": "cap-04-t09",
+          "texto": "Saber que existen los sesgos no basta para vencerlos. La mente los sufre igual, incluso cuando los conoce. Munger propone remedios prácticos: usar listas de comprobación, rodearse de gente que contradiga, esperar antes de decidir bajo emoción fuerte y desconfiar de las conclusiones que más nos agradan. La psicología del error no se estudia para presumir de teoría, sino para construir defensas concretas. El objetivo no es tener una mente perfecta, sino una un poco menos engañada que la del resto."
+        }
+      ],
+      "casos": [
+        {
+          "id": "incentivos",
+          "titulo": "El poder de los incentivos",
+          "entradilla": "Si quieres predecir la conducta, no mires las intenciones declaradas: mira cómo cobra cada quien.",
+          "cuerpo": "Munger considera que la fuerza más poderosa y más subestimada del comportamiento humano son los incentivos. Su consejo es directo: cuando no entiendas por qué alguien actúa de cierta manera, examina cómo se le recompensa. La gente, incluso la honesta, tiende a creer lo que le conviene creer y a hacer aquello por lo que se la premia, casi siempre sin darse cuenta de que su interés guía su juicio.\n\nSu ejemplo favorito es FedEx. La empresa no lograba que el turno de noche cargara todos los aviones a tiempo, y de esa carga dependía todo el sistema de entregas. Los sermones y las súplicas no sirvieron. La solución llegó al cambiar el incentivo: en vez de pagar por hora, pasaron a pagar por turno y dejar que los empleados se fueran a casa en cuanto todos los aviones estuvieran cargados. El problema desapareció. Con la vieja regla, alargar el trabajo pagaba; con la nueva, terminar rápido pagaba.\n\nEl reverso lo ilustra Xerox. Joe Wilson descubrió que una máquina nueva y mejor vendía peor que un modelo viejo e inferior. La causa no era el producto, sino la comisión: el esquema pagaba más por vender la máquina inferior, así que los vendedores la empujaban. El incentivo torcía el resultado en contra de la propia empresa.\n\nLa lección tiene dos caras. Una defensiva: desconfiar de los consejos de quien gana con ellos, porque el incentivo moldea hasta las creencias sinceras, sin necesidad de mala fe. Otra constructiva: dirigir personas alineando su interés con el resultado buscado, en lugar de confiar en la buena voluntad. Un buen sistema hace que lo correcto coincida con lo conveniente; un mal sistema premia sin querer justo lo que dice combatir. Ante cualquier decisión, Munger pregunta siempre a quién beneficia."
+        },
+        {
+          "id": "prueba-social-compromiso",
+          "titulo": "Imitar, obedecer y no cambiar de idea",
+          "entradilla": "Cuatro atajos sociales (prueba social, autoridad, compromiso y privación) que hoy propagan errores en masa.",
+          "cuerpo": "Munger agrupa varias tendencias que gobiernan la conducta en grupo. Todas fueron útiles en la evolución y hoy, en el entorno equivocado, producen decisiones desastrosas.\n\nLa prueba social es la inclinación a hacer lo que hacen los demás, sobre todo bajo incertidumbre y cuando los otros se parecen a nosotros. Copiar al grupo salvaba esfuerzo y a veces la vida. El problema es que la multitud puede equivocarse a la vez, y entonces el atajo amplifica el error: así nacen las modas, los pánicos y las burbujas, donde cada uno se tranquiliza viendo que muchos hacen lo mismo, sin que nadie piense de verdad.\n\nLa autoridad empuja a obedecer a quien manda más allá de lo razonable. El experimento de Stanley Milgram lo demostró: personas normales administraban descargas que creían casi letales solo porque un experimentador con bata se lo ordenaba. Un uniforme o un título bastan para que la gente suspenda su propio juicio.\n\nEl compromiso y la coherencia atrapan de otro modo: una vez tomada una postura, sobre todo en público, la defendemos aunque los hechos la contradigan, porque cambiar de opinión se siente como una derrota.\n\nLa reacción exagerada por privación cierra el cuadro: sentimos la pérdida más que la ganancia equivalente. El caso célebre es New Coke, en 1985, cuando Coca-Cola retiró su fórmula original. Quitar el producto familiar disparó una reacción tan desproporcionada que la empresa dio marcha atrás en semanas y recuperó la receta como Coca-Cola Classic.\n\nEl antídoto de Munger: pensar por cuenta propia, sospechar del consenso cómodo, cuestionar a la autoridad cuando los hechos la contradicen y estar dispuesto a destruir las propias ideas ante buenos argumentos. Combinadas, estas fuerzas se refuerzan; separadas y a la vista, se pueden resistir."
+        },
+        {
+          "id": "coca-cola-glotz",
+          "titulo": "Cómo construirías Coca-Cola desde cero",
+          "entradilla": "El discurso de Glotz: usar la psicología para fabricar un gigante, no solo para explicar el error.",
+          "cuerpo": "En 1996 Munger dio un discurso titulado «Practical Thought About Practical Thought?» con un juego mental que resume todo su método. Imagina que en 1884, en Atlanta, un tal Glotz te ofrece dos millones de dólares por la mitad de una empresa que hay que construir desde cero. La condición: crear un negocio de bebidas no alcohólicas que valga dos billones de dólares hacia 2034, repartiendo dividendos por el camino. ¿Cómo lo harías?\n\nMunger lo resuelve cruzando disciplinas, no con un golpe de genio. Primero, matemáticas de escala: para alcanzar esa cifra hay que vender unos 2,92 billones de raciones de ocho onzas en 2034; ganando cuatro centavos por ración, salen 117.000 millones de beneficio. La aritmética marca el objetivo y obliga a llegar a casi todo el planeta.\n\nDespués, psicología aplicada. El plan es fabricar reflejos condicionados al estilo de Pavlov: la marca y la presentación actúan como estímulo que dispara el deseo. A eso se suma el condicionamiento operante, es decir, recompensas reales en cada trago: azúcar que alimenta, cafeína que estimula, frío, sabor y carbonatación. Se añade la prueba social, que hace que beberla sea lo normal. Ninguna fuerza basta sola; juntas producen un efecto Lollapalooza que crea un hábito planetario.\n\nMunger también invierte el problema para evitar el desastre: hay que dar con un sabor que no canse, protegerlo con la marca y no tocarlo nunca. Ese es justo el error que años después cometería la New Coke. Al final bautiza a su empresa imaginaria: Coca-Cola. La lección es que las mismas tendencias que arruinan a un incauto, entendidas y combinadas a propósito, construyen uno de los mayores negocios de la historia."
+        }
+      ],
+      "examen": {
+        "preguntas": [
+          {
+            "q": "¿Cuál es, según Munger, la fuerza más subestimada del comportamiento?",
+            "opciones": [
+              "La inteligencia individual",
+              "La casualidad",
+              "Los incentivos: cómo se recompensa a cada quien",
+              "El nivel de estudios"
+            ],
+            "correcta": 2,
+            "porque": "Munger dice que para entender por qué alguien actúa así hay que mirar cómo cobra."
+          },
+          {
+            "q": "¿Cuándo recomienda Munger desconfiar según la prueba social?",
+            "opciones": [
+              "Cuando todos coinciden sin pensar, porque esa unanimidad suele ser contagio",
+              "Cuando nadie está de acuerdo con la mayoría",
+              "Cuando la decisión es fácil y evidente",
+              "Cuando hay muy poca incertidumbre"
+            ],
+            "correcta": 0,
+            "porque": "La multitud puede equivocarse a la vez, así que el consenso irreflexivo es señal de contagio, no de juicio."
+          },
+          {
+            "q": "¿Qué efecto tiene la aversión a la pérdida en las decisiones?",
+            "opciones": [
+              "Hace que la gente ignore por completo lo que posee",
+              "Lleva a soltar demasiado rápido lo que va bien",
+              "Elimina toda emoción de la decisión",
+              "Lleva a aferrarse a lo que va mal para no admitir el error"
+            ],
+            "correcta": 3,
+            "porque": "Sentimos la pérdida más que la ganancia equivalente, y por eso nos aferramos a lo que va mal en vez de soltarlo a tiempo."
+          },
+          {
+            "q": "¿Qué sostiene Munger sobre conocer los sesgos?",
+            "opciones": [
+              "Que conocerlos en teoría ya basta para vencerlos",
+              "Que saber que existen no basta, y hacen falta defensas concretas como listas de comprobación",
+              "Que es inútil estudiarlos",
+              "Que solo afectan a las personas poco inteligentes"
+            ],
+            "correcta": 1,
+            "porque": "La mente sufre los sesgos aunque los conozca, por eso Munger propone checklists, rodearse de quien contradiga y esperar antes de decidir."
+          }
+        ],
+        "reflexion": "Elige un sesgo del capítulo y describe con tus palabras una situación real donde podrías detectarlo en ti mismo."
+      }
+    },
+    {
+      "id": "cap-05",
+      "numero": 5,
+      "titulo": "Cómo arruinar tu vida (en pocos pasos)",
+      "tesis": "Munger enseña por inversión: describe las conductas que garantizan una vida desgraciada para que el oyente haga exactamente lo contrario. La receta de la miseria es corta, universal y sorprendentemente fácil de seguir sin querer.",
+      "tarjetas": [
+        {
+          "id": "cap-05-t01",
+          "texto": "Munger tiene una forma célebre de dar consejos: en vez de explicar cómo ser feliz, explica cómo garantizar una vida miserable, para que hagas lo contrario. Es la inversión aplicada a la existencia. La receta de la desgracia es más corta y más clara que la de la felicidad, y por eso resulta más útil. Enumera unas pocas conductas que, practicadas con constancia, hunden a cualquiera. Evitarlas no garantiza la dicha, pero elimina las causas más fiables del fracaso personal.",
+          "casoId": "receta-miseria"
+        },
+        {
+          "id": "cap-05-t02",
+          "texto": "Primer camino seguro a la miseria: ser poco fiable. Si no haces lo que prometes, si llegas tarde y fallas a los demás, destruyes la confianza que sostiene toda relación y todo trabajo. La fiabilidad parece una virtud menor, pero es la base sobre la que se construye el resto. Munger la considera tan decisiva que, sin ella, el talento no sirve de nada. Nadie quiere depender de quien no cumple, por brillante que sea en todo lo demás."
+        },
+        {
+          "id": "cap-05-t03",
+          "texto": "Segundo: aprender solo de tu propia experiencia y despreciar la de los demás. Es la vía lenta y dolorosa. La vida no alcanza para cometer en persona todos los errores posibles; por eso Munger insiste en aprender de las desgracias ajenas, sobre todo leyendo biografías. Quien rechaza la experiencia acumulada por otros se condena a repetir errores ya resueltos hace siglos. La vanidad de creer que uno debe descubrirlo todo por su cuenta es una fuente inagotable de sufrimiento evitable."
+        },
+        {
+          "id": "cap-05-t04",
+          "texto": "Tercero: entregarse a la envidia, el resentimiento y la autocompasión. Munger considera la envidia especialmente estúpida, porque es el único de los pecados que no produce ni un instante de placer: solo amarga. El resentimiento envenena a quien lo siente, no a su objetivo. Y la autocompasión, además de inútil, empeora la situación y aleja a los demás. Estas tres actitudes no arreglan nada y corroen por dentro. Renunciar a ellas es una de las decisiones más liberadoras posibles.",
+          "casoId": "envidia-resentimiento"
+        },
+        {
+          "id": "cap-05-t05",
+          "texto": "Cuarto: rendirse al primer revés. Quien abandona ante cada dificultad garantiza no llegar a ninguna parte. La vida golpea a todos, incluso a los afortunados, y la diferencia la marca la capacidad de encajar el golpe y seguir. Munger admira la resiliencia serena: aceptar que la injusticia y la mala suerte existen, no perder el tiempo lamentándose y adaptarse. No propone optimismo ingenuo, sino la costumbre de levantarse sin dramatismo y continuar haciendo bien lo que toca."
+        },
+        {
+          "id": "cap-05-t06",
+          "texto": "Quinto: dejarte dominar por el alcohol, las deudas o cualquier hábito que erosione poco a poco. Munger ha visto a personas capaces destruirse no por una gran catástrofe, sino por una pendiente resbaladiza que empieza con concesiones pequeñas. Lo insidioso es que el deterioro es gradual y casi invisible hasta que es tarde. La defensa es no acercarse siquiera al borde: evitar de raíz aquello que, una vez enganchado, arruina a la gente de forma lenta pero segura."
+        },
+        {
+          "id": "cap-05-t07",
+          "texto": "Sexto: mentir, hacer trampa y cuidar poco tu integridad. A corto plazo el atajo deshonesto parece pagar; a largo plazo destruye la reputación, que se tarda una vida en construir y un momento en perder. Munger sostiene que la buena conducta no es solo ética, también es práctica: una reputación limpia atrae buenas oportunidades y buenas personas. Rodearse de gente íntegra y serlo uno mismo evita una enorme cantidad de problemas que ni siquiera llegan a plantearse."
+        },
+        {
+          "id": "cap-05-t08",
+          "texto": "El hilo común de toda la receta es que la miseria suele ser autoinfligida y bastante evitable. No se trata de perseguir la felicidad de forma directa, sino de retirar las causas seguras de infelicidad. Munger enseña así porque cree que es más fácil y más fiable. La lista de lo que hunde una vida es corta y universal; cualquiera puede memorizarla. Evitar esos pocos errores, con constancia, ya coloca a una persona muy por delante de la media."
+        }
+      ],
+      "casos": [
+        {
+          "id": "receta-miseria",
+          "titulo": "La receta inversa de la miseria",
+          "entradilla": "Enseñar cómo arruinar una vida para que el oyente, por contraste, aprenda cómo cuidarla.",
+          "cuerpo": "Munger tiene una manera muy suya de dar consejos vitales: en lugar de prescribir cómo alcanzar la felicidad, describe con detalle cómo garantizar una vida desgraciada, confiando en que su público haga exactamente lo contrario. Es la técnica de invertir el problema aplicada a la existencia. Lo hizo en un célebre discurso de graduación en la Harvard School, en 1986. Empezó citando al presentador Johnny Carson, que ofrecía su propia receta para una vida infeliz: consumir drogas y alcohol, entregarse a la envidia y alimentar el resentimiento. Munger añadió las suyas.\n\nSu argumento es que la receta de la miseria es más corta y más fiable que cualquier fórmula positiva de la dicha. El mecanismo funciona porque las causas del fracaso personal son pocas y bastante universales. Munger las enumera como una lista negra: ser poco fiable e incumplir lo prometido; negarse a aprender de la experiencia ajena y querer descubrirlo todo por cuenta propia; entregarse a la envidia, el resentimiento y la autocompasión; rendirse al primer revés; caer en hábitos autodestructivos como el alcohol o las deudas; y descuidar la propia integridad con mentiras y trampas. Cada una, practicada con constancia, basta para amargar una vida; combinadas, la hunden sin remedio.\n\nLo valioso del enfoque es su humildad práctica. No promete convertir a nadie en feliz, porque eso no está del todo en nuestras manos. Se limita a señalar las trampas evitables, que sí lo están. Retirar las causas seguras de infelicidad deja el terreno despejado para que la vida, con sus altibajos, tienda a ir razonablemente bien.\n\nDetrás hay una convicción de fondo: gran parte del sufrimiento humano es autoinfligido y, por tanto, evitable con un poco de disciplina y de honestidad con uno mismo. La lista de lo que arruina una vida es tan corta que cualquiera puede memorizarla. Evitar esos pocos errores, día tras día, ya sitúa a una persona muy por encima de la media."
+        },
+        {
+          "id": "envidia-resentimiento",
+          "titulo": "Envidia, resentimiento y autocompasión",
+          "entradilla": "Tres venenos que no arreglan nada, no dan ningún placer y solo corroen a quien los siente.",
+          "cuerpo": "Entre todas las conductas que Munger identifica como causa de una vida desgraciada, dedica una atención especial a tres emociones corrosivas: la envidia, el resentimiento y la autocompasión. Su análisis es tan práctico como moral, porque señala que estas actitudes no solo son indignas, sino sobre todo inútiles y contraproducentes.\n\nDe la envidia dice algo demoledor: es el más estúpido de los pecados capitales porque es el único que no produce ni un instante de placer. La gula al menos disfruta la comida, la vanidad se recrea en la admiración; la envidia solo trae sufrimiento constante. Además, es absurda como estrategia, porque medir la propia vida contra la de otros es una carrera sin fin en la que siempre habrá alguien por delante. Quien vive comparándose se condena a una insatisfacción permanente, por mucho que consiga.\n\nEl resentimiento actúa de forma parecida. Es un veneno que daña a quien lo bebe, no a su destinatario, que probablemente ni se entera. Rumiar agravios consume energía y enturbia el juicio, mientras la persona resentida se cuenta una y otra vez la misma historia de injusticia. Munger recomienda soltar esos rencores, no por bondad hacia el otro, sino por higiene mental propia.\n\nLa autocompasión completa el trío. Sentirse víctima puede resultar cómodo, pero paraliza y aleja a los demás, que no quieren estar cerca de la queja perpetua. Munger sostiene que la vida es injusta para casi todos en algún momento, y que lamentarse no cambia los hechos: solo desperdicia el tiempo y la voluntad que harían falta para adaptarse.\n\nLa alternativa que propone es serena: aceptar que la adversidad existe, no perder el tiempo en agravios ni comparaciones, y concentrarse en hacer bien lo que sí depende de uno."
+        }
+      ],
+      "examen": {
+        "preguntas": [
+          {
+            "q": "¿Con qué método enseña Munger a tener una buena vida?",
+            "opciones": [
+              "Explicando paso a paso la fórmula de la felicidad",
+              "Describiendo cómo garantizar una vida miserable para que hagas lo contrario",
+              "Prometiendo la dicha si se siguen sus reglas",
+              "Recomendando no pensar en el tema"
+            ],
+            "correcta": 1,
+            "porque": "Aplica la inversión a la vida: la receta de la desgracia es más corta y más fiable que la de la felicidad."
+          },
+          {
+            "q": "¿Por qué considera Munger la envidia el más estúpido de los pecados?",
+            "opciones": [
+              "Porque es el único que no produce ni un instante de placer",
+              "Porque siempre beneficia a quien la siente",
+              "Porque es el más difícil de sentir",
+              "Porque solo daña a la persona envidiada"
+            ],
+            "correcta": 0,
+            "porque": "A diferencia de otros pecados que dan algún disfrute, la envidia solo trae sufrimiento constante."
+          },
+          {
+            "q": "Según el capítulo, ¿por qué la fiabilidad es tan decisiva?",
+            "opciones": [
+              "Porque sustituye al talento por completo",
+              "Porque solo importa en el trabajo, no en las relaciones",
+              "Porque sin ella el talento no sirve de nada y nadie quiere depender de quien no cumple",
+              "Porque es una virtud menor sin consecuencias"
+            ],
+            "correcta": 2,
+            "porque": "La confianza sostiene toda relación y todo trabajo; sin fiabilidad, el talento no basta."
+          },
+          {
+            "q": "¿Qué error sobre el aprendizaje señala Munger como camino a la miseria?",
+            "opciones": [
+              "Leer demasiadas biografías ajenas",
+              "Aprender de los errores de otros en vez de los propios",
+              "Confiar en la experiencia acumulada por la humanidad",
+              "Aprender solo de la propia experiencia y despreciar la ajena"
+            ],
+            "correcta": 3,
+            "porque": "La vida no alcanza para cometer todos los errores en persona; rechazar la experiencia ajena condena a repetirlos."
+          }
+        ],
+        "reflexion": "De la lista de conductas que arruinan una vida, elige la que más te interpele y explica con tus palabras cómo evitarla."
+      }
+    },
+    {
+      "id": "cap-06",
+      "numero": 6,
+      "titulo": "Filosofía práctica de la vida",
+      "tesis": "La sabiduría de Munger se resume en unos pocos hábitos sostenidos toda la vida: aprender sin parar, hacer el trabajo bien, cuidar la reputación y confiar en el interés compuesto del conocimiento y del carácter.",
+      "tarjetas": [
+        {
+          "id": "cap-06-t01",
+          "texto": "Si tuviera que quedarse con un solo consejo, Munger elegiría este: convierte el aprendizaje en un hábito de por vida. Nadie llega lejos con lo que aprendió en la juventud; el mundo cambia y quien deja de aprender se queda atrás. Describe a las personas que más admira como máquinas de aprender que nunca se apagan, que se acuestan cada noche sabiendo algo más que por la mañana. La curiosidad sostenida, año tras año, produce por interés compuesto una ventaja enorme.",
+          "casoId": "aprendizaje-continuo"
+        },
+        {
+          "id": "cap-06-t02",
+          "texto": "Leer es, para Munger, el motor de todo. Sostiene que nunca ha conocido a una persona sabia que no leyera constantemente. Los libros permiten aprender de las mejores mentes de la historia sin tener que vivir sus errores en carne propia. Recomienda especialmente las biografías, porque hacen del difunto un amigo del que absorber lecciones. Dedicar tiempo tranquilo a leer y pensar, lejos del ruido, es una de las inversiones más rentables y más ignoradas que existen."
+        },
+        {
+          "id": "cap-06-t03",
+          "texto": "El interés compuesto no es solo financiero. El conocimiento se acumula sobre conocimiento, las relaciones sobre confianza, la reputación sobre años de conducta coherente. Munger considera que entender de verdad esta fuerza, y no interrumpirla sin necesidad, es una de las claves de una buena vida. La consecuencia práctica es la paciencia: empieza pronto, mantén el rumbo y deja que el tiempo trabaje. Los saltos y los atajos suelen romper la cadena justo cuando estaba a punto de dar sus mejores frutos."
+        },
+        {
+          "id": "cap-06-t04",
+          "texto": "Merece lo que quieres. Munger resume así una regla moral sencilla y poderosa: la forma más fiable de conseguir algo bueno, ya sea un buen socio, un buen empleo o un buen matrimonio, es hacerte digno de ello. En vez de buscar atajos para obtener lo que deseas, conviértete en la clase de persona que lo atrae de forma natural. Es un consejo ético y a la vez práctico: casi siempre funciona, y de paso te mejora en el proceso."
+        },
+        {
+          "id": "cap-06-t05",
+          "texto": "La reputación y la integridad son, para Munger, activos que tardan una vida en construirse y un momento en destruirse. Recomienda no hacer nunca nada que no querrías ver publicado en portada al día siguiente. La honradez no es solo un deber moral: es la estrategia más rentable a largo plazo, porque atrae confianza, oportunidades y buenas personas. Actuar siempre de forma que puedas mirar a cualquiera a los ojos simplifica la vida y evita una cantidad enorme de problemas.",
+          "casoId": "reputacion-integridad"
+        },
+        {
+          "id": "cap-06-t06",
+          "texto": "Elige bien a quién admiras y con quién te rodeas. Munger insiste en asociarse con personas mejores que uno, de las que se pueda aprender y cuyo ejemplo tire hacia arriba. La gente que te rodea moldea tu conducta más de lo que crees, por la fuerza de la imitación. Del mismo modo, elegir buenos héroes, personas dignas de imitación, orienta toda una vida. Trabajar para quien admiras y junto a quien respetas es media batalla ganada."
+        },
+        {
+          "id": "cap-06-t07",
+          "texto": "Haz bien el trabajo que tienes delante, sea cual sea. Munger valora la competencia sólida y la fiabilidad por encima del brillo. Hacer cada tarea lo mejor posible, no por vigilancia externa sino por exigencia propia, construye poco a poco una carrera y un carácter. La calidad sostenida se nota, se acumula y acaba abriendo puertas que ningún golpe de suerte garantiza. La disciplina de terminar bien lo empezado es menos glamurosa que el talento, pero mucho más fiable a largo plazo."
+        },
+        {
+          "id": "cap-06-t08",
+          "texto": "Vive con expectativas moderadas y acepta la adversidad sin drama. Munger atribuye buena parte de su equilibrio a no esperar demasiado de la vida, lo que le permite recibir con serenidad tanto los golpes como las alegrías. No es resignación, sino realismo: quien espera injusticias no se derrumba cuando llegan. Combinar expectativas sensatas con la costumbre de seguir adelante, sin autocompasión, produce una estabilidad que resiste casi cualquier cosa que la vida ponga por delante."
+        },
+        {
+          "id": "cap-06-t09",
+          "texto": "Todo su pensamiento converge en una idea simple: sé racional. Para Munger, la racionalidad no es frialdad, sino un deber moral y la base de una vida bien vivida. Consiste en ver el mundo como es, no como uno querría que fuese, y actuar en consecuencia. Requiere combatir sin descanso los propios sesgos, aprender siempre y ser honesto consigo mismo. No promete brillantez ni suerte; promete algo más fiable: llegar lejos evitando los errores que hunden a casi todos."
+        }
+      ],
+      "casos": [
+        {
+          "id": "aprendizaje-continuo",
+          "titulo": "La máquina de aprender de por vida",
+          "entradilla": "La curiosidad sostenida durante décadas produce, por interés compuesto, una ventaja que nada iguala.",
+          "cuerpo": "Si hubiera que resumir la filosofía práctica de Munger en un solo mandato, sería este: no dejes nunca de aprender. Sostiene que nadie que se detenga en lo aprendido durante la juventud llega demasiado lejos, porque el mundo cambia sin parar y el conocimiento estático se deprecia. Las personas que más admira, dice, son máquinas de aprender que funcionan toda la vida, que se acuestan cada noche un poco más sabias que como se levantaron. Su ejemplo vivo es Warren Buffett, a quien describe como una auténtica máquina de aprender que pasa buena parte del día leyendo, y cuya mejora siguió siendo notable ya entrado en años.\n\nEl mecanismo detrás es el interés compuesto aplicado al conocimiento. Cada idea nueva se conecta con las anteriores y multiplica su valor, igual que el capital genera rendimientos que a su vez generan más. Una pequeña ventaja de curiosidad, mantenida durante décadas, se convierte en una diferencia enorme frente a quien dejó de aprender pronto. Por eso la constancia importa más que la intensidad: lo decisivo es no interrumpir la acumulación.\n\nEl combustible principal es la lectura. Munger afirma no haber conocido nunca a una persona sabia que no leyera de forma constante. Los libros permiten aprender de las mejores mentes de todos los tiempos sin pagar el precio de sus errores, y las biografías, en particular, convierten a los grandes del pasado en maestros y amigos. A esto añade el hábito de reservar tiempo tranquilo para pensar, lejos del ruido y la prisa.\n\nEsta actitud enlaza con el resto de su pensamiento: solo aprendiendo sin cesar se construye el entramado de modelos mentales, se afina el juicio y se corrigen los propios sesgos. El aprendizaje continuo no es un adorno de la inteligencia, sino su condición. Y lo mejor, insiste Munger, es que está al alcance de cualquiera con curiosidad y disciplina, sin necesidad de un talento excepcional de partida."
+        },
+        {
+          "id": "reputacion-integridad",
+          "titulo": "Reputación e integridad como estrategia",
+          "entradilla": "La honradez no es solo un deber: a largo plazo es también la política más rentable.",
+          "cuerpo": "Munger insiste en que la reputación y la integridad son los activos más valiosos de una persona, y también los más frágiles: se tardan décadas en construir y se pierden en un instante. Su defensa de la honradez es característica porque no se apoya solo en la moral, sino en el cálculo práctico a largo plazo. La buena conducta, sostiene, además de ser correcta, funciona.\n\nEl mecanismo es la confianza. Una reputación limpia hace que los demás quieran tratar contigo, ofrecerte oportunidades y contarte la verdad. Reduce la fricción en cada relación: quien es conocido por cumplir no necesita contratos interminables ni vigilancia constante. Con el tiempo, esa confianza se acumula, igual que el interés compuesto, y abre puertas que ningún golpe de astucia garantiza. El tramposo gana en la jugada aislada y pierde en la partida larga: la desconfianza que siembra acaba cerrándole los caminos.\n\nEsa lógica quedó resumida cuando Warren Buffett, al hacerse cargo de Salomon Brothers en crisis en 1991, declaró ante el Congreso que perder dinero para la firma sería comprensible, pero que sería implacable con quien le hiciera perder reputación.\n\nMunger propone una regla sencilla para vivir según este principio: no hacer nunca nada que no querrías ver publicado en la portada de un periódico, leído por gente a la que respetas. Es un filtro que resuelve por adelantado muchas tentaciones, sin necesidad de deliberar caso por caso. Actuar siempre de forma que puedas mirar a cualquiera a los ojos simplifica la existencia y evita una cantidad inmensa de problemas que ni siquiera llegan a plantearse.\n\nAsociado a esto está su consejo de rodearse de personas íntegras y merecer lo que uno quiere: ser digno de confianza atrae a otros dignos de confianza. Así, la integridad deja de ser una carga moral y se revela como lo que Munger considera que realmente es: la estrategia más inteligente y duradera para una buena vida."
+        }
+      ],
+      "examen": {
+        "preguntas": [
+          {
+            "q": "Si tuviera que quedarse con un solo consejo, ¿cuál elegiría Munger?",
+            "opciones": [
+              "Convertir el aprendizaje en un hábito de por vida",
+              "Buscar un golpe de suerte definitivo",
+              "Dejar de estudiar tras la juventud",
+              "Confiar solo en el talento innato"
+            ],
+            "correcta": 0,
+            "porque": "Munger admira a las personas que son máquinas de aprender y que nunca dejan de mejorar."
+          },
+          {
+            "q": "¿Cómo defiende Munger la honradez?",
+            "opciones": [
+              "Como un sacrificio que cuesta oportunidades",
+              "Como un asunto solo moral, sin efecto práctico",
+              "Como la estrategia más rentable a largo plazo, además de un deber",
+              "Como algo útil solo si nadie te observa"
+            ],
+            "correcta": 2,
+            "porque": "Una reputación limpia atrae confianza, oportunidades y buenas personas, así que la honradez también es la política más rentable."
+          },
+          {
+            "q": "¿Qué significa 'merece lo que quieres'?",
+            "opciones": [
+              "Exigir a los demás lo que uno desea",
+              "Hacerte digno de aquello que buscas en vez de buscar atajos",
+              "Conformarse con menos de lo esperado",
+              "Conseguir las cosas por la fuerza"
+            ],
+            "correcta": 1,
+            "porque": "La forma más fiable de obtener algo bueno es convertirse en la clase de persona que lo atrae de forma natural."
+          },
+          {
+            "q": "¿A qué actitud atribuye Munger buena parte de su equilibrio?",
+            "opciones": [
+              "A esperar siempre lo máximo de la vida",
+              "A lamentarse cuando llega la adversidad",
+              "A buscar la felicidad de forma directa e intensa",
+              "A vivir con expectativas moderadas y aceptar la adversidad sin drama"
+            ],
+            "correcta": 3,
+            "porque": "Quien no espera demasiado recibe con serenidad tanto los golpes como las alegrías."
+          }
+        ],
+        "reflexion": "Escribe con tus palabras cuál de los hábitos de Munger te gustaría cultivar y por qué crees que produciría interés compuesto en tu vida."
+      }
+    }
+  ]
+}

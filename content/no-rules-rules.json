@@ -1,0 +1,1157 @@
+{
+  "id": "no-rules-rules",
+  "titulo": "No Rules Rules",
+  "autor": "Reed Hastings y Erin Meyer",
+  "subtitulo": "Netflix y la cultura de la reinvención",
+  "tema": "libertad y responsabilidad: densidad de talento, franqueza y menos controles",
+  "marca": {
+    "motivoId": "freedom",
+    "paleta": {
+      "fondo": "#EAEAEC",
+      "tinta": "#17171A",
+      "primario": "#43474F",
+      "secundario": "#8A8D94",
+      "foco": "#C0392B",
+      "tenue": "#8A8D94"
+    },
+    "tipografiaDisplay": "serif de alto contraste; empaquetar la fuente en la app",
+    "tipografiaLectura": "serif humanista: Iowan Old Style, Palatino, Georgia",
+    "fondoLectura": "fondo calmado, mate, para lectura larga",
+    "motivo": "gráfico propio del libro, derivado de su tema",
+    "notaDireccion": "Mundo visual propio. Fondos calmados, sin colores de marca genérica."
+  },
+  "capitulos": [
+    {
+      "id": "cap-01",
+      "numero": 1,
+      "titulo": "Un gran lugar de trabajo son colegas extraordinarios",
+      "tesis": "Lo que hace grande a un trabajo no son las oficinas ni los beneficios, sino los colegas. Rodear a cada persona de gente excepcional es el punto de partida de todo el sistema Netflix.",
+      "tarjetas": [
+        {
+          "id": "cap-01-t01",
+          "texto": "Hastings abre con una idea sencilla y radical. Lo que de verdad hace grande a un trabajo no son las oficinas bonitas, la comida gratis ni el gimnasio. Son los colegas. Trabajar rodeado de gente excepcional es el mayor motivador que existe. Todo lo demás son adornos. Por eso Netflix invierte su energía en una sola cosa antes que en cualquier beneficio: reunir a personas extraordinarias y quedarse solo con ellas."
+        },
+        {
+          "id": "cap-01-t02",
+          "texto": "A esa concentración de gente muy buena la llama densidad de talento. La lógica: el talento es contagioso. Rodeado de gente excelente, uno aprende más, se exige más y rinde más. Pero la mediocridad también contagia. Un empleado apenas adecuado no solo produce poco; baja el nivel de pensamiento de todo el equipo, consume tiempo de gestión y normaliza el bajo rendimiento. La densidad de talento es frágil: un solo eslabón flojo la debilita.",
+          "casoId": "despidos-2001"
+        },
+        {
+          "id": "cap-01-t03",
+          "texto": "El origen de la idea fue un accidente doloroso. En 2001, tras estallar la burbuja puntocom, Netflix tuvo que despedir a cerca de un tercio de su plantilla. Hastings temía que la moral se derrumbara con menos gente y más trabajo. Ocurrió lo contrario. El equipo que quedó, más pequeño pero mejor, trabajó con más energía, pasión e ideas que el equipo grande. De ese susto nació la intuición central del libro.",
+          "casoId": "despidos-2001"
+        },
+        {
+          "id": "cap-01-t04",
+          "texto": "Aquí está lo contraintuitivo. Menos personas produjeron más. Sumar a alguien correcto, pero no excepcional, puede bajar el rendimiento total del equipo en lugar de subirlo. La cuenta habitual (más manos, más producción) falla en el trabajo creativo. Ahí una persona brillante rinde más que varias medianas juntas, y además eleva a quienes la rodean. Por eso Netflix prefiere ir corto de gente y sobrado de talento."
+        },
+        {
+          "id": "cap-01-t05",
+          "texto": "El talento no basta por sí solo. Netflix decidió no tolerar al genio insoportable: el empleado brillante pero tóxico que humilla, manipula o desprecia a los demás. Por muy capaz que sea, destruye la densidad de talento porque envenena el trabajo en equipo. El coste de su conducta supera el valor de su capacidad. La densidad no mide solo cuánto sabe cada uno, sino también cómo trata a la gente con la que trabaja."
+        },
+        {
+          "id": "cap-01-t06",
+          "texto": "El mediocre hace un daño invisible. No suele fallar de forma escandalosa; simplemente entrega trabajo correcto. Pero su presencia obliga al jefe a supervisar más, rebaja lo que el equipo considera aceptable y desmotiva a los mejores, que ven premiada la mediocridad. Los grandes profesionales quieren estar rodeados de otros grandes. Cuando el listón baja, los excepcionales se van. Así, un empleado adecuado puede provocar la fuga de varios excelentes."
+        },
+        {
+          "id": "cap-01-t07",
+          "texto": "La consecuencia práctica es incómoda. Un buen jefe no llena su equipo: lo selecciona. Prefiere un puesto vacío a un ocupante correcto. Y mide su éxito por el nivel medio de talento de su gente, no por el tamaño del organigrama. Esta idea sostiene todo lo que viene después. La libertad, la franqueza y la ausencia de controles solo funcionan si antes existe densidad de talento. Es el cimiento; sin él, el edificio se cae."
+        },
+        {
+          "id": "cap-01-t08",
+          "texto": "Densidad de talento es el primer pilar del libro. Los otros dos son la franqueza y quitar controles. El orden importa: primero reúnes gente excepcional, luego les das libertad. Al revés sería temerario. Por eso este capítulo va antes que ninguno. Lo que sigue (sin política de vacaciones, sin aprobación de gastos, decidir sin permiso) sería imprudente en un equipo cualquiera. Solo es seguro cuando cada persona es de fiar y de primer nivel."
+        }
+      ],
+      "casos": [
+        {
+          "id": "despidos-2001",
+          "titulo": "Los despidos de 2001 y el nacimiento de la densidad de talento",
+          "entradilla": "Un recorte forzado por la crisis reveló, por accidente, la idea que organiza todo el libro.",
+          "cuerpo": "En 2001 estalló la burbuja puntocom. La financiación se cerró y Netflix, entonces con unos 120 empleados, tuvo que recortar costes para sobrevivir. Hastings tomó una decisión que temía: despedir a cerca de un tercio de la plantilla y quedarse con unos 80.\n\nEl plan fue quedarse con los mejores en cada área. Aun así, Hastings esperaba lo peor. Menos gente, el mismo trabajo o más, colegas despedidos, miedo en el aire. Pensó que la moral se hundiría y con ella el rendimiento.\n\nOcurrió justo lo contrario. El equipo que quedó trabajó con más energía, más pasión y más ideas que el equipo grande de antes. Las oficinas, más vacías, se sentían más vivas. Y llegó una prueba inmediata: esa Navidad de 2001 los reproductores de DVD bajaron de precio y se dispararon como regalo, lo que multiplicó la demanda de DVD por correo. El equipo reducido absorbió el pico mejor de lo que lo habría hecho el grande.\n\nHastings buscó explicación. Concluyó que los empleados que se habían ido no eran malos; eran adecuados. Y que su presencia, sin que nadie lo notara, había estado frenando a los excelentes: exigían gestión, bajaban el listón y restaban energía. Al concentrar solo talento de primer nivel, cada persona rendía más porque estaba rodeada de gente que la empujaba.\n\nDe ese susto nació el concepto de densidad de talento, cimiento de todo el libro. La lección fue contraintuitiva: menos gente, mejor gente, más resultado. Netflix la convertiría después en política deliberada, no en accidente de una crisis."
+        },
+        {
+          "id": "genio-insoportable",
+          "titulo": "El genio insoportable no compensa",
+          "entradilla": "Netflix decidió que ni el mayor talento justifica destruir el trabajo en equipo.",
+          "cuerpo": "Si la densidad de talento fuera solo cuestión de capacidad, la conclusión sería contratar a los más brillantes cueste lo que cueste. Netflix añade una condición que muchos consideran un lujo y que la empresa trata como una necesidad: rechazar al genio insoportable, el llamado brilliant jerk.\n\nEs el empleado excepcional en lo suyo, pero tóxico con los demás: humilla en las reuniones, manipula, desprecia las ideas ajenas, siembra miedo. Su talento individual es real y a veces enorme. La tentación de conservarlo es fuerte, porque en tareas concretas rinde como pocos.\n\nEl argumento de Netflix es que ese cálculo está mal hecho. La densidad de talento no es la suma de capacidades individuales, sino la capacidad del equipo trabajando junto. Y el trabajo en equipo depende de que la gente comparta ideas, discuta con franqueza y se corrija sin miedo. Un solo tóxico rompe eso para todos los que lo rodean. Los demás dejan de hablar, se protegen, evitan discrepar. La franqueza, segundo pilar del libro, se apaga en su presencia.\n\nPor eso Netflix decidió no tolerarlo, por muy talentoso que fuera. El coste de su conducta, medido en el rendimiento colectivo que destruye, supera el valor de lo que aporta él solo. Despedir a una estrella tóxica no es un castigo moral: es proteger la densidad de talento del conjunto.\n\nLa lección conecta con la definición del primer capítulo. Ser parte de un equipo de primer nivel no es solo ser bueno en la tarea; es hacer mejores a los demás, o al menos no empeorarlos. Quien eleva su propio rendimiento hundiendo el de sus colegas resta, no suma, aunque su currículum diga lo contrario."
+        }
+      ],
+      "examen": {
+        "preguntas": [
+          {
+            "q": "Según el capítulo, ¿qué hace realmente grande a un lugar de trabajo?",
+            "opciones": [
+              "Las oficinas, la comida gratis y los beneficios",
+              "Los procesos y las reglas bien diseñadas",
+              "Los colegas excepcionales que te rodean",
+              "Los bonos y los ascensos rápidos"
+            ],
+            "correcta": 2,
+            "porque": "Hastings sostiene que el mayor motivador es trabajar rodeado de gente extraordinaria, no los beneficios."
+          },
+          {
+            "q": "¿Qué reveló el despido de un tercio de la plantilla en 2001?",
+            "opciones": [
+              "Que con menos gente, pero mejor, el equipo rindió más",
+              "Que recortar personal siempre hunde la moral",
+              "Que hacían falta más reglas para controlar el trabajo",
+              "Que los beneficios retienen mejor al talento"
+            ],
+            "correcta": 0,
+            "porque": "El equipo que quedó, más pequeño pero excepcional, trabajó con más energía e ideas: origen de la densidad de talento."
+          },
+          {
+            "q": "¿Cuál es el daño principal de un empleado apenas adecuado en un equipo bueno?",
+            "opciones": [
+              "Que trabaja pocas horas",
+              "Que nunca acepta feedback",
+              "Que cuesta demasiado dinero en salario",
+              "Que baja el nivel del equipo y desmotiva a los mejores"
+            ],
+            "correcta": 3,
+            "porque": "El mediocre rebaja el listón, consume gestión y hace que los excelentes se vayan."
+          },
+          {
+            "q": "¿Por qué Netflix no tolera al genio insoportable pese a su talento?",
+            "opciones": [
+              "Porque suele rendir poco",
+              "Porque envenena el trabajo en equipo y destruye la densidad de talento",
+              "Porque cobra demasiado",
+              "Porque no acepta ascensos"
+            ],
+            "correcta": 1,
+            "porque": "La densidad de talento incluye cómo se trata a los demás; un tóxico brillante daña más de lo que aporta."
+          }
+        ],
+        "reflexion": "Piensa en un equipo del que hayas formado parte: ¿quién elevaba el nivel de todos y quién lo bajaba sin que se notara? Describe el efecto de cada uno."
+      }
+    },
+    {
+      "id": "cap-02",
+      "numero": 2,
+      "titulo": "Di lo que de verdad piensas",
+      "tesis": "Un equipo lleno de talento necesita franqueza para volverse extraordinario. Decir la verdad a la cara, con intención positiva, hace que la información honesta circule rápido.",
+      "tarjetas": [
+        {
+          "id": "cap-02-t01",
+          "texto": "Reunir gente excepcional no basta. Si esa gente calla lo que piensa por educación, el talento se desperdicia. Por eso el segundo pilar es la franqueza: decir lo que de verdad piensas. Netflix la trata como una obligación, no como una opción. La retroalimentación frecuente y sincera multiplica la velocidad y la calidad del trabajo, porque los errores se corrigen antes y las buenas ideas se afinan entre todos en vez de morir por cortesía."
+        },
+        {
+          "id": "cap-02-t02",
+          "texto": "Aquí viene el giro contraintuitivo. Guardarte una crítica para no herir a alguien no es amable: es desleal y egoísta. Al callar proteges tu propia comodidad, no a la otra persona. La privas de información que la ayudaría a mejorar. En la cultura Netflix, no dar feedback que podría servir se considera una falta. El silencio educado, tan valorado en otros sitios, aquí es el verdadero problema.",
+          "casoId": "feedback-reed"
+        },
+        {
+          "id": "cap-02-t03",
+          "texto": "Franqueza no es crueldad ni descargar frustración. Para distinguirlas, Netflix usa el modelo 4A. Al dar feedback: Aim to assist (buscar ayudar, no desahogarte) y Actionable (accionable, sobre una conducta concreta que la persona pueda cambiar). Un ataque genérico o un desahogo no cumplen ninguna de las dos. La crítica útil siempre apunta a mejorar algo específico, con intención de ayudar, no de humillar.",
+          "casoId": "modelo-4a"
+        },
+        {
+          "id": "cap-02-t04",
+          "texto": "El modelo 4A tiene otra mitad, la de quien recibe. Appreciate: agradecer en lugar de defenderse; el reflejo humano es justificarse, y hay que resistirlo para poder escuchar. Y Accept or discard: escúchalo todo con atención, pero al final tú decides qué haces con ello. No estás obligado a obedecer cada crítica. Esta última parte es clave: la franqueza no quita autonomía, solo pone la información sobre la mesa.",
+          "casoId": "modelo-4a"
+        },
+        {
+          "id": "cap-02-t05",
+          "texto": "Una regla práctica resume la cultura: solo di de alguien lo que estás dispuesto a decirle a la cara. Se acaban los corrillos y los comentarios a espaldas. Si tienes una crítica sobre un colega, se la dices directamente o te la callas. Esto elimina la política de oficina, donde la información real circula por los pasillos y nunca llega a quien debería oírla. La franqueza mata al rumor."
+        },
+        {
+          "id": "cap-02-t06",
+          "texto": "El feedback fluye en todas direcciones, también hacia arriba. En muchas empresas criticar al jefe es peligroso. En Netflix se espera. Pero eso solo funciona si el jefe lo hace seguro. Por eso los líderes deben pedir crítica sobre sí mismos, en público, y agradecerla. Cuando la gente ve que el jefe encaja bien una crítica dura, entiende que decir la verdad no se castiga. La franqueza se enseña con el ejemplo desde arriba.",
+          "casoId": "feedback-reed"
+        },
+        {
+          "id": "cap-02-t07",
+          "texto": "Franqueza y densidad de talento se necesitan mutuamente. La franqueza solo es soportable entre profesionales seguros y capaces; en un equipo mediocre, la crítica constante genera miedo. Y el talento denso solo llega a su potencial si la información circula sin filtros. Por eso este pilar va después del primero. Primero reúnes gente excelente; luego les pides que se digan la verdad. El orden no es casual."
+        },
+        {
+          "id": "cap-02-t08",
+          "texto": "El resultado buscado no es un ambiente duro, sino uno rápido y honesto. Cuando la verdad circula sin fricción, los problemas salen a la luz temprano, las decisiones mejoran y nadie pierde meses en un camino equivocado por falta de una conversación incómoda. La franqueza tiene un coste emocional a corto plazo y un enorme beneficio a largo. Netflix apuesta a que el segundo supera con creces al primero."
+        }
+      ],
+      "casos": [
+        {
+          "id": "modelo-4a",
+          "titulo": "El modelo 4A: cómo dar y recibir franqueza sin que se vuelva crueldad",
+          "entradilla": "Netflix convierte la franqueza en un método concreto de cuatro pasos, no en un permiso para desahogarse.",
+          "cuerpo": "El riesgo de una cultura franca es obvio: que la gente confunda decir la verdad con soltar lo que le molesta. Para evitarlo, Netflix codificó la franqueza en un modelo de cuatro pasos, el 4A, dividido entre quien da el feedback y quien lo recibe.\n\nLos dos primeros son para quien critica. Aim to assist: el feedback debe tener intención de ayudar, no de descargar frustración ni de quedar por encima. Antes de hablar, uno debe preguntarse si busca el bien de la otra persona o el suyo. Actionable: la crítica tiene que apuntar a algo concreto que la persona pueda cambiar. Decir a alguien que su presentación fue mala no sirve; decirle que hablaba demasiado rápido y sin mirar al público, sí.\n\nLos dos últimos son para quien recibe. Appreciate: el reflejo natural es defenderse y justificarse; hay que resistirlo y agradecer, porque solo así se escucha de verdad. Accept or discard: se escucha todo con atención y respeto, pero la decisión final es de quien recibe. No estás obligado a aplicar cada crítica que te dan. Puedes valorarla y descartarla.\n\nEse último punto es el que salva el sistema. La franqueza no convierte a nadie en esclavo de las opiniones ajenas. Pone la información honesta sobre la mesa y deja la decisión en manos de la persona responsable.\n\nEl 4A transforma una intención difusa (sé sincero) en un guion repetible. Da a la gente una forma de decir cosas duras sin herir y de escuchar cosas duras sin romperse. Con el tiempo, más tarde Netflix añadiría una quinta A, Adapt, al llevar la franqueza a otras culturas."
+        },
+        {
+          "id": "feedback-reed",
+          "titulo": "El jefe que pide que lo critiquen en público",
+          "entradilla": "La franqueza hacia arriba solo existe si el líder la hace segura con su propio ejemplo.",
+          "cuerpo": "En la mayoría de las empresas, criticar al jefe es arriesgado. La gente aprende pronto a callar hacia arriba: los mensajeros de malas noticias salen mal parados. El resultado es que el líder es la última persona en enterarse de lo que va mal.\n\nNetflix quería lo contrario: que el feedback subiera con la misma naturalidad con la que baja. Pero eso no se consigue con un memo. Se consigue con el ejemplo. Hastings modela la franqueza pidiendo, delante de otros, que le digan en qué está fallando. No espera a una encuesta anónima; invita a la crítica en persona y la agradece.\n\nEl efecto es demostrativo. Cuando el equipo ve que el máximo responsable encaja una crítica dura sin castigar a quien la dio, aprende que decir la verdad al poder es seguro. Si el jefe lo aguanta, cualquiera puede. La conducta del líder fija la norma con más fuerza que cualquier política escrita.\n\nEsto conecta con la regla básica del capítulo: solo di de alguien lo que dirías a su cara, y eso incluye al jefe. Un líder que pide feedback y lo recibe bien cierra el círculo. La información incómoda deja de acumularse en los pasillos y llega a quien puede actuar sobre ella.\n\nEl mensaje es que la franqueza no se decreta; se demuestra desde arriba. Un jefe que se blinda ante la crítica, por muy abierta que declare su cultura, enseña a todos a callar. Un jefe que se expone enseña a todos a hablar. La franqueza hacia arriba es un regalo que solo se recibe si primero se pide."
+        }
+      ],
+      "examen": {
+        "preguntas": [
+          {
+            "q": "¿Por qué la cultura Netflix considera que callar una crítica es un acto egoísta?",
+            "opciones": [
+              "Porque protege tu comodidad y priva a la otra persona de información útil",
+              "Porque hace perder tiempo al equipo",
+              "Porque incumple una norma legal",
+              "Porque reduce la densidad de talento"
+            ],
+            "correcta": 0,
+            "porque": "Guardar el feedback por 'no herir' protege a quien calla, no a quien lo necesitaría para mejorar."
+          },
+          {
+            "q": "En el modelo 4A, ¿qué significa 'Accept or discard'?",
+            "opciones": [
+              "Que debes aplicar toda crítica que recibas",
+              "Que puedes ignorar el feedback sin escucharlo",
+              "Que solo aceptas el feedback de tu jefe",
+              "Que escuchas todo con atención, pero tú decides qué haces con ello"
+            ],
+            "correcta": 3,
+            "porque": "Quien recibe escucha con respeto, pero conserva la autonomía de aplicar o descartar la crítica."
+          },
+          {
+            "q": "¿Qué dos condiciones exige el 4A a quien DA feedback?",
+            "opciones": [
+              "Que sea anónimo y frecuente",
+              "Que busque ayudar (Aim to assist) y sea accionable (Actionable)",
+              "Que sea público y por escrito",
+              "Que lo apruebe recursos humanos"
+            ],
+            "correcta": 1,
+            "porque": "Dar feedback exige intención de ayudar y apuntar a una conducta concreta y cambiable."
+          },
+          {
+            "q": "¿Por qué los líderes de Netflix piden que los critiquen en público?",
+            "opciones": [
+              "Para cumplir un requisito de la junta",
+              "Para evitar dar ellos mismos feedback",
+              "Para demostrar que decir la verdad al jefe es seguro",
+              "Para reducir el número de reuniones"
+            ],
+            "correcta": 2,
+            "porque": "Cuando el equipo ve al jefe encajar una crítica sin castigar a nadie, aprende que la franqueza hacia arriba no tiene riesgo."
+          }
+        ],
+        "reflexion": "Recuerda una vez que te callaste una crítica útil 'para no herir'. ¿A quién protegiste de verdad? Escribe cómo la habrías dicho usando el modelo 4A."
+      }
+    },
+    {
+      "id": "cap-03",
+      "numero": 3,
+      "titulo": "Elimina la política de vacaciones",
+      "tesis": "Con talento denso y franqueza instalados, Netflix empieza a quitar controles. El primero: la política de vacaciones. No se cuentan los días; el mensaje es 'toma algunos'.",
+      "tarjetas": [
+        {
+          "id": "cap-03-t01",
+          "texto": "Aquí empieza el tercer pilar: quitar controles. Y Netflix arranca por un caso fácil y simbólico, la política de vacaciones. La eliminó por completo. No hay días asignados, no se cuentan, no se piden por un sistema. El mensaje a los empleados cabe en dos palabras: toma algunos. Es el primer experimento de libertad, elegido precisamente porque el riesgo es bajo y la señal cultural es alta.",
+          "casoId": "origen-vacaciones"
+        },
+        {
+          "id": "cap-03-t02",
+          "texto": "El origen fue una incoherencia que un empleado señaló. La gente ya respondía correos por la noche, resolvía asuntos el fin de semana y trabajaba desde casa a cualquier hora. Nadie contaba esas horas extra. Entonces, ¿por qué contar con lupa los días de playa? Medir solo un lado de la balanza era absurdo. Si no se controlaba cuándo trabajabas de más, no tenía sentido controlar cuándo descansabas.",
+          "casoId": "origen-vacaciones"
+        },
+        {
+          "id": "cap-03-t03",
+          "texto": "Quitar la regla no significa dejar a la gente sin guía. Hacen falta dos cosas. Primero, que los líderes den ejemplo tomando vacaciones de verdad y contándolo; si el jefe no descansa nunca, nadie se atreverá. Segundo, fijar contexto: cuándo no conviene ausentarse, cómo coordinar con el equipo, cuánto es razonable. La libertad sin contexto genera parálisis; con contexto, genera criterio. La ausencia de política no es ausencia de conversación."
+        },
+        {
+          "id": "cap-03-t04",
+          "texto": "El riesgo real resultó ser el opuesto al esperado. El miedo era que la gente abusara y desapareciera medio año. Lo que pasó fue que muchos tomaban muy pocas vacaciones, no demasiadas. Sin un número que les dijera cuánto les tocaba, dudaban. Así, el trabajo del jefe pasó a ser empujar a la gente a descansar, no vigilar que no se pasara. Un giro que casi nadie anticipa.",
+          "casoId": "origen-vacaciones"
+        },
+        {
+          "id": "cap-03-t05",
+          "texto": "Por eso el ejemplo del líder es tan decisivo. Hastings toma varias semanas de vacaciones al año y lo hace visible, precisamente para autorizar al resto. En una cultura sin reglas, la conducta del jefe es la regla. Si el máximo responsable descansa y vuelve mejor, todos entienden que está permitido y que incluso se espera. El modelado sustituye al reglamento: se lidera con el ejemplo, no con el manual."
+        },
+        {
+          "id": "cap-03-t06",
+          "texto": "Lo contraintuitivo del capítulo es doble. Primero, quitar la regla no dispara el abuso que todos temen. Segundo, el peligro que sí aparece es el contrario: gente quemada que descansa de menos. La intuición de control (sin límites, la gente se aprovecha) resulta falsa en un equipo de profesionales. Tratados como adultos responsables, se comportan como tales, y a veces hay que recordarles que también deben cuidarse."
+        },
+        {
+          "id": "cap-03-t07",
+          "texto": "Este capítulo funciona como prueba de concepto. Netflix no empieza quitando el control más delicado (el dinero o las decisiones), sino el más inofensivo. Si la libertad de vacaciones funciona sin caos, se gana confianza para dar el siguiente paso. Es una estrategia de escalada: demostrar en lo pequeño que la libertad responsable produce buen comportamiento, antes de aplicarla donde hay más en juego. El orden de los capítulos refleja ese avance."
+        }
+      ],
+      "casos": [
+        {
+          "id": "origen-vacaciones",
+          "titulo": "La incoherencia que acabó con la política de vacaciones",
+          "entradilla": "Un empleado señaló una contradicción tan simple que la regla entera dejó de tener sentido.",
+          "cuerpo": "La política de vacaciones de Netflix murió por una observación de sentido común. Un empleado hizo notar una contradicción evidente. La empresa no llevaba ninguna cuenta de las horas que la gente trabajaba de más: nadie registraba los correos contestados a medianoche, las llamadas del domingo o las tardes resueltas desde casa con el portátil. El trabajo había desbordado hacía tiempo el horario de oficina.\n\nY sin embargo, la empresa sí llevaba una cuenta minuciosa de los días de vacaciones. Medía con lupa el descanso, pero no medía en absoluto el exceso de trabajo. Era absurdo controlar un lado de la balanza e ignorar el otro.\n\nHastings y su equipo aceptaron el argumento y dieron un paso radical: eliminar la política por completo. No más días asignados, no más recuento, no más solicitudes formales. El mensaje quedó reducido a una invitación: toma algunos.\n\nEl temor obvio era el abuso. ¿No desaparecería la gente meses enteros? No ocurrió. Con talento denso y franqueza ya instalados, los empleados actuaron con criterio. Lo que sí apareció fue el problema inverso: muchos tomaban muy pocas vacaciones, inseguros sin un número de referencia que les dijera cuánto era aceptable.\n\nPor eso el sistema exigió dos apoyos. Uno, el ejemplo de los líderes: Hastings toma varias semanas al año y lo cuenta, para autorizar al resto a descansar. Dos, el contexto: los jefes explican cuándo no conviene ausentarse y cómo coordinarse, en lugar de imponer un límite.\n\nEl caso se volvió emblemático porque demostró la tesis del pilar entero. Quitar una regla no genera caos si antes hay talento y confianza. Y a veces revela que el verdadero problema no era el exceso, sino el defecto."
+        },
+        {
+          "id": "ejemplo-lider-vacaciones",
+          "titulo": "Sin regla, la regla es la conducta del jefe",
+          "entradilla": "Al quitar la política de vacaciones, el ejemplo del líder sustituye al reglamento.",
+          "cuerpo": "Eliminar la política de vacaciones deja un vacío. Sin un número que diga cuántos días corresponden, ¿cómo sabe la gente qué es aceptable? Netflix descubrió que la respuesta no es un manual, sino la conducta observable de los líderes.\n\nEn una cultura sin reglas escritas, la gente busca señales en lo que hacen los jefes, no en lo que dicen. Si el líder no toma vacaciones nunca, contesta correos desde la playa y presume de no descansar, el mensaje implícito es que descansar está mal visto, por mucho que la política diga toma algunos. Nadie se atreverá.\n\nPor eso Hastings toma varias semanas de vacaciones al año y lo hace visible. No lo esconde ni lo minimiza: lo cuenta, precisamente para autorizar al resto. Su ejemplo funciona como permiso. Si el máximo responsable se desconecta y vuelve mejor, todos entienden que está permitido y hasta esperado.\n\nEl mecanismo revela una verdad general sobre quitar controles. Una regla eliminada no desaparece sin más; se sustituye por la norma que fija la conducta de los líderes. El contexto que dan los jefes, con palabras y sobre todo con actos, ocupa el lugar del reglamento.\n\nEste caso también explica por qué el riesgo real fue el contrario del temido. Sin ejemplo, la gente no abusaba: se paralizaba y tomaba muy pocas vacaciones, por miedo a parecer poco comprometida. El trabajo del jefe pasó a ser empujarlos a descansar. La libertad, sin la señal del líder, no se convierte en abuso, sino en inhibición. Y la señal más potente no es un memo, sino ver al jefe hacer lo que predica."
+        }
+      ],
+      "examen": {
+        "preguntas": [
+          {
+            "q": "¿Qué incoherencia motivó eliminar la política de vacaciones?",
+            "opciones": [
+              "Que los sueldos eran demasiado bajos",
+              "Que la competencia no tenía política",
+              "Que nadie usaba sus vacaciones",
+              "Que se contaban los días de descanso pero no las horas extra que la gente ya hacía"
+            ],
+            "correcta": 3,
+            "porque": "Si no se controlaban las horas extra fuera de horario, contar con lupa los días libres carecía de sentido."
+          },
+          {
+            "q": "¿Cuál resultó ser el riesgo real de quitar la política de vacaciones?",
+            "opciones": [
+              "Que la gente desaparecía medio año",
+              "Que muchos tomaban demasiado pocas vacaciones",
+              "Que subían los costes de viaje",
+              "Que caía la calidad del trabajo"
+            ],
+            "correcta": 1,
+            "porque": "El peligro no fue el abuso, sino que la gente descansara de menos por falta de un número de referencia."
+          },
+          {
+            "q": "¿Qué dos apoyos necesita la libertad de vacaciones para funcionar?",
+            "opciones": [
+              "El ejemplo de los líderes y el contexto sobre cuándo y cómo ausentarse",
+              "Un sistema de fichaje y un bono",
+              "Una app y un aprobador",
+              "Menos talento y más reglas"
+            ],
+            "correcta": 0,
+            "porque": "Sin ejemplo del jefe y sin contexto, la libertad genera dudas o parálisis en vez de criterio."
+          },
+          {
+            "q": "¿Por qué Netflix empezó a quitar controles precisamente por las vacaciones?",
+            "opciones": [
+              "Porque era el control con más riesgo",
+              "Porque lo exigía la ley",
+              "Porque era un caso de bajo riesgo y alta señal cultural, útil como prueba",
+              "Porque nadie tomaba vacaciones"
+            ],
+            "correcta": 2,
+            "porque": "Empezar por lo inofensivo demuestra que la libertad responsable funciona antes de aplicarla a lo delicado."
+          }
+        ],
+        "reflexion": "Si tu trabajo eliminara la política de vacaciones mañana, ¿tomarías más o menos días de los que tomas hoy? Explica qué dice eso sobre tu relación con el descanso."
+      }
+    },
+    {
+      "id": "cap-04",
+      "numero": 4,
+      "titulo": "Elimina las aprobaciones de gastos y viajes",
+      "tesis": "Netflix quita el control también sobre el dinero. La política entera cabe en cinco palabras: 'actúa en el mejor interés de Netflix'. El control llega después, por auditoría, no por permiso.",
+      "tarjetas": [
+        {
+          "id": "cap-04-t01",
+          "texto": "Tras las vacaciones, Netflix sube la apuesta y quita el control sobre el gasto. Elimina las políticas de gastos y las aprobaciones previas de viajes. En lugar de un manual de decenas de páginas, la norma entera cabe en cinco palabras: actúa en el mejor interés de Netflix. Cada persona decide qué vuelo, qué hotel o qué compra sirve mejor a la empresa, sin pedir permiso a nadie por adelantado.",
+          "casoId": "cinco-palabras"
+        },
+        {
+          "id": "cap-04-t02",
+          "texto": "El control no desaparece; se traslada en el tiempo. En vez de aprobar cada gasto por adelantado, Netflix revisa gastos al azar después, mediante auditorías por muestreo. Quien hace trampa es detectado y despedido. Es un cambio de filosofía: se pasa del permiso previo, que frena a todos, a la consecuencia posterior, que solo afecta a quien abusa. La confianza se da por defecto y se verifica de forma selectiva."
+        },
+        {
+          "id": "cap-04-t03",
+          "texto": "El corazón del capítulo es un cálculo, no una moral. Algunos empleados van a abusar; es inevitable. Pero el coste de esos pocos tramposos es menor que el coste de frenar a todos con burocracia. Los formularios, las aprobaciones y los controles cuestan tiempo, velocidad y motivación a cientos de personas honestas. Hastings prefiere pagar el precio del fraude ocasional que el precio, mayor y oculto, de la desconfianza generalizada.",
+          "casoId": "cinco-palabras"
+        },
+        {
+          "id": "cap-04-t04",
+          "texto": "Esto es lo contraintuitivo. La reacción normal ante un caso de fraude es añadir un control para que no vuelva a pasar. Netflix hace lo opuesto: acepta que habrá algo de fraude como coste asumible. Intentar impedir todo abuso sale carísimo, porque castiga a la mayoría honesta para atrapar a la minoría deshonesta. Tolerar un poco de pérdida es, en el cómputo total, la opción más rentable."
+        },
+        {
+          "id": "cap-04-t05",
+          "texto": "La libertad de gasto solo es viable sobre los pilares previos. Con densidad de talento, la mayoría son profesionales responsables que no abusarían. Con franqueza y transparencia, el que se pasa queda expuesto ante sus colegas. Y a menudo el fraude se cuenta abiertamente (sunshining): se explica por qué se despidió a alguien, para que el sistema aprenda. Sin esos cimientos, quitar el control del dinero sería una temeridad."
+        },
+        {
+          "id": "cap-04-t06",
+          "texto": "El beneficio buscado es la velocidad. Una organización que no pide permiso para gastar decide y se mueve más rápido que una atrapada en aprobaciones. Un comercial cierra un viaje clave en horas, no en días. Un equipo compra la herramienta que necesita sin esperar tres firmas. En mercados que cambian rápido, esa agilidad vale más que el ahorro que prometen los controles. La rapidez es una ventaja competitiva."
+        },
+        {
+          "id": "cap-04-t07",
+          "texto": "El capítulo continúa la escalada del pilar de quitar controles. Primero vacaciones, ahora dinero. Cada paso demuestra en algo más delicado que la libertad responsable produce buen comportamiento. Y cada paso prepara el siguiente. Si la gente puede gastar el dinero de la empresa con criterio, quizá también pueda tomar decisiones importantes sin aprobación, que es a donde apunta el libro más adelante. El control se suelta por etapas, no de golpe."
+        }
+      ],
+      "casos": [
+        {
+          "id": "cinco-palabras",
+          "titulo": "Cinco palabras en lugar de un manual de gastos",
+          "entradilla": "Netflix cambió su política de gastos por una sola frase y aceptó, a cambio, algo de fraude.",
+          "cuerpo": "La mayoría de las empresas gestiona el gasto con un grueso manual: qué clase de vuelo puedes tomar, cuánto puedes gastar en una cena, qué hoteles están permitidos, cuántas firmas necesita cada reembolso. Netflix tiró ese manual y lo sustituyó por una sola instrucción de cinco palabras: actúa en el mejor interés de Netflix.\n\nCon esa frase, cada empleado decide por su cuenta. Si un vuelo caro le permite llegar descansado a una negociación clave que traerá millones, lo toma. Si un vuelo barato es lo sensato, lo toma. El criterio sustituye a la regla. Y, sobre todo, nadie pide aprobación por adelantado.\n\nEl control no desaparece: se mueve al final. En vez de aprobar cada gasto antes, Netflix audita gastos al azar después. Quien abusa es detectado y despedido, a veces con el caso contado abiertamente para que el resto entienda dónde estaba el límite.\n\nEl núcleo del planteamiento es un cálculo frío. Hastings da por hecho que algunos van a hacer trampa. No lo niega ni pretende impedirlo del todo. Su argumento es que el coste de ese fraude ocasional es menor que el coste de frenar a toda la plantilla con burocracia. Un sistema de aprobaciones cuesta tiempo, velocidad y motivación a cientos de personas honestas para atrapar a unas pocas deshonestas. La cuenta no sale.\n\nLo contraintuitivo es que, tras un abuso, Netflix no añade una regla. Acepta la pérdida como precio de la agilidad. La lección del caso es que la libertad de gasto no descansa en la ingenuidad, sino en dos cosas: la densidad de talento, que hace responsable a la mayoría, y un cálculo que prioriza la velocidad del conjunto sobre el control total."
+        },
+        {
+          "id": "auditoria-vs-permiso",
+          "titulo": "Del permiso previo a la consecuencia posterior",
+          "entradilla": "Netflix no aprueba gastos por adelantado; audita después y asume el precio de algún fraude.",
+          "cuerpo": "El cambio de fondo del capítulo no es solo quitar el manual de gastos, sino mover el control en el tiempo. La empresa media controla el gasto antes de que ocurra: cada compra o viaje necesita aprobación previa, con formularios y firmas. Netflix hace lo contrario: no aprueba nada por adelantado y revisa después.\n\nEl mecanismo es la auditoría por muestreo. En lugar de vigilar cada gasto, se revisan algunos al azar tras haberse producido. Si aparece un abuso, la respuesta es contundente: se despide a quien hizo trampa. Y con frecuencia se aplica el sunshining, contar abiertamente por qué se le despidió, para que el resto de la organización entienda dónde estaba el límite sin necesidad de una nueva norma.\n\nLa diferencia parece técnica, pero es filosófica. El permiso previo trata a todos como sospechosos por adelantado y frena a la mayoría honesta para atrapar a la minoría deshonesta. La consecuencia posterior confía por defecto y solo actúa sobre quien traiciona esa confianza. La primera lógica prioriza el control; la segunda, la velocidad.\n\nDetrás hay un cálculo que el libro no disimula. Netflix acepta que habrá algo de fraude. No pretende eliminarlo del todo, porque hacerlo costaría más de lo que ahorra: la burocracia de aprobaciones consume tiempo, ralentiza decisiones y desmotiva a cientos de personas de fiar. Tolerar la pérdida ocasional es, en el cómputo total, más barato.\n\nLo que hace viable este esquema es la densidad de talento. En un equipo de profesionales responsables, el abuso es raro y la confianza se justifica. Sin ese cimiento, quitar la aprobación previa sería temerario. Con él, la auditoría posterior basta y la organización gana la agilidad que un mercado veloz exige."
+        }
+      ],
+      "examen": {
+        "preguntas": [
+          {
+            "q": "¿En qué consiste toda la política de gastos de Netflix?",
+            "opciones": [
+              "Un manual detallado con límites por categoría",
+              "La frase 'actúa en el mejor interés de Netflix'",
+              "Una app que aprueba cada compra",
+              "Un tope fijo por empleado y mes"
+            ],
+            "correcta": 1,
+            "porque": "Netflix sustituyó el manual por una sola instrucción de cinco palabras y confió en el criterio de cada persona."
+          },
+          {
+            "q": "¿Cómo controla Netflix el gasto sin aprobaciones previas?",
+            "opciones": [
+              "Con un aprobador por departamento",
+              "Prohibiendo los viajes caros",
+              "Con auditorías al azar después del gasto",
+              "Pidiendo tres firmas por reembolso"
+            ],
+            "correcta": 2,
+            "porque": "El control se traslada del permiso previo a la consecuencia posterior: se audita por muestreo y se despide a quien abusa."
+          },
+          {
+            "q": "¿Cuál es el argumento central para aceptar algo de fraude?",
+            "opciones": [
+              "Que frenar a todos con burocracia cuesta más que el fraude de unos pocos",
+              "Que el fraude es imposible de detectar",
+              "Que los honestos también hacen trampa",
+              "Que la ley lo obliga"
+            ],
+            "correcta": 0,
+            "porque": "El coste oculto de la desconfianza generalizada supera al del abuso ocasional."
+          },
+          {
+            "q": "¿Qué reacción contraintuitiva tiene Netflix tras descubrir un abuso de gastos?",
+            "opciones": [
+              "Añade una nueva regla para todos",
+              "Reduce los salarios del equipo",
+              "Elimina las auditorías",
+              "No añade regla y asume la pérdida como precio de la agilidad"
+            ],
+            "correcta": 3,
+            "porque": "En lugar de crear controles nuevos, acepta el fraude ocasional para no penalizar a la mayoría honesta."
+          }
+        ],
+        "reflexion": "En tu organización, ¿cuánto tiempo colectivo se gasta en aprobaciones para evitar el abuso de unos pocos? ¿Compensa el cálculo?"
+      }
+    },
+    {
+      "id": "cap-05",
+      "numero": 5,
+      "titulo": "Paga el tope del mercado",
+      "tesis": "Para reforzar la densidad de talento, paga a cada persona el tope de su mercado personal y concentra el dinero en los excepcionales. Un genio rinde más que varios buenos juntos.",
+      "tarjetas": [
+        {
+          "id": "cap-05-t01",
+          "texto": "El libro vuelve al pilar del talento, ahora con la palanca del dinero. La regla: paga a cada persona el tope de su mercado personal. No un poco por encima de la media, sino lo máximo que valdría fuera. Un empleado excepcional cobra como el mejor del mercado, y eso se paga con gusto porque su rendimiento lo justifica. Pagar bien no es un gasto: es la forma de sostener la densidad de talento en el tiempo.",
+          "casoId": "principio-estrella"
+        },
+        {
+          "id": "cap-05-t02",
+          "texto": "La justificación es el principio de la estrella. Hastings cita un estudio de 1968 sobre programadores: los mejores rendían muchísimo más que los medios. En trabajo creativo y complejo, el mejor no es dos veces mejor que el promedio. En sus palabras, los mejores son fácilmente diez veces mejores. Si uno vale por diez, tiene más sentido contratar a esa estrella y pagarla como a varios buenos que llenar el equipo de gente correcta.",
+          "casoId": "principio-estrella"
+        },
+        {
+          "id": "cap-05-t03",
+          "texto": "De ahí una decisión de gestión contraintuitiva. No repartas el presupuesto entre varios empleados correctos: concéntralo en uno excepcional. La intuición dice que más manos producen más; en el trabajo de alto rendimiento, una sola persona brillante produce más que el grupo, y además cuesta menos coordinarla, gestionarla y supervisarla. Menos gente, mejor pagada, rinde más que más gente, peor pagada. Es densidad de talento aplicada al bolsillo.",
+          "casoId": "principio-estrella"
+        },
+        {
+          "id": "cap-05-t04",
+          "texto": "Netflix elimina los bonos por desempeño. Parece un contrasentido en Silicon Valley. La lógica: un bono presupone que hoy ya sabes qué será importante mañana, y ata a la persona a objetivos que pueden quedar obsoletos. Además, la investigación sobre motivación sugiere que los bonos no mejoran el trabajo creativo y hasta lo empeoran. Netflix pone todo el dinero en el salario base, alto y seguro, y deja libre la energía creativa."
+        },
+        {
+          "id": "cap-05-t05",
+          "texto": "Otra práctica choca con la intuición. Netflix anima a su gente a atender llamadas de reclutadores y a averiguar cuánto valen fuera. En casi cualquier empresa, buscar ofertas se ve como deslealtad. Aquí es información útil: si un empleado descubre que vale más en el mercado, Netflix le sube el sueldo de forma proactiva para no perderlo. El objetivo es pagar el tope real en tiempo real, no esperar a que amenace con irse."
+        },
+        {
+          "id": "cap-05-t06",
+          "texto": "Todo esto refuerza el primer pilar desde otra dirección. El capítulo 1 decía a quién contratar; este dice cómo retenerlo. Pagar el tope del mercado mantiene alta la densidad de talento porque los excepcionales no tienen motivo económico para marcharse y los mediocres, que no justifican ese salario, no encajan. El sueldo se convierte en una herramienta para subir y sostener el nivel medio del equipo, no solo en una recompensa."
+        },
+        {
+          "id": "cap-05-t07",
+          "texto": "El resumen del capítulo es una apuesta clara: pocos, excelentes y muy bien pagados. Va contra el instinto de crecer sumando gente y contra la costumbre de los bonos. Pero se apoya en una idea coherente con todo el libro: en el trabajo creativo, el talento no se suma, se multiplica. Una estrella eleva a los demás y produce por varios. Concentrar recursos en ella no es elitismo; es la matemática del rendimiento."
+        }
+      ],
+      "casos": [
+        {
+          "id": "principio-estrella",
+          "titulo": "El principio de la estrella: uno excepcional vale por diez buenos",
+          "entradilla": "Un estudio de 1968 y una frase de Hastings sostienen por qué Netflix paga el tope del mercado a pocos.",
+          "cuerpo": "La política salarial de Netflix se apoya en una idea que Hastings llama el principio de la estrella. Su base es un estudio de 1968 sobre programadores informáticos. Al medir el rendimiento individual, la diferencia entre los mejores y los medios no era pequeña ni proporcional: los mejores producían muchísimo más, en una escala que rompía la intuición de que todos rinden más o menos parecido.\n\nHastings generaliza el hallazgo al trabajo creativo y complejo. En esas tareas, dice, el mejor no es dos veces mejor que el promedio. En sus propias palabras, los mejores son fácilmente diez veces mejores que el promedio. Una diferencia así lo cambia todo. Si una persona puede rendir por diez, la decisión inteligente no es contratar a diez empleados correctos, sino a esa única estrella y pagarla como a varios.\n\nDe ahí sale la política. Netflix paga a cada persona el tope de su mercado personal: lo máximo que podría ganar fuera. Y concentra el presupuesto en pocos excepcionales en lugar de repartirlo entre muchos adecuados. Menos gente, mejor pagada, con menos coordinación y supervisión, rinde más que un equipo grande y mediocre.\n\nDos decisiones acompañan al principio. Primera, eliminar los bonos por desempeño: presuponen que hoy sabes qué importará mañana y no mejoran el trabajo creativo; todo el dinero va al salario. Segunda, animar a la gente a conocer su valor de mercado hablando con reclutadores, para subirle el sueldo de forma proactiva antes de que se plantee irse.\n\nLo contraintuitivo es doble: no se reparte el dinero entre muchos, sino que se concentra en pocos; y no se premia con bonos variables, sino con salario alto y seguro. Todo por la misma matemática: en el trabajo creativo el talento se multiplica, no se suma."
+        },
+        {
+          "id": "sin-bonos",
+          "titulo": "Todo al salario: por qué Netflix elimina los bonos",
+          "entradilla": "Netflix quita los bonos por desempeño y anima a su gente a conocer su valor de mercado.",
+          "cuerpo": "En Silicon Valley el bono por desempeño se da por sentado. Netflix hizo lo contrario y lo eliminó, poniendo todo el dinero en el salario base. La decisión sorprende, pero es coherente con el principio de la estrella y con el resto del libro.\n\nEl argumento tiene dos partes. La primera es sobre información. Un bono ata la recompensa a objetivos fijados con antelación, y eso presupone que hoy ya sabes qué será importante dentro de un año. En un entorno que cambia rápido, esos objetivos caducan y la persona persigue metas que dejaron de tener sentido, en lugar de adaptarse a lo que la empresa necesita ahora. El salario alto y libre no impone esa camisa de fuerza.\n\nLa segunda parte es sobre motivación. La investigación que cita Hastings sugiere que, en el trabajo creativo, los bonos no mejoran el rendimiento y a veces lo empeoran, porque estrechan el foco y presionan hacia el corto plazo. Un profesional excepcional no rinde más por un bono; rinde más si está bien pagado, seguro y libre para pensar.\n\nA esto se suma una práctica poco común: Netflix anima a su gente a atender llamadas de reclutadores y a averiguar cuánto valen fuera. Donde otras empresas ven deslealtad, Netflix ve información. Si alguien descubre que su valor de mercado ha subido, la empresa le sube el sueldo de forma proactiva, antes de que amenace con irse.\n\nEl conjunto persigue una sola cosa: pagar el tope del mercado personal en tiempo real, con salario claro y alto, y sin la distorsión de los incentivos variables. Es la densidad de talento sostenida con dinero, tratando a los excepcionales como lo que son, activos que multiplican, no costes que minimizar."
+        }
+      ],
+      "examen": {
+        "preguntas": [
+          {
+            "q": "¿En qué consiste el principio de la estrella?",
+            "opciones": [
+              "En repartir el presupuesto entre muchos empleados buenos",
+              "En pagar bonos a todo el equipo",
+              "En que un empleado excepcional rinde mucho más que varios correctos, y conviene pagarlo como a varios",
+              "En contratar solo a recién graduados baratos"
+            ],
+            "correcta": 2,
+            "porque": "En el trabajo creativo el mejor rinde 'fácilmente diez veces más', así que compensa concentrar el pago en la estrella."
+          },
+          {
+            "q": "¿Por qué Netflix elimina los bonos por desempeño?",
+            "opciones": [
+              "Porque son ilegales",
+              "Porque son más caros que el salario",
+              "Porque a la gente no le gustan",
+              "Porque presuponen saber hoy qué importará mañana y no mejoran el trabajo creativo"
+            ],
+            "correcta": 3,
+            "porque": "El bono ata a objetivos que caducan y la investigación sugiere que no mejora, o empeora, el trabajo creativo."
+          },
+          {
+            "q": "¿Cómo reacciona Netflix si un empleado descubre que vale más en el mercado?",
+            "opciones": [
+              "Lo considera desleal y lo sanciona",
+              "Le sube el sueldo de forma proactiva para retenerlo",
+              "Espera a que reciba una oferta formal",
+              "Le reduce responsabilidades"
+            ],
+            "correcta": 1,
+            "porque": "Netflix quiere pagar el tope real en tiempo real, así que ajusta al alza en cuanto conoce el valor de mercado."
+          },
+          {
+            "q": "¿Qué decisión contraintuitiva propone el capítulo sobre el presupuesto salarial?",
+            "opciones": [
+              "Concentrarlo en pocos excepcionales en vez de repartirlo entre muchos correctos",
+              "Repartirlo equitativamente entre todos",
+              "Guardarlo como reserva",
+              "Destinarlo a beneficios y oficinas"
+            ],
+            "correcta": 0,
+            "porque": "Como una estrella rinde por varios, concentrar el dinero en ella produce más que diluirlo entre gente adecuada."
+          }
+        ],
+        "reflexion": "¿Conoces tu 'tope de mercado personal'? Escribe qué harías distinto si tu empresa te animara a averiguarlo en vez de penalizarte por buscarlo."
+      }
+    },
+    {
+      "id": "cap-06",
+      "numero": 6,
+      "titulo": "Abre los libros: transparencia",
+      "tesis": "Para subir la franqueza a escala de toda la empresa, comparte casi toda la información con casi toda la gente, incluidos los números sensibles. Y airea los errores en lugar de esconderlos.",
+      "tarjetas": [
+        {
+          "id": "cap-06-t01",
+          "texto": "El libro da la segunda vuelta al pilar de la franqueza, ahora a nivel de organización. La consigna es abrir los libros: compartir casi toda la información con casi toda la gente. Netflix comparte datos financieros detallados con sus empleados, incluso siendo empresa cotizada y aun antes de publicarlos al mercado. Asume el riesgo de filtraciones a cambio de algo mayor: tratar a la gente como adultos hace que se comporte como adultos."
+        },
+        {
+          "id": "cap-06-t02",
+          "texto": "La transparencia no es solo un gesto de confianza; produce mejores decisiones. Un empleado que conoce los números reales, la estrategia y los problemas puede decidir con criterio sin pedir permiso. La información es el combustible del pilar de la libertad: no se puede dar autonomía a alguien a quien se le oculta lo esencial. Abrir los libros y quitar controles son, en el fondo, la misma política vista desde dos ángulos."
+        },
+        {
+          "id": "cap-06-t03",
+          "texto": "El capítulo introduce el sunshining: airear los errores en vez de taparlos. La consigna es susurra los éxitos y grita los errores. Cuando alguien se equivoca, en especial un líder, lo cuenta abiertamente ante los demás. Esto parece arriesgado (mostrar debilidad), pero hace lo contrario: gana confianza y hace seguro que el resto admita sus propios fallos. Un error escondido se repite; un error aireado se convierte en lección colectiva.",
+          "casoId": "qwikster"
+        },
+        {
+          "id": "cap-06-t04",
+          "texto": "Aquí está lo contraintuitivo. Gritar tus propios errores aumenta tu autoridad en lugar de reducirla. El instinto dice que un líder debe proyectar infalibilidad; Netflix sostiene lo opuesto. El jefe que reconoce en voz alta una metedura de pata demuestra seguridad y honestidad, y da permiso a todos para hacer lo mismo. Esconder los fallos, en cambio, erosiona la confianza poco a poco, porque todos saben que existieron.",
+          "casoId": "qwikster"
+        },
+        {
+          "id": "cap-06-t05",
+          "texto": "El caso emblema es Qwikster, en 2011. Netflix subió mucho los precios y separó el DVD por correo del streaming en una marca aparte. Los clientes se rebelaron: perdió unos 800.000 suscriptores en un trimestre y la acción se desplomó. En 23 días revirtió el cambio. Lo notable no fue solo el error, sino la respuesta: Hastings lo airea, se disculpa en público y lo disecciona ante la empresa. El fracaso se volvió ejemplo de transparencia.",
+          "casoId": "qwikster"
+        },
+        {
+          "id": "cap-06-t06",
+          "texto": "La transparencia también se aplica a las personas. Cuando alguien es despedido, Netflix tiende a explicar por qué, en lugar de dejar que el rumor llene el vacío. Es incómodo, pero coherente con el pilar de la franqueza: si solo dices de alguien lo que dirías a su cara, no hay motivo para el secretismo. La información clara sobre las salidas evita el miedo difuso y las conjeturas que corroen a un equipo."
+        },
+        {
+          "id": "cap-06-t07",
+          "texto": "Abrir los libros solo es viable sobre los pilares previos. Con densidad de talento, la mayoría es de fiar y no filtra ni abusa de la información. Con franqueza ya instalada, compartir malas noticias no descoloca a nadie. Por eso este capítulo llega en la segunda vuelta, no al principio. La transparencia radical sería peligrosa en una empresa cualquiera; en una construida sobre talento y honestidad, se vuelve una ventaja."
+        }
+      ],
+      "casos": [
+        {
+          "id": "qwikster",
+          "titulo": "Qwikster (2011): el error que Hastings decidió gritar",
+          "entradilla": "El mayor tropiezo de Netflix se convirtió en su mejor lección de transparencia.",
+          "cuerpo": "En 2011 Netflix cometió el que muchos consideran su mayor error estratégico. Decidió subir los precios de forma abrupta, cerca de un 60% para quienes querían DVD y streaming, y separar los dos servicios. El negocio de DVD por correo pasaría a una marca nueva y aparte, Qwikster, mientras el streaming se quedaba con el nombre Netflix.\n\nLa reacción de los clientes fue furiosa. En un solo trimestre Netflix perdió alrededor de 800.000 suscriptores. La acción se desplomó; en los meses siguientes llegó a caer en torno a un 77%. Fue una crisis de reputación y de mercado a la vez, alimentada por la sensación de que la empresa despreciaba a sus usuarios.\n\nNetflix reaccionó rápido y dio marcha atrás con Qwikster en apenas 23 días. Pero lo que convierte el episodio en material del libro no es el error ni la reversión, sino la forma en que Hastings lo gestionó por dentro.\n\nEn vez de minimizarlo o repartir culpas, lo airea. Aplica lo que Netflix llama sunshining: susurra los éxitos y grita los errores. Se disculpa públicamente con los clientes y disecciona el fallo ante la propia empresa, explicando qué pensó, en qué se equivocó y qué aprendió.\n\nEl efecto interno fue el contrario al que teme la intuición. Reconocer un error tan grande, tan a la vista, no debilitó su autoridad: la reforzó. El equipo vio a su líder asumir un fallo mayúsculo con honestidad y sin excusas, y entendió que en Netflix admitir errores es seguro y esperado.\n\nLa moraleja del caso encaja con el capítulo entero. Un error escondido se pudre y se repite. Un error aireado se convierte en lección colectiva y en prueba de que la transparencia va en serio, incluso cuando duele."
+        },
+        {
+          "id": "abrir-numeros",
+          "titulo": "Abrir los números siendo empresa cotizada",
+          "entradilla": "Netflix comparte datos financieros sensibles con miles de empleados y asume el riesgo de filtración.",
+          "cuerpo": "La transparencia de Netflix va más lejos de lo que casi ninguna empresa cotizada se atreve. Comparte con sus empleados datos financieros detallados, incluidos algunos sensibles, y a veces antes de comunicarlos oficialmente al mercado. En una empresa que cotiza en bolsa, esto es delicado: una filtración podría infringir las normas de información privilegiada y provocar problemas legales.\n\nLa mayoría de las empresas concluye de ahí que lo prudente es restringir el acceso a los números a un círculo estrecho de directivos. Netflix concluye lo opuesto. Su apuesta es que tratar a la gente como adultos hace que se comporte como adultos. Si compartes con miles de personas información valiosa y confidencial, la inmensa mayoría responde con responsabilidad, no con traición.\n\nLa experiencia le dio la razón: pese al riesgo, las filtraciones fueron muy pocas. El coste potencial no se materializó, y a cambio la empresa ganó algo grande. Un empleado que conoce los números reales, la estrategia y los problemas puede decidir con criterio, sin pedir permiso, porque tiene el mismo contexto que su jefe.\n\nAsí, abrir los libros no es solo un gesto de confianza: es el combustible de la libertad. No se puede dar autonomía a alguien a quien se le oculta lo esencial. La transparencia y la ausencia de controles son la misma política vista desde dos ángulos.\n\nLo contraintuitivo es que el riesgo que todos temen (la filtración) resulta menor que el beneficio que casi nadie calcula (una organización entera capaz de decidir bien porque está informada). Y, como con los gastos, Netflix acepta una pequeña probabilidad de daño a cambio de una gran ganancia colectiva. La confianza dada por defecto se devuelve, casi siempre, con responsabilidad."
+        }
+      ],
+      "examen": {
+        "preguntas": [
+          {
+            "q": "¿Qué significa 'abrir los libros' en Netflix?",
+            "opciones": [
+              "Compartir casi toda la información, incluidos datos financieros sensibles, con casi toda la gente",
+              "Publicar solo lo que exige la ley",
+              "Dar acceso a los libros solo a los directivos",
+              "Contratar más auditores"
+            ],
+            "correcta": 0,
+            "porque": "Netflix comparte información detallada, incluso financiera y antes de publicarla, para que la gente decida con criterio."
+          },
+          {
+            "q": "¿Qué es el 'sunshining'?",
+            "opciones": [
+              "Un bono por buenos resultados",
+              "Airear los errores abiertamente en vez de esconderlos",
+              "Un programa de vacaciones",
+              "Una auditoría de gastos"
+            ],
+            "correcta": 1,
+            "porque": "La consigna 'susurra los éxitos y grita los errores' busca convertir cada fallo en lección colectiva."
+          },
+          {
+            "q": "En el caso Qwikster, ¿qué es lo que el libro destaca como ejemplar?",
+            "opciones": [
+              "Que Netflix nunca reconoció el error",
+              "Que se despidió a los responsables",
+              "Que el error no tuvo consecuencias",
+              "Que Hastings aireó el fallo, se disculpó y lo diseccionó ante la empresa"
+            ],
+            "correcta": 3,
+            "porque": "Lo notable no fue el error (800.000 suscriptores perdidos), sino la transparencia radical con que se gestionó."
+          },
+          {
+            "q": "¿Cuál es la idea contraintuitiva sobre reconocer errores?",
+            "opciones": [
+              "Que debilita la autoridad del líder",
+              "Que conviene esconderlos para no asustar al equipo",
+              "Que gritar los propios errores aumenta la confianza y la autoridad",
+              "Que solo los debe conocer recursos humanos"
+            ],
+            "correcta": 2,
+            "porque": "Admitir en voz alta un fallo demuestra seguridad y da permiso a todos para hacer lo mismo."
+          }
+        ],
+        "reflexion": "Piensa en un error que hayas escondido en el trabajo. ¿Qué habría cambiado si lo hubieras 'gritado' a tiempo, con lo aprendido?"
+      }
+    },
+    {
+      "id": "cap-07",
+      "numero": 7,
+      "titulo": "Decisiones sin aprobación del jefe",
+      "tesis": "Cuando ya no hay controles, decide quien más sabe, no quien manda. El 'capitán informado' es dueño de su apuesta, siembra disenso antes de decidir y no busca la aprobación del jefe.",
+      "tarjetas": [
+        {
+          "id": "cap-07-t01",
+          "texto": "El pilar de quitar controles da su segunda vuelta, ahora sobre las decisiones importantes. La regla rompe con la jerarquía habitual: no busques la aprobación de tu jefe. La persona más informada sobre un asunto decide, aunque el jefe piense distinto. El objetivo de un empleado no es complacer al jefe ni cubrirse las espaldas, sino tomar la mejor decisión posible para la empresa y cargar con ella.",
+          "casoId": "icarus"
+        },
+        {
+          "id": "cap-07-t02",
+          "texto": "La figura central es el capitán informado. Quien está más cerca de un asunto es su dueño: reúne opiniones, escucha a los expertos y decide. No es una decisión solitaria ni caprichosa; es una decisión informada tomada por quien mejor conoce el terreno. El jefe puede opinar, pero no manda sobre esa apuesta. Se invierte la lógica: la información, no el cargo, otorga el derecho a decidir.",
+          "casoId": "icarus"
+        },
+        {
+          "id": "cap-07-t03",
+          "texto": "Las decisiones se tratan como apuestas. Nadie acierta siempre; lo que importa es la cartera. Una apuesta bien razonada que sale mal no se castiga, porque castigarla enseñaría a la gente a no arriesgar y a no decidir. Lo que se evalúa es la calidad del razonamiento, no solo el resultado. Esta idea libera a la gente para tomar decisiones audaces sin miedo a que un mal resultado, dentro de una buena apuesta, cueste el puesto."
+        },
+        {
+          "id": "cap-07-t04",
+          "texto": "Decidir con libertad no es decidir a solas. Antes de una apuesta grande, el capitán siembra disenso: busca activamente a quien no está de acuerdo. Hace circular la idea, pregunta abiertamente qué está mal en ella, a veces pide a la gente que puntúe de 1 a 10 su desacuerdo. El objetivo es exponer los puntos ciegos antes de comprometerse. El acuerdo fácil es sospechoso; el disenso buscado es un insumo, no una amenaza.",
+          "casoId": "icarus"
+        },
+        {
+          "id": "cap-07-t05",
+          "texto": "El caso Icarus muestra el sistema funcionando. En Sundance, Adam Del Deo quiso pujar por el documental y consultó a su jefe de contenidos, Ted Sarandos. Sarandos se negó a decidir por él: le dijo que valorara la película por su cuenta y apostara. Del Deo pagó unos 4,6 millones de dólares, récord para un documental. Icarus ganó el Óscar en 2018. Una apuesta descentralizada, hecha sin permiso del jefe, que salió muy bien.",
+          "casoId": "icarus"
+        },
+        {
+          "id": "cap-07-t06",
+          "texto": "Lo contraintuitivo es lo que se espera del jefe. En Netflix, un jefe que revoca decisiones de su gente no demuestra autoridad: demuestra que ha fallado como líder. Su tarea no es aprobar, sino dar contexto para que su equipo decida bien solo. Si se ve obligado a intervenir a menudo, es señal de que no ha construido el criterio ni la información necesarios en su gente. El buen jefe interviene poco."
+        },
+        {
+          "id": "cap-07-t07",
+          "texto": "Este modelo solo aguanta sobre los pilares previos. Sin densidad de talento, delegar decisiones sería peligroso. Sin franqueza y transparencia, el capitán no tendría la información ni el disenso para decidir bien. Por eso descentralizar las decisiones llega tras pagar el tope del mercado y abrir los libros, no antes. La libertad de decidir es el fruto de todo lo anterior: gente excelente, informada y acostumbrada a decirse la verdad."
+        }
+      ],
+      "casos": [
+        {
+          "id": "icarus",
+          "titulo": "Icarus: una apuesta de 4,6 millones sin permiso del jefe",
+          "entradilla": "Un ejecutivo de documentales decidió solo una compra récord; el jefe se negó a decidir por él.",
+          "cuerpo": "El caso ilustra cómo Netflix descentraliza incluso las decisiones caras. La escena ocurre en el festival de Sundance. Adam Del Deo, director de programación de documentales originales de Netflix, quiere pujar por un documental llamado Icarus, sobre el dopaje en el deporte de élite. La cifra en juego es alta y sube en una puja competitiva.\n\nDel Deo hace lo que haría en casi cualquier empresa: acude a su superior, el jefe de contenidos Ted Sarandos, para que apruebe la operación. Y aquí llega el giro que define la cultura. Sarandos se niega a decidir por él. En vez de dar el visto bueno, le devuelve la responsabilidad: valora tú la película, decide cuánto vale y apuesta.\n\nDel Deo asume el papel de capitán informado. Él es quien mejor conoce el mercado de documentales, el filme y su potencial. Por tanto, la decisión es suya. Finalmente paga alrededor de 4,6 millones de dólares, una cifra récord para un documental en aquel momento.\n\nEl desenlace valida la apuesta: Icarus gana el Óscar al mejor documental en 2018. Pero el libro insiste en que la lección no depende del final feliz. El sistema no se juzga por si esta apuesta concreta salió bien, sino por si estaba bien tomada. Del Deo tenía la información, sopesó el riesgo y decidió como dueño del asunto.\n\nLo esencial es la conducta de Sarandos. Un jefe tradicional habría aprobado o vetado. El jefe de Netflix se aparta a propósito, porque su función no es decidir por su gente, sino construir el criterio y el contexto para que su gente decida sola. En esta cultura, un jefe que se ve obligado a aprobar cada apuesta importante no está ejerciendo poder: está admitiendo un fallo de liderazgo."
+        },
+        {
+          "id": "sembrar-disenso",
+          "titulo": "Sembrar disenso antes de una apuesta grande",
+          "entradilla": "El capitán informado no decide a solas: busca activamente a quien no está de acuerdo.",
+          "cuerpo": "La libertad de decidir sin aprobación del jefe podría confundirse con decidir en solitario y a capricho. Netflix añade una salvaguarda que impide justamente eso: antes de una apuesta importante, el capitán informado tiene que sembrar disenso, buscar de forma activa a quien piensa que se equivoca.\n\nEl mecanismo invierte el instinto humano. Lo normal es buscar apoyos para nuestra idea y rodearnos de quien nos da la razón. Aquí se hace lo contrario: se hace circular la idea entre colegas y se les pide explícitamente que la ataquen, que señalen sus puntos débiles. A veces se pide a la gente que puntúe de 1 a 10 cuánto está en desacuerdo con la propuesta. Cuanto más alto el desacuerdo, más valiosa la conversación.\n\nLa lógica es que el acuerdo fácil es sospechoso. Si nadie discrepa, probablemente nadie ha mirado el problema con suficiente atención, o la gente calla por cortesía. El disenso buscado expone los puntos ciegos antes de comprometer dinero y tiempo, cuando aún se puede corregir. Convierte la crítica en un insumo del proceso, no en una amenaza al que decide.\n\nEsto conecta con la idea de tratar las decisiones como apuestas. Como se sabe que algunas fallarán, lo que se puede controlar es la calidad del razonamiento previo. Sembrar disenso es la forma de mejorar ese razonamiento: obliga a defender la apuesta contra sus mejores objeciones antes de hacerla.\n\nEl capitán sigue siendo el dueño de la decisión; nadie le quita esa responsabilidad. Pero decide después de haber invitado, de verdad, a que le lleven la contraria. Libertad para decidir no significa aislamiento: significa reunir toda la información y todo el desacuerdo posibles, y luego cargar uno mismo con la apuesta."
+        }
+      ],
+      "examen": {
+        "preguntas": [
+          {
+            "q": "¿Quién toma la decisión sobre un asunto en el modelo Netflix?",
+            "opciones": [
+              "El jefe de mayor rango",
+              "El departamento de finanzas",
+              "Un comité de aprobación",
+              "La persona más informada sobre ese asunto, el 'capitán informado'"
+            ],
+            "correcta": 3,
+            "porque": "Es la información, no el cargo, la que otorga el derecho a decidir y a cargar con la apuesta."
+          },
+          {
+            "q": "En el caso Icarus, ¿qué hizo Ted Sarandos cuando Del Deo pidió aprobación?",
+            "opciones": [
+              "Se negó a decidir y le pidió que valorara y apostara él mismo",
+              "Aprobó la compra de inmediato",
+              "Vetó la operación por cara",
+              "Convocó un comité"
+            ],
+            "correcta": 0,
+            "porque": "Sarandos devolvió la responsabilidad al capitán informado en lugar de decidir por él; Del Deo pagó 4,6 M USD."
+          },
+          {
+            "q": "¿Por qué una apuesta bien razonada que sale mal no se castiga?",
+            "opciones": [
+              "Porque el resultado no importa nunca",
+              "Porque siempre se recupera el dinero",
+              "Porque castigarla enseñaría a la gente a no arriesgar ni decidir",
+              "Porque el jefe asume la culpa"
+            ],
+            "correcta": 2,
+            "porque": "Se evalúa la calidad del razonamiento; penalizar buenas apuestas fallidas mataría la iniciativa."
+          },
+          {
+            "q": "¿Qué significa que un jefe tenga que revocar decisiones de su gente?",
+            "opciones": [
+              "Que ejerce bien su autoridad",
+              "Que ha fallado como líder al no dar contexto para que decidan solos",
+              "Que el equipo es demasiado autónomo",
+              "Que hay que añadir más aprobaciones"
+            ],
+            "correcta": 1,
+            "porque": "La tarea del jefe es dar contexto, no aprobar; si interviene mucho, no construyó el criterio de su equipo."
+          }
+        ],
+        "reflexion": "Recuerda una decisión que tuviste que 'subir' para que la aprobara tu jefe. Si hubieras sido el capitán informado, ¿habrías decidido igual? ¿Mejor o peor?"
+      }
+    },
+    {
+      "id": "cap-08",
+      "numero": 8,
+      "titulo": "El test del imprescindible",
+      "tesis": "Para llevar la densidad de talento al máximo, mantén en cada puesto a alguien por quien pelearías. Al resto, indemnización generosa ya. Netflix es un equipo deportivo, no una familia.",
+      "tarjetas": [
+        {
+          "id": "cap-08-t01",
+          "texto": "El pilar del talento llega a su forma más dura: el Keeper Test, o test del imprescindible. El jefe se pregunta de cada persona: si me dijera que se va a un puesto similar en otra empresa, ¿pelearía duro por retenerla? Si la respuesta es no, la conclusión es clara: dale una indemnización generosa ahora y busca a una estrella para ese puesto. Es la herramienta que mantiene el nivel del equipo siempre alto.",
+          "casoId": "keeper-test"
+        },
+        {
+          "id": "cap-08-t02",
+          "texto": "La metáfora que lo sostiene es incómoda: Netflix es un equipo deportivo profesional, no una familia. En una familia te quedas pase lo que pase; en un equipo profesional, cada posición la ocupa el mejor jugador disponible, y el entrenador tiene la obligación de buscarlo. No hay lealtad por antigüedad ni por afecto. El vínculo es de alto rendimiento mutuo mientras dure, no de pertenencia incondicional. Suena frío, y el libro no lo disimula.",
+          "casoId": "keeper-test"
+        },
+        {
+          "id": "cap-08-t03",
+          "texto": "La frase emblema del capítulo es que el rendimiento apenas adecuado recibe una indemnización generosa. No se trata de castigar a nadie: el empleado correcto no ha hecho nada mal, simplemente no es excepcional para ese puesto. Por eso se le paga bien al salir. La generosidad no es un detalle amable, sino una pieza del sistema: hace posible subir el listón de forma constante sin crueldad ni drama.",
+          "casoId": "keeper-test"
+        },
+        {
+          "id": "cap-08-t04",
+          "texto": "La indemnización generosa cumple una función psicológica clave: quita el miedo. Si despedir es caro y humano, y no hay planes de mejora eternos ni humillación, la gente teme menos perder el empleo y el jefe duda menos en actuar. Muchas empresas mantienen a empleados mediocres durante años por evitar el mal trago de despedir. Netflix paga bien para poder decidir con agilidad y mantener la densidad de talento intacta."
+        },
+        {
+          "id": "cap-08-t05",
+          "texto": "El test también sirve al empleado. Existe el Keeper Test Prompt: cualquiera puede preguntar a su jefe cuánto pelearía por retenerlo si dijera que se va. La respuesta le dice, sin rodeos, dónde está. Es franqueza aplicada a la propia posición. En lugar de vivir en la incertidumbre, el empleado obtiene información honesta que le permite mejorar, negociar o buscar otro sitio donde sí sea imprescindible.",
+          "casoId": "keeper-test"
+        },
+        {
+          "id": "cap-08-t06",
+          "texto": "Lo contraintuitivo golpea de frente a la intuición moral. Despedir a un empleado sólido, pero no estelar, con una indemnización generosa, es más justo con el equipo, e incluso con él, que retenerlo por pena. Al equipo, porque mantiene alta la densidad de talento. A él, porque lo empuja a un sitio donde brille en vez de dejarlo estancado en un puesto que le queda grande. La antigüedad y la lealtad no se premian por sí solas."
+        },
+        {
+          "id": "cap-08-t07",
+          "texto": "El Keeper Test cierra la tercera vuelta al pilar del talento. El capítulo 1 dio la idea (densidad), el 5 la palanca del dinero (tope de mercado), y este la herramienta operativa para sostenerla en el tiempo. Es el más exigente de los tres porque obliga a actuar sobre personas concretas, no sobre principios. Sin él, la densidad de talento se degrada poco a poco; con él, se mantiene, aunque el coste humano es real y el libro lo reconoce."
+        }
+      ],
+      "casos": [
+        {
+          "id": "keeper-test",
+          "titulo": "El Keeper Test: la pregunta que sostiene la densidad de talento",
+          "entradilla": "Una sola pregunta decide quién se queda, y una indemnización generosa hace posible actuar sin crueldad.",
+          "cuerpo": "El Keeper Test, o test del imprescindible, es la herramienta más dura y más citada del libro. Consiste en una pregunta que cada jefe debe hacerse sobre cada miembro de su equipo: si esta persona me dijera hoy que se marcha a un puesto similar en otra empresa, ¿pelearía con fuerza por retenerla?\n\nSi la respuesta es sí, esa persona es una guardiana, alguien que hay que conservar. Si la respuesta es no, la conclusión de Netflix es tajante: no esperes a que se vaya ni la mantengas por inercia. Dale una indemnización generosa ahora y usa ese puesto para buscar a una estrella.\n\nLa lógica descansa en una metáfora explícita. Netflix no es una familia, es un equipo deportivo profesional. En una familia se pertenece pase lo que pase. En un equipo de élite, cada posición la ocupa el mejor jugador disponible, y el entrenador tiene la obligación de garantizarlo. La lealtad no viene de la antigüedad ni del afecto, sino del rendimiento mutuo mientras dura.\n\nDe ahí la frase emblema: el rendimiento apenas adecuado recibe una indemnización generosa. El empleado correcto no ha hecho nada malo; simplemente no es excepcional para ese puesto. Por eso se le paga bien al salir. Esa generosidad no es sentimentalismo: es lo que permite subir el listón de forma constante sin humillación ni planes de mejora interminables, y lo que quita el miedo que paraliza a otras empresas a la hora de despedir.\n\nEl test tiene además una versión para el empleado, el Keeper Test Prompt: cualquiera puede preguntar a su jefe cuánto pelearía por retenerlo. La respuesta, franca, le dice dónde está.\n\nLo contraintuitivo es que dejar ir con generosidad a un profesional sólido resulta más justo, para el equipo y para él, que retenerlo por pena en un puesto que le queda grande."
+        },
+        {
+          "id": "indemnizacion-generosa",
+          "titulo": "La indemnización generosa como palanca, no como gasto",
+          "entradilla": "Pagar bien al que se va es lo que permite a Netflix subir el listón sin crueldad ni parálisis.",
+          "cuerpo": "El Keeper Test tendría un problema práctico si despedir fuera doloroso y humillante: la gente evitaría hacerlo. Netflix resuelve ese problema con una pieza que parece un detalle amable y en realidad es estructural: la indemnización generosa.\n\nLa frase emblema del capítulo lo condensa: el rendimiento apenas adecuado recibe una indemnización generosa. La clave está en las dos partes. Apenas adecuado significa que la persona no ha hecho nada malo; simplemente no es excepcional para ese puesto. Y generosa significa varios meses de sueldo, no el mínimo legal. Se paga bien precisamente a quien no ha fallado.\n\nEsa generosidad cumple varias funciones a la vez. Primero, quita el miedo al despido en toda la plantilla: si perder el puesto no es una catástrofe personal, la gente teme menos y trabaja con más libertad. Segundo, elimina la necesidad de planes de mejora eternos, esos procesos largos y humillantes con los que otras empresas retienen durante años a empleados que no encajan. Tercero, libera al jefe para actuar con agilidad; no mantiene por pena o por evitar el mal trago a alguien que, con el test en la mano, no retendría.\n\nEl resultado es que Netflix puede subir el listón de forma constante sin crueldad ni drama. La densidad de talento se mantiene alta no a base de dureza, sino a base de decencia bien diseñada: se paga bien a quien se va.\n\nLo contraintuitivo es que la generosidad económica es lo que hace posible la exigencia. Sin ella, el Keeper Test sería inhumano o inaplicable. Con ella, dejar ir a un profesional sólido deja de ser un castigo y se convierte en una transición digna, para el equipo, que conserva su nivel, y para la persona, empujada a un sitio donde pueda ser imprescindible."
+        }
+      ],
+      "examen": {
+        "preguntas": [
+          {
+            "q": "¿En qué consiste el Keeper Test?",
+            "opciones": [
+              "En evaluar el desempeño anual con una nota",
+              "En preguntarse si pelearías por retener a alguien que dijera que se va",
+              "En medir las horas trabajadas",
+              "En comparar salarios con el mercado"
+            ],
+            "correcta": 1,
+            "porque": "Si no pelearías por retener a la persona, la política es darle una indemnización generosa y buscar una estrella."
+          },
+          {
+            "q": "¿Qué metáfora usa Netflix para su relación con los empleados?",
+            "opciones": [
+              "Una familia unida pase lo que pase",
+              "Un ejército jerárquico",
+              "Un equipo deportivo profesional donde cada puesto es del mejor disponible",
+              "Una comunidad de amigos"
+            ],
+            "correcta": 2,
+            "porque": "En un equipo profesional la lealtad viene del rendimiento mutuo, no de la antigüedad ni el afecto."
+          },
+          {
+            "q": "¿Qué función cumple la indemnización generosa al despedir?",
+            "opciones": [
+              "Cumplir un mínimo legal",
+              "Premiar la antigüedad",
+              "Ahorrar dinero a la empresa",
+              "Quitar el miedo y permitir subir el listón sin crueldad ni drama"
+            ],
+            "correcta": 3,
+            "porque": "Pagar bien al que se va hace posible actuar con agilidad y mantener alta la densidad de talento sin humillación."
+          },
+          {
+            "q": "¿Cuál es la idea contraintuitiva del capítulo?",
+            "opciones": [
+              "Que dejar ir con generosidad a un empleado sólido, pero no estelar, es más justo que retenerlo por pena",
+              "Que hay que retener a todos por lealtad",
+              "Que la antigüedad debe premiarse siempre",
+              "Que despedir nunca es necesario"
+            ],
+            "correcta": 0,
+            "porque": "Retener por pena estanca a la persona y baja la densidad del equipo; soltarla bien pagada beneficia a ambos."
+          }
+        ],
+        "reflexion": "Aplícate el Keeper Test Prompt: si le preguntaras hoy a tu jefe cuánto pelearía por retenerte, ¿qué crees que respondería y por qué?"
+      }
+    },
+    {
+      "id": "cap-09",
+      "numero": 9,
+      "titulo": "Un círculo de feedback",
+      "tesis": "Para llevar la franqueza al máximo, Netflix la vuelve rutina con mecanismos concretos: 360 por escrito y con firma, y '360 en vivo' donde cada persona recibe feedback a la cara.",
+      "tarjetas": [
+        {
+          "id": "cap-09-t01",
+          "texto": "El pilar de la franqueza da su tercera vuelta. Ya no basta con dar permiso para decir la verdad; hay que institucionalizarla para que ocurra siempre y no dependa del valor de cada uno. Netflix la convierte en rutina con mecanismos concretos, los círculos de feedback. La franqueza deja de ser un momento excepcional y se vuelve una práctica regular del equipo, tan normal como una reunión de planificación."
+        },
+        {
+          "id": "cap-09-t02",
+          "texto": "La primera herramienta es el 360 por escrito, pero con una diferencia clave: se firma. Nada de anonimato. Cada persona escribe su feedback sobre los demás con su nombre encima, en formato de empezar, parar y seguir. Firmar obliga a ser constructivo y responsable de lo que dices. Es lo contrario de la encuesta anónima habitual, donde uno puede lanzar dardos sin dar la cara y el destinatario no puede ni preguntar ni aclarar.",
+          "casoId": "360-en-vivo"
+        },
+        {
+          "id": "cap-09-t03",
+          "texto": "La segunda herramienta es el 360 en vivo. El equipo se reúne, a menudo fuera de la oficina y durante horas, y por turnos cada persona escucha feedback de sus colegas a la cara. Qué debería empezar a hacer, qué parar, qué seguir. Es intenso y exige preparación, pero produce una honestidad que ningún formulario alcanza. Decirlo mirando a los ojos, en un entorno seguro, cambia por completo la calidad de la conversación.",
+          "casoId": "360-en-vivo"
+        },
+        {
+          "id": "cap-09-t04",
+          "texto": "Aquí está lo contraintuitivo. El feedback anónimo, que casi todas las empresas usan por considerarlo más seguro, es en realidad peor que el firmado. El anonimato vuelve la crítica difusa, política y a veces cobarde; nadie se hace responsable y el que la recibe no puede dialogar. Poner el nombre y decirlo en persona da información más honesta y más útil, no más conflicto. La transparencia mejora el feedback en vez de envenenarlo.",
+          "casoId": "360-en-vivo"
+        },
+        {
+          "id": "cap-09-t05",
+          "texto": "El objetivo es matar el ritual anual de recursos humanos. En muchas empresas el feedback es un trámite una vez al año, con formularios que nadie recuerda. Netflix quiere lo opuesto: crítica constante, integrada en el trabajo diario, que llega cuando aún se puede corregir el rumbo. Un feedback a tiempo vale más que un informe perfecto seis meses tarde. La frecuencia importa tanto como el contenido."
+        },
+        {
+          "id": "cap-09-t06",
+          "texto": "Estos mecanismos aplican al grupo el modelo 4A del capítulo 2. Empezar, parar y seguir es feedback accionable. El entorno seguro y la intención declarada de ayudar cumplen el Aim to assist. Y quien recibe agradece y decide qué aplica. Los círculos de feedback no son una idea nueva, sino la puesta en escena colectiva y regular de la franqueza que el libro ya había defendido a nivel individual."
+        },
+        {
+          "id": "cap-09-t07",
+          "texto": "Los círculos de feedback solo funcionan sobre los otros pilares. Sin densidad de talento, la crítica constante entre gente insegura genera miedo, no mejora. Sin la costumbre de la franqueza ya instalada, una cena de 360 en vivo sería un campo de batalla. Por eso este mecanismo llega en la tercera vuelta, cuando el equipo ya está formado por profesionales acostumbrados a decirse la verdad. Es la franqueza llevada a su forma más exigente y más útil."
+        }
+      ],
+      "casos": [
+        {
+          "id": "360-en-vivo",
+          "titulo": "El 360 en vivo: feedback firmado y a la cara, no anónimo",
+          "entradilla": "Netflix sustituye la encuesta anónima anual por crítica con nombre y apellido, muchas veces en persona.",
+          "cuerpo": "La mayoría de las empresas gestiona el feedback de una forma que Netflix considera equivocada: una vez al año, mediante encuestas anónimas de 360 grados. Se cree que el anonimato protege a quien opina y hace la crítica más honesta. Netflix sostiene lo contrario y diseña dos mecanismos opuestos a esa costumbre.\n\nEl primero es el 360 por escrito con firma. Cada persona evalúa a sus colegas, pero pone su nombre encima de cada comentario. No hay anonimato. El formato es sencillo: qué debería empezar a hacer esa persona, qué debería parar y qué debería seguir. Firmar cambia el tono. Cuando das la cara, evitas el dardo gratuito y te obligas a ser constructivo, porque tendrás que sostener lo que dijiste.\n\nEl segundo, más intenso, es el 360 en vivo. El equipo se reúne, con frecuencia fuera de la oficina y durante varias horas. Por turnos, cada persona se sienta a escuchar el feedback de sus compañeros, dicho a la cara, siguiendo el mismo esquema de empezar, parar y seguir. Requiere preparación y un entorno seguro, pero produce una honestidad que ningún formulario alcanza.\n\nLa tesis del caso es contraintuitiva. El anonimato, que parece más seguro, empeora el feedback: lo vuelve difuso, político y a veces cobarde, y el que lo recibe no puede preguntar ni aclarar nada. Poner el nombre y decirlo en persona da información más honesta y más útil, no más conflicto.\n\nEstos círculos convierten la franqueza en rutina. En vez de un trámite anual que nadie recuerda, la crítica se vuelve una práctica regular que llega a tiempo para corregir el rumbo. Es la aplicación colectiva del modelo 4A: accionable, con intención de ayudar, agradecida y con la decisión final en quien la recibe. Solo es viable, eso sí, entre profesionales ya acostumbrados a la franqueza."
+        },
+        {
+          "id": "matar-ritual-anual",
+          "titulo": "Matar el ritual anual de feedback",
+          "entradilla": "Netflix cambia la evaluación anual de recursos humanos por crítica constante y a tiempo.",
+          "cuerpo": "En la mayoría de las empresas, el feedback tiene una fecha en el calendario: una vez al año, la evaluación de desempeño. Recursos humanos reparte formularios, se rellenan casillas, se asignan notas y se archiva todo hasta el año siguiente. El capítulo sostiene que ese ritual es casi inútil, y Netflix lo sustituye por otra cosa.\n\nEl problema del feedback anual es el tiempo. Una crítica que llega meses después del hecho ya no sirve para corregir el rumbo: el proyecto terminó, el error se consolidó, el momento pasó. Un feedback perfecto seis meses tarde vale menos que uno imperfecto a tiempo. La frecuencia importa tanto como el contenido.\n\nPor eso Netflix integra la crítica en el trabajo diario y la ordena con mecanismos regulares. Uno es el 360 por escrito con firma, en formato de empezar, parar y seguir: qué debería empezar a hacer cada persona, qué debería dejar de hacer y qué debería mantener. Otro es el 360 en vivo, la reunión donde ese feedback se dice a la cara. Ninguno espera a fin de año.\n\nEste esquema aplica al grupo, de forma sistemática, el modelo 4A del segundo capítulo. Empezar, parar y seguir es feedback accionable. El entorno seguro y la intención de ayudar cumplen el Aim to assist. Y quien recibe agradece y decide qué aplica. No es una idea nueva, sino la puesta en escena regular de la franqueza que el libro ya defendía.\n\nEl objetivo último es cultural: que la crítica deje de ser un evento excepcional y temido, y se vuelva una rutina tan normal como una reunión de planificación. Cuando la franqueza es constante, los problemas se corrigen mientras aún son pequeños, y nadie acumula un año de reproches para soltarlos de golpe en una casilla."
+        }
+      ],
+      "examen": {
+        "preguntas": [
+          {
+            "q": "¿Qué distingue al 360 por escrito de Netflix de una encuesta habitual?",
+            "opciones": [
+              "Que es anónimo",
+              "Que lo rellena solo el jefe",
+              "Que se firma con nombre, sin anonimato",
+              "Que se hace una vez cada dos años"
+            ],
+            "correcta": 2,
+            "porque": "Firmar obliga a ser constructivo y responsable de lo que se dice, al contrario que el anonimato."
+          },
+          {
+            "q": "¿En qué consiste el '360 en vivo'?",
+            "opciones": [
+              "Una reunión donde cada persona recibe feedback de sus colegas a la cara",
+              "Un informe automático de rendimiento",
+              "Una encuesta online trimestral",
+              "Una evaluación del jefe a solas"
+            ],
+            "correcta": 0,
+            "porque": "El equipo se reúne, a menudo fuera de la oficina, y por turnos cada uno escucha crítica directa siguiendo empezar/parar/seguir."
+          },
+          {
+            "q": "¿Por qué Netflix considera que el feedback anónimo es peor que el firmado?",
+            "opciones": [
+              "Porque es más caro",
+              "Porque vuelve la crítica difusa y política, y el que la recibe no puede dialogar",
+              "Porque tarda más",
+              "Porque lo prohíbe la ley"
+            ],
+            "correcta": 1,
+            "porque": "El anonimato quita responsabilidad y diálogo; firmar y decirlo en persona da información más honesta y útil."
+          },
+          {
+            "q": "¿Qué busca sustituir el círculo de feedback?",
+            "opciones": [
+              "El salario alto",
+              "Las auditorías de gasto",
+              "Las reuniones de equipo",
+              "El ritual anual de recursos humanos por crítica constante y a tiempo"
+            ],
+            "correcta": 3,
+            "porque": "Netflix quiere feedback frecuente e integrado en el día a día, que llega cuando aún se puede corregir el rumbo."
+          }
+        ],
+        "reflexion": "Imagina que mañana tuvieras un '360 en vivo' con tu equipo. ¿A quién te costaría más darle feedback a la cara, y qué le dirías?"
+      }
+    },
+    {
+      "id": "cap-10",
+      "numero": 10,
+      "titulo": "Liderar con contexto, no con control",
+      "tesis": "Con talento, franqueza y transparencia, el líder deja de controlar decisiones y pasa a dar contexto. El lema: 'muy alineados, poco acoplados'. El mejor jefe toma menos decisiones, no más.",
+      "tarjetas": [
+        {
+          "id": "cap-10-t01",
+          "texto": "El pilar de quitar controles llega a su forma final y redefine qué es liderar. El jefe ya no controla las decisiones: da contexto. Su trabajo es explicar la estrategia, el objetivo, los datos y las prioridades con tanta claridad que su gente decida bien sin él. Se lidera con contexto, no con control. El líder pasa de ser el que aprueba a ser el que informa e inspira; la decisión queda en manos de quien hace el trabajo.",
+          "casoId": "alineados-acoplados"
+        },
+        {
+          "id": "cap-10-t02",
+          "texto": "El lema que resume el modelo es muy alineados, poco acoplados. Alineación fuerte: todos comparten el mismo norte, la misma estrategia y los mismos valores, gracias al contexto que da el líder. Acoplamiento flojo: los equipos ejecutan con mínima coordinación y sin pedirse permiso unos a otros. La imagen es la de un banco de peces que se mueve junto sin un jefe que dirija cada giro. Alineados en el qué, libres en el cómo.",
+          "casoId": "alineados-acoplados"
+        },
+        {
+          "id": "cap-10-t03",
+          "texto": "Esto invierte la pirámide organizativa. En la empresa tradicional, las decisiones suben hasta la cúspide y las órdenes bajan. En Netflix, la información baja en forma de contexto y las decisiones se toman abajo, cerca del trabajo. El jefe no está encima como control, sino detrás como fuente de contexto. Su éxito no se mide por cuántas decisiones toma, sino por lo bien que decide su equipo sin consultarle."
+        },
+        {
+          "id": "cap-10-t04",
+          "texto": "Cuando alguien hace una tontería, el líder no lo culpa: se pregunta qué contexto faltó. Es un cambio de reflejo importante. Un error del equipo se lee como un fallo de información del jefe, no como una torpeza del empleado. En lugar de añadir un control para que no se repita (el instinto habitual), el líder mejora el contexto que dio. Así el sistema aprende sin volverse más burocrático a cada error."
+        },
+        {
+          "id": "cap-10-t05",
+          "texto": "El libro es honesto sobre los límites del método, y aquí está lo contraintuitivo. Liderar con contexto no sirve en todas partes. En entornos donde un error mata o es irreversible (un quirófano, una cabina de avión, una central nuclear), hace falta control y prevención de errores, no libertad creativa. El contexto es la herramienta correcta cuando el objetivo es innovar y equivocarse es recuperable. El control no es malo en sí; es cuestión de para qué.",
+          "casoId": "alineados-acoplados"
+        },
+        {
+          "id": "cap-10-t06",
+          "texto": "Que el mejor jefe tome menos decisiones va contra la imagen habitual del líder heroico. En muchas culturas, mandar mucho es sinónimo de liderar. Netflix lo invierte: un jefe que decide todo es un cuello de botella y una señal de que no ha construido el criterio de su gente. El buen líder se hace, en cierto sentido, prescindible en lo operativo, para dedicarse a fijar el rumbo y el contexto. Su valor está en lo que habilita, no en lo que controla."
+        },
+        {
+          "id": "cap-10-t07",
+          "texto": "Este capítulo es la síntesis de todo el libro. Liderar con contexto solo es posible si ya existen los otros pilares. Densidad de talento: gente capaz de decidir bien. Franqueza y transparencia: la información y la verdad que hacen posible el contexto. Sin esos cimientos, quitar el control produciría caos. Con ellos, produce velocidad, innovación y una organización que se mueve unida sin que nadie tenga que dar cada orden."
+        }
+      ],
+      "casos": [
+        {
+          "id": "alineados-acoplados",
+          "titulo": "Muy alineados, poco acoplados: la pirámide invertida",
+          "entradilla": "El lema que resume cómo Netflix crece rápido sin caos ni cuellos de botella de aprobación.",
+          "cuerpo": "El capítulo final sobre control redefine el papel del jefe con una frase: muy alineados, poco acoplados. Es el principio que permite a Netflix descentralizar las decisiones sin desintegrarse.\n\nLa primera mitad, muy alineados, se refiere a la dirección. Todos los equipos comparten el mismo norte: la estrategia, las prioridades y los valores de la empresa. Esa alineación no se impone con órdenes, sino con contexto. El trabajo principal del líder es explicar el qué y el porqué con tanta claridad que cada persona pueda tomar decisiones coherentes con el conjunto sin tener que preguntar.\n\nLa segunda mitad, poco acoplados, se refiere a la ejecución. Una vez que todos comparten el contexto, los equipos actúan con gran autonomía y mínima coordinación entre sí. No se piden permiso unos a otros ni encadenan aprobaciones. La imagen que usa el libro es la de un banco de peces: se mueve junto, gira a la vez, sin que ningún pez dirija a los demás. Coordinación sin control central.\n\nEsto invierte la pirámide tradicional. En vez de que las decisiones suban a la cúspide y las órdenes bajen, la información baja como contexto y las decisiones se toman abajo, cerca del trabajo. El jefe deja de ser un aprobador y se convierte en una fuente de contexto. Cuando alguien se equivoca, no busca culpables: se pregunta qué contexto faltó y lo mejora.\n\nEl libro añade una advertencia honesta y contraintuitiva. Este modelo no vale para todo. Donde un error es catastrófico o irreversible (un quirófano, un avión, una central nuclear), el control y la prevención de errores son lo correcto. Liderar con contexto es la herramienta de la innovación, no de la seguridad crítica.\n\nLa lección de fondo cierra el libro: el mejor jefe no es el que más decide, sino el que consigue que su equipo decida bien sin él."
+        },
+        {
+          "id": "limites-del-metodo",
+          "titulo": "Dónde el control sí es la respuesta correcta",
+          "entradilla": "El libro admite que liderar con contexto no sirve donde un error mata o es irreversible.",
+          "cuerpo": "El capítulo final sobre control incluye la advertencia más honesta del libro, y también la más contraintuitiva: liderar con contexto no funciona en todas partes. No es una fórmula universal, sino la herramienta adecuada para un tipo concreto de trabajo.\n\nLa distinción está en la naturaleza del error. En Netflix, equivocarse suele ser recuperable: una apuesta de contenido que sale mal, una decisión de producto que se corrige, un experimento que no cuaja. En ese mundo, la prioridad es la innovación, y la innovación exige libertad para probar y fallar. Ahí el contexto vence al control: se le da a la gente el norte y la información, y se la deja decidir.\n\nPero hay entornos donde un error no se corrige: mata o causa un daño irreversible. Un quirófano, la cabina de un avión, una central nuclear. En esos lugares la prioridad no es innovar, sino evitar el fallo. Y para evitar el fallo se necesitan procesos, listas de comprobación, controles y prevención de errores. Dar libertad creativa a un cirujano para improvisar con el protocolo sería una temeridad, no un acto de buen liderazgo.\n\nHastings no presenta el control como algo malo en sí mismo. Lo presenta como la herramienta correcta para el objetivo equivocado si lo que buscas es innovar, y como la herramienta correcta a secas si lo que buscas es seguridad crítica. El error de muchas empresas es aplicar controles de central nuclear a un trabajo que en realidad pide creatividad.\n\nLa lección cierra el libro con equilibrio. El sistema entero de libertad y responsabilidad no es una ideología que sirva para cualquier organización. Es la respuesta a una pregunta concreta: cuando el objetivo es la innovación y el error es reversible, quita controles y lidera con contexto. Cuando no, no lo hagas."
+        }
+      ],
+      "examen": {
+        "preguntas": [
+          {
+            "q": "¿Qué significa liderar con contexto en lugar de con control?",
+            "opciones": [
+              "Explicar estrategia, datos y prioridades para que el equipo decida bien sin el jefe",
+              "Dar órdenes más claras",
+              "Aprobar cada decisión rápidamente",
+              "Reducir la información que se comparte"
+            ],
+            "correcta": 0,
+            "porque": "El líder da el contexto necesario y deja la decisión en manos de quien hace el trabajo."
+          },
+          {
+            "q": "¿Qué describe el lema 'muy alineados, poco acoplados'?",
+            "opciones": [
+              "Mucha coordinación y poca estrategia",
+              "Equipos aislados sin dirección común",
+              "Control central de cada decisión",
+              "Alineación fuerte en el norte y autonomía en la ejecución, con mínima coordinación"
+            ],
+            "correcta": 3,
+            "porque": "Todos comparten la misma dirección por el contexto, pero ejecutan libres y sin pedirse permiso."
+          },
+          {
+            "q": "Cuando un empleado hace algo torpe, ¿qué hace el líder Netflix?",
+            "opciones": [
+              "Lo culpa y añade un control",
+              "Lo despide de inmediato",
+              "Se pregunta qué contexto faltó y lo mejora",
+              "Le quita autonomía"
+            ],
+            "correcta": 2,
+            "porque": "El error se lee como fallo de información del jefe, no como torpeza; se mejora el contexto en vez de burocratizar."
+          },
+          {
+            "q": "¿Cuál es la advertencia contraintuitiva sobre este modelo?",
+            "opciones": [
+              "Que sirve para cualquier organización",
+              "Que en entornos donde el error es catastrófico o irreversible hace falta control, no libertad",
+              "Que el jefe debe decidir siempre",
+              "Que el contexto sustituye a la estrategia"
+            ],
+            "correcta": 1,
+            "porque": "Liderar con contexto es para innovar; en seguridad crítica (quirófano, avión, nuclear) el control es lo correcto."
+          }
+        ],
+        "reflexion": "Piensa en un jefe que hayas tenido: ¿lideraba con contexto o con control? Describe una situación concreta y qué efecto tuvo en tu forma de trabajar."
+      }
+    },
+    {
+      "id": "cap-11",
+      "numero": 11,
+      "titulo": "Llevar la cultura al mundo",
+      "tesis": "La franqueza no se exporta igual a todas partes. Al expandirse a 190 países, Netflix conservó el valor de decir la verdad y adaptó su forma con el mapa cultural de Erin Meyer.",
+      "tarjetas": [
+        {
+          "id": "cap-11-t01",
+          "texto": "El último capítulo pone a prueba todo el sistema fuera de Estados Unidos. Netflix se expandió a unos 190 países hacia 2016 y superaba los 167 millones de suscriptores al publicarse el libro en 2020. La pregunta es si una cultura tan directa sobrevive a esa escala. La respuesta corta: la franqueza no se exporta igual a todas partes. Hay que conservar el valor de decir la verdad y adaptar su forma país por país.",
+          "casoId": "mapa-cultural"
+        },
+        {
+          "id": "cap-11-t02",
+          "texto": "Aquí entra de lleno Erin Meyer, coautora del libro y experta en diferencias culturales. Aporta su mapa cultural, una herramienta que sitúa a cada país en varias escalas de comportamiento. La relevante para Netflix es la escala de evaluación: cómo da cada cultura la crítica negativa, de muy directa a muy indirecta. Lo que en un país se vive como honestidad sana, en otro se percibe como grosería o incluso humillación. La franqueza no significa lo mismo en todas partes.",
+          "casoId": "mapa-cultural"
+        },
+        {
+          "id": "cap-11-t03",
+          "texto": "El caso más sorprendente fue Países Bajos. En la oficina de Ámsterdam, los empleados neerlandeses daban feedback aún más directo y frontal que los estadounidenses, lo que descolocó a estos últimos. Rompe la intuición de que la franqueza de Netflix era ya el extremo de la escala. Había culturas que la practicaban con más fuerza todavía. La misma conducta (decir la verdad sin rodeos) tiene grados muy distintos según el país.",
+          "casoId": "mapa-cultural"
+        },
+        {
+          "id": "cap-11-t04",
+          "texto": "En el otro extremo estaban Japón y Singapur. Son culturas de crítica indirecta, donde la franqueza al estilo Netflix se sentía brusca, agresiva o irrespetuosa. Dar feedback negativo directo, sobre todo en público o hacia arriba, chocaba con normas profundas de cortesía. Aplicar el mismo estilo sin más no habría hecho circular la verdad: habría hecho callar a la gente por incomodidad. El método necesitaba ajustarse, no imponerse.",
+          "casoId": "mapa-cultural"
+        },
+        {
+          "id": "cap-11-t05",
+          "texto": "La solución fue ajustar el dial según el país, no renunciar a la franqueza. En culturas indirectas se enmarca la crítica con más suavidad, más contexto positivo y más cuidado en la forma. Donde hay mucha distancia de poder, se invita explícitamente a criticar hacia arriba, porque no surge solo. Y en todos los casos se habla abiertamente de las normas de feedback del equipo. Se conserva el fondo (decir la verdad) y se cambia la forma (cómo se dice)."
+        },
+        {
+          "id": "cap-11-t06",
+          "texto": "El modelo 4A del capítulo 2 gana una quinta A: Adapt, adaptar a la cultura. Es el reconocimiento explícito de que un guion de feedback universal no funciona. Antes de dar o recibir crítica en un equipo internacional, hay que preguntarse cómo la interpreta la cultura del otro. La franqueza deja de ser una regla fija y se vuelve una práctica sensible al contexto cultural, sin perder por ello su función de hacer circular la verdad."
+        },
+        {
+          "id": "cap-11-t07",
+          "texto": "Lo contraintuitivo cierra el libro. Exportar la misma franqueza tal cual, sin adaptarla, fracasa: en unas culturas resulta hiriente y en otras se queda corta. Para conservar el valor global de decir la verdad hay que cambiar su forma en cada país. La coherencia cultural no consiste en aplicar la misma conducta en todas partes, sino en perseguir el mismo objetivo (información honesta que circula) con conductas distintas según el terreno."
+        }
+      ],
+      "casos": [
+        {
+          "id": "mapa-cultural",
+          "titulo": "El mapa cultural: por qué la franqueza no se exporta igual",
+          "entradilla": "Ámsterdam la practicaba más fuerte que Estados Unidos; Japón y Singapur la vivían como agresión.",
+          "cuerpo": "Cuando Netflix se expandió por el mundo, hasta unos 190 países hacia 2016, su cultura franca chocó con realidades muy distintas. Aquí el papel de Erin Meyer, coautora del libro y especialista en diferencias culturales, se vuelve central. Aporta su mapa cultural, que sitúa a cada país en varias escalas de comportamiento. La relevante es la escala de evaluación: cómo se da la crítica negativa, de muy directa a muy indirecta.\n\nEl primer hallazgo rompió la intuición interna. Los estadounidenses de Netflix se consideraban muy directos. Pero en la oficina de Ámsterdam descubrieron que los empleados neerlandeses lo eran todavía más. El feedback de los holandeses era tan frontal que sorprendía e incomodaba a los propios estadounidenses. Resultaba que la franqueza de Netflix no era el extremo de la escala; había culturas que la practicaban con más fuerza.\n\nEn el otro extremo estaban países como Japón y Singapur, de cultura de crítica indirecta. Allí el estilo directo de Netflix se percibía como brusco, agresivo o irrespetuoso. Dar feedback negativo sin rodeos, sobre todo en público o hacia un superior, chocaba con normas profundas de cortesía. Aplicar el método tal cual no hacía circular la verdad: hacía callar a la gente.\n\nLa solución no fue abandonar la franqueza, sino ajustar el dial. En culturas indirectas se suaviza la forma, se añade más contexto positivo y se cuida cómo se dice. Donde la distancia de poder es alta, se invita de forma explícita a criticar hacia arriba, porque no ocurre solo. Y en todos los casos se conversa abiertamente sobre las normas de feedback del equipo.\n\nDe ahí nace una quinta A para el modelo de feedback: Adapt, adaptar a la cultura. La lección final es contraintuitiva: para conservar el mismo valor en todo el mundo (información honesta que circula) hay que cambiar la conducta según el país, no repetirla igual."
+        },
+        {
+          "id": "quinta-a-adapt",
+          "titulo": "La quinta A: adaptar el feedback a cada cultura",
+          "entradilla": "El modelo 4A gana una A más al ir global; conservar el fondo exige cambiar la forma.",
+          "cuerpo": "Al llevar su cultura a decenas de países, Netflix descubrió que su modelo de feedback, el 4A, necesitaba una pieza más. A las cuatro originales (Aim to assist, Actionable, Appreciate, Accept or discard) se le añade una quinta: Adapt, adaptar a la cultura.\n\nEl motivo es que un guion de feedback universal no funciona. La misma frase directa que en Ámsterdam se recibe como honestidad útil, en Tokio o Singapur puede sonar agresiva o irrespetuosa. Si uno aplica el mismo estilo en todas partes, no consigue el objetivo (que la verdad circule): en unas culturas hiere y hace callar a la gente, en otras se queda corto.\n\nAdaptar significa ajustar la forma según el país, sin renunciar al fondo. En culturas de crítica indirecta, se enmarca el mensaje con más suavidad, más contexto positivo y más cuidado en cómo se dice. En culturas con mucha distancia de poder, donde criticar hacia arriba no surge por sí solo, hay que invitarlo de forma explícita y repetida. Y en todos los casos ayuda hablar abiertamente, en el propio equipo, sobre cómo se dará y recibirá el feedback, en lugar de dar por supuesto que todos lo entienden igual.\n\nAdapt es también un cambio de mentalidad. Antes de dar o recibir una crítica en un equipo internacional, hay que preguntarse cómo la interpreta la cultura del otro. La franqueza deja de ser una regla fija y se convierte en una práctica sensible al contexto cultural.\n\nLo importante es que el objetivo no cambia: información honesta que circula y mejora el trabajo. Lo que cambia es la conducta para alcanzarlo. La coherencia global no consiste en repetir la misma forma en todas partes, sino en perseguir el mismo fin con formas distintas. Conservar el valor exige, paradójicamente, variar el método."
+        }
+      ],
+      "examen": {
+        "preguntas": [
+          {
+            "q": "¿Qué escala del mapa cultural de Erin Meyer es la más relevante para Netflix?",
+            "opciones": [
+              "La de puntualidad",
+              "La de horario laboral",
+              "La de jerarquía salarial",
+              "La de evaluación: cómo se da la crítica negativa, de directa a indirecta"
+            ],
+            "correcta": 3,
+            "porque": "La franqueza depende de cómo cada cultura da feedback negativo, y esa es la escala de evaluación."
+          },
+          {
+            "q": "¿Qué descubrió Netflix en su oficina de Ámsterdam?",
+            "opciones": [
+              "Que los neerlandeses eran menos directos que los estadounidenses",
+              "Que los neerlandeses daban feedback aún más directo que los estadounidenses",
+              "Que allí no se daba feedback",
+              "Que preferían el anonimato"
+            ],
+            "correcta": 1,
+            "porque": "Rompiendo la intuición, la cultura neerlandesa practicaba una franqueza más frontal todavía que la de EE. UU."
+          },
+          {
+            "q": "¿Cómo adaptó Netflix la franqueza en culturas de crítica indirecta como Japón o Singapur?",
+            "opciones": [
+              "La eliminó por completo",
+              "Impuso el mismo estilo directo",
+              "Suavizó la forma y añadió contexto, sin renunciar a decir la verdad",
+              "Dejó de dar feedback hacia arriba"
+            ],
+            "correcta": 2,
+            "porque": "Se conserva el fondo (la verdad) y se cambia la forma: ajustar el dial según la cultura, no imponer el estilo."
+          },
+          {
+            "q": "¿Cuál es la quinta A que se añade al modelo de feedback al ir global?",
+            "opciones": [
+              "Adapt (adaptar a la cultura)",
+              "Approve (aprobar)",
+              "Anonymous (anónimo)",
+              "Automate (automatizar)"
+            ],
+            "correcta": 0,
+            "porque": "Un guion de feedback universal no funciona; hay que adaptarlo a cómo cada cultura interpreta la crítica."
+          }
+        ],
+        "reflexion": "Piensa en una diferencia cultural que hayas vivido al comunicarte con alguien de otro país. ¿Cómo cambiarías la forma de tu mensaje sin cambiar el fondo?"
+      }
+    }
+  ]
+}

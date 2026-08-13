@@ -1,0 +1,663 @@
+{
+  "id": "who",
+  "titulo": "Who: The A Method for Hiring",
+  "autor": "Geoff Smart y Randy Street",
+  "subtitulo": "El método para contratar a la persona correcta",
+  "tema": "el problema número uno de cualquier organización es a quién contrata",
+  "marca": {
+    "motivoId": "grid-select",
+    "paleta": {
+      "fondo": "#EAECEE",
+      "tinta": "#191D22",
+      "primario": "#2C5A66",
+      "secundario": "#8A9296",
+      "foco": "#C79A3C",
+      "tenue": "#8A9296"
+    },
+    "tipografiaDisplay": "grotesca clara y directa",
+    "tipografiaLectura": "serif humanista para lectura larga",
+    "fondoLectura": "gris azulado muy claro",
+    "motivo": "una retícula de marcas con una sola encerrada: encontrar al jugador A entre muchos",
+    "notaDireccion": "Selección, precisión. Teal sobrio con una marca dorada. Sin crema."
+  },
+  "capitulos": [
+    {
+      "id": "cap-01",
+      "numero": 1,
+      "titulo": "El problema de a quién",
+      "tesis": "El obstáculo número uno de cualquier organización no es la estrategia ni la ejecución, sino a quién pones en cada puesto. Contratar bien es una disciplina que se aprende, no una corazonada.",
+      "tarjetas": [
+        {
+          "id": "cap-01-t01",
+          "texto": "Antes de preguntarte qué estrategia seguir o cómo ejecutarla, hay una decisión que pesa más que todas: a quién pones en cada puesto. Los autores sostienen que el 'quién' es el problema número uno de cualquier organización, y también el más descuidado. La mayoría de líderes se obsesiona con el qué y el cómo, y trata las decisiones de personas como un trámite. Pero ninguna estrategia sobrevive a las personas equivocadas ejecutándola."
+        },
+        {
+          "id": "cap-01-t02",
+          "texto": "Contratar mal sale carísimo, y casi nadie mide cuánto. Entre indemnizaciones, tiempo perdido, oportunidades desaprovechadas y el desgaste del equipo, un error de contratación puede costar muchas veces el salario anual de esa persona. El libro cita estimaciones de hasta quince veces ese sueldo para puestos con responsabilidad. Y no es un caso raro: los propios directivos admiten acertar apenas la mitad de las veces cuando eligen a alguien.",
+          "casoId": "costo-error"
+        },
+        {
+          "id": "cap-01-t03",
+          "texto": "¿Por qué fallamos tanto? Porque contratamos con corazonadas. Nos guiamos por la primera impresión, por la simpatía en la charla o por un currículum que brilla, y confundimos esas señales con capacidad real. Casi nadie recibió formación para entrevistar. Se improvisa, se pregunta lo que a uno se le ocurre en el momento y se decide con el estómago. Con un proceso tan endeble, no sorprende que la mitad de las apuestas salgan mal."
+        },
+        {
+          "id": "cap-01-t04",
+          "texto": "El método apunta a contratar jugadores A. Los autores los definen sin misticismo: un jugador A es el candidato que tiene al menos un noventa por ciento de probabilidad de lograr un conjunto de resultados que solo el diez por ciento superior de los aspirantes alcanzaría. La clave está en atar la definición a resultados concretos del puesto, no a un aura de talento genérico. Un jugador A para un cargo puede ser B o C para otro."
+        },
+        {
+          "id": "cap-01-t05",
+          "texto": "Un jugador A no es simplemente 'el más listo' ni el de mejor currículum. Es quien encaja con lo que ese puesto necesita conseguir y con la cultura de la empresa. Los B y C rinden por debajo de esa vara o generan fricción. Rodearte de A no es elitismo: es la diferencia entre un equipo que empuja solo y otro que te obliga a estar apagando incendios. Y los A tienden a atraer a más A."
+        },
+        {
+          "id": "cap-01-t06",
+          "texto": "Los autores llaman 'contratación vudú' a los métodos improvisados con que la mayoría elige gente. Están el que actúa de crítico de arte y juzga por instinto, el que habla tanto que el candidato apenas dice nada, el que interroga como fiscal, el que seduce en vez de evaluar y el que se enamora de un solo rasgo. Todos comparten un defecto: no predicen el desempeño. Son rituales que dan sensación de control sin darlo.",
+          "casoId": "vudu-tipos"
+        },
+        {
+          "id": "cap-01-t07",
+          "texto": "Frente a ese vudú, el libro propone un método con cuatro pasos ordenados. Primero, definir el puesto con una ficha de perfil clara: misión, resultados y competencias. Segundo, generar un flujo constante de buenos candidatos. Tercero, seleccionar con una secuencia de cuatro entrevistas estructuradas. Cuarto, vender el puesto a la persona correcta para que acepte y se quede. Ficha, fuentes, selección y venta: ese es el andamiaje del resto del libro."
+        },
+        {
+          "id": "cap-01-t08",
+          "texto": "El mensaje de fondo es incómodo: si tu equipo está lleno de jugadores B y C, el responsable eres tú, no el mercado laboral. Contratar bien no es un talento innato ni suerte; es una disciplina que se puede aprender y repetir. Los líderes que dominan el 'quién' dedican más tiempo y rigor a estas decisiones que a casi cualquier otra, porque saben que todo lo demás depende de ellas."
+        }
+      ],
+      "casos": [
+        {
+          "id": "costo-error",
+          "titulo": "Lo que de verdad cuesta un mal fichaje",
+          "entradilla": "Por qué un error de contratación cuesta mucho más que un sueldo.",
+          "cuerpo": "Imagina que contratas a un gerente con un sueldo anual de cien mil. Parece competente en la entrevista, cae bien, tiene buen currículum. A los seis meses queda claro que no da la talla: los proyectos se atrasan, dos personas buenas del equipo se van hartas y clientes importantes empiezan a quejarse.\n\nAhora suma el costo real. Está el salario que ya pagaste. Está el tiempo que dedicaste tú y otros a reclutarlo, formarlo y luego intentar corregirlo. Está la indemnización o el proceso de salida. Están los meses en que el puesto rindió por debajo de lo esperado, y las oportunidades que se perdieron mientras tanto. Y está el daño más difícil de cuantificar: el equipo desmoralizado y los clientes que ya no confían igual.\n\nCuando sumas todo eso, el libro sostiene que el costo de un error de contratación puede llegar a multiplicar por muchas veces el salario de la persona; para cargos de responsabilidad, las estimaciones que citan llegan hasta quince veces ese sueldo. No es una cifra exótica: es lo que pasa cuando un eslabón débil arrastra a todo lo que toca.\n\nLo más revelador es que casi nadie hace esta cuenta antes de contratar. Se mira el sueldo como el costo, cuando el sueldo es la parte más pequeña. Entender la magnitud del riesgo es lo que justifica invertir tiempo y método en elegir bien. Un proceso más lento y riguroso sale barato comparado con reparar un mal fichaje."
+        },
+        {
+          "id": "vudu-tipos",
+          "titulo": "Los rituales de la contratación vudú",
+          "entradilla": "Métodos que se sienten útiles pero no predicen nada.",
+          "cuerpo": "Los autores describen varias formas típicas de contratar mal, y casi todos nos reconocemos en alguna.\n\nEl 'crítico de arte' decide por instinto: mira al candidato unos minutos y cree saber si vale, como quien juzga un cuadro de un vistazo. La 'esponja' deja que todos opinen sin criterio común, y termina con un montón de impresiones sueltas imposibles de comparar. El 'fiscal' interroga con preguntas capciosas para demostrar lo listo que es, e intimida en vez de evaluar. El 'seductor' pasa la entrevista vendiendo la empresa y elogiando al candidato, sin averiguar nada de él. El 'enamorado de un rasgo' se fija en un solo detalle —fue a una universidad prestigiosa, trabajó en una empresa admirada— y proyecta el resto.\n\nTambién están quienes se refugian en tests: de personalidad, de aptitud, de integridad, esperando que un cuestionario decida por ellos. No es que esas herramientas no sirvan para nada, sino que se usan como oráculo en vez de como un dato más.\n\nEl problema común a todos estos métodos es que se sienten productivos pero no predicen el desempeño futuro. Dan una sensación de control y de haber 'hecho la tarea', cuando en realidad la decisión se sigue tomando con la misma corazonada de siempre.\n\nEl valor de nombrar estos patrones es reconocer el propio. Antes de adoptar un método mejor, conviene ver con honestidad cuál de estos rituales practicamos, porque es difícil abandonar un hábito que ni siquiera sabemos que tenemos."
+        }
+      ],
+      "examen": {
+        "preguntas": [
+          {
+            "q": "Según los autores, ¿cuál es el problema número uno de cualquier organización?",
+            "opciones": [
+              "La estrategia que se elige",
+              "La forma de ejecutar los planes",
+              "A quién se pone en cada puesto",
+              "El nivel de financiamiento"
+            ],
+            "correcta": 2,
+            "porque": "El libro sostiene que el 'quién' pesa más que la estrategia o la ejecución, y además es lo más descuidado."
+          },
+          {
+            "q": "¿Cómo definen los autores a un jugador A?",
+            "opciones": [
+              "El candidato con el mejor currículum",
+              "El aspirante más inteligente del grupo",
+              "La persona más simpática en la charla",
+              "Quien tiene al menos 90% de probabilidad de lograr resultados que solo el 10% superior de los aspirantes alcanzaría"
+            ],
+            "correcta": 3,
+            "porque": "La definición ata al jugador A a resultados concretos del puesto, no a un aura de talento genérico."
+          },
+          {
+            "q": "Si tu equipo está lleno de jugadores B y C, ¿de quién es la responsabilidad según el capítulo?",
+            "opciones": [
+              "Del propio líder que contrata",
+              "Del mercado laboral escaso",
+              "Del área de recursos humanos",
+              "De la mala suerte"
+            ],
+            "correcta": 0,
+            "porque": "Contratar bien es una disciplina que se aprende y se repite, así que el resultado depende de quien decide."
+          },
+          {
+            "q": "Según las estimaciones citadas, ¿hasta cuántas veces el salario anual puede costar un error de contratación en puestos de responsabilidad?",
+            "opciones": [
+              "Dos veces",
+              "Quince veces",
+              "Cincuenta veces",
+              "Una sola vez"
+            ],
+            "correcta": 1,
+            "porque": "El sueldo es la parte más pequeña del costo; sumando desgaste, salidas y oportunidades perdidas puede llegar hasta quince veces."
+          }
+        ],
+        "reflexion": "En una o dos frases, explica con tus palabras por qué el 'quién' pesa más que la estrategia o la ejecución, y qué implica eso para ti al tomar decisiones de contratación."
+      }
+    },
+    {
+      "id": "cap-02",
+      "numero": 2,
+      "titulo": "La ficha de perfil (scorecard)",
+      "tesis": "Antes de entrevistar a nadie, define el puesto por escrito: una ficha con la misión, los resultados esperados y las competencias necesarias. Sin ese blanco, no sabes a qué le estás apuntando.",
+      "tarjetas": [
+        {
+          "id": "cap-02-t01",
+          "texto": "La ficha de perfil, o scorecard, es el plano del puesto. No es la descripción genérica de recursos humanos con una lista de tareas, sino un documento que responde tres cosas: cuál es la misión del cargo, qué resultados concretos debe lograr y qué competencias hacen falta para lograrlos. Escribirla te obliga a pensar qué necesitas de verdad antes de mirar un solo currículum. Sin ficha, cada entrevistador juzga contra un blanco distinto."
+        },
+        {
+          "id": "cap-02-t02",
+          "texto": "La misión es la esencia del puesto en pocas frases: para qué existe ese cargo y qué debe conseguir a grandes rasgos. Nada de listas interminables de responsabilidades. Se trata de capturar el propósito de forma que cualquiera lo entienda. Por ejemplo, 'construir y liderar el equipo de soporte para que los clientes resuelvan sus problemas rápido y quieran quedarse'. Una misión clara evita que contrates a alguien que hace muchas cosas pero ninguna que importe.",
+          "casoId": "mision-vs-tareas"
+        },
+        {
+          "id": "cap-02-t03",
+          "texto": "Los resultados son el corazón de la ficha: entre tres y ocho logros concretos que la persona debe alcanzar, ordenados por importancia. La regla es que sean medibles y con plazo. No 'mejorar las ventas', sino 'llevar la facturación de dos a cinco millones en tres años'. Definir resultados así separa a los jugadores A del resto, porque un A se compromete con cifras y fechas, mientras que otros prefieren descripciones vagas que no los aten a nada.",
+          "casoId": "scorecard-ventas"
+        },
+        {
+          "id": "cap-02-t04",
+          "texto": "Las competencias describen cómo debe ser la persona para lograr esos resultados. Incluyen rasgos generales —eficiencia, honestidad, alto estándar, capacidad de aprender— y otros específicos del puesto o de la cultura de la empresa. La lista no debe ser infinita: conviene elegir las que de verdad predicen el éxito en ese cargo. Y hay que ser explícito con las culturales, porque un candidato brillante que choca con la forma de trabajar de la empresa acaba fracasando igual."
+        },
+        {
+          "id": "cap-02-t05",
+          "texto": "La ficha también sirve para calibrar candidatos. Con la misión, los resultados y las competencias por delante, puedes preguntarte con honestidad: ¿esta persona tiene noventa por ciento de probabilidad de lograr estos resultados? Si la respuesta es un sí claro, es un jugador A para el puesto. Si dudas o te convences con excusas, probablemente sea B o C. La ficha convierte una impresión difusa en un juicio comparable y defendible."
+        },
+        {
+          "id": "cap-02-t06",
+          "texto": "Otra ventaja: alinea a todos los que participan en la contratación. Cuando varios entrevistadores comparten la misma ficha, dejan de evaluar cada uno por su cuenta y empiezan a medir contra el mismo estándar. También sirve después de contratar, como base para fijar objetivos y evaluar el desempeño. La conversación deja de ser '¿me cae bien?' y pasa a ser '¿está logrando los resultados que acordamos?'. La ficha acompaña a la persona más allá de la entrevista."
+        },
+        {
+          "id": "cap-02-t07",
+          "texto": "Un error frecuente es redactar la ficha con generalidades que sirven para cualquier puesto. Si tus resultados podrían pegarse en la vacante de otra empresa sin cambiar nada, no dicen nada. La ficha debe ser específica de tu negocio, tu momento y tu equipo. También conviene revisarla y ajustarla: si al entrevistar descubres que pediste lo imposible o que olvidaste algo clave, corrígela. Es un documento vivo, no una piedra."
+        },
+        {
+          "id": "cap-02-t08",
+          "texto": "Ordenar los resultados por prioridad importa más de lo que parece. Casi ningún candidato será excelente en todo, así que necesitas saber en qué no puedes ceder y dónde sí. Si lo primero es duplicar ventas y lo último es ordenar procesos internos, buscarás a alguien con hambre comercial aunque sea flojo administrando. Sin ese orden, terminas comparando peras con manzanas y eligiendo por simpatía en vez de por lo que el puesto necesita."
+        }
+      ],
+      "casos": [
+        {
+          "id": "scorecard-ventas",
+          "titulo": "Una ficha de perfil concreta",
+          "entradilla": "Cómo se ve el scorecard de un puesto comercial de verdad.",
+          "cuerpo": "Supongamos que buscas un director comercial para una empresa que factura dos millones y quiere crecer. Una ficha vaga diría 'responsable de gestionar el equipo de ventas y aumentar los ingresos'. Eso no sirve para elegir a nadie.\n\nUna ficha bien hecha empieza por la misión: 'Construir y liderar una fuerza de ventas que lleve a la empresa de dos a cinco millones de facturación en tres años, con clientes que repiten.'\n\nLuego vienen los resultados, ordenados y medibles. Primero: aumentar la facturación de dos a cinco millones en tres años. Segundo: contratar y formar a cuatro vendedores de nivel A durante el primer año. Tercero: implantar un sistema de seguimiento de oportunidades y reportarlo cada mes. Cuarto: elevar la retención de clientes del setenta al ochenta y cinco por ciento. Cada uno tiene número y plazo, así que dentro de un año sabrás si se cumplió o no.\n\nDespués, las competencias. Algunas del puesto: capacidad de cerrar tratos grandes, de reclutar vendedores, de leer datos de ventas. Otras culturales: honestidad, altísimo estándar de trabajo, tolerancia a un entorno que cambia rápido.\n\nCon esta ficha delante, la entrevista cambia. Ya no preguntas cosas sueltas: indagas si esta persona ha llevado antes una operación de dos a cinco millones, cómo reclutó a su último equipo, qué números logró. Y al terminar puedes decir con fundamento si tiene noventa por ciento de probabilidad de lograr estos resultados, o si te estás convenciendo con excusas."
+        },
+        {
+          "id": "mision-vs-tareas",
+          "titulo": "Misión, no lista de tareas",
+          "entradilla": "La diferencia entre describir un puesto por sus tareas y definirlo por su propósito.",
+          "cuerpo": "La mayoría de las descripciones de puesto son listas de tareas: 'atender llamadas, gestionar reclamos, elaborar informes, coordinar con otras áreas'. Parecen completas, pero tienen un problema: describen actividad, no éxito. Alguien puede hacer todas esas tareas durante un año y aun así dejar a los clientes furiosos.\n\nLa misión invierte el enfoque. En lugar de enumerar lo que la persona hará, dice para qué está el puesto. Para un responsable de soporte, la misión podría ser: 'lograr que los clientes resuelvan sus problemas rápido y salgan tan satisfechos que quieran seguir con nosotros'. Esa frase no menciona llamadas ni informes, pero deja claro qué cuenta como éxito.\n\nLa diferencia es práctica. Con una lista de tareas, cualquier candidato que suene organizado parece apto. Con una misión clara, empiezas a buscar a alguien que de verdad mueva la aguja de la satisfacción y la retención, y a preguntar en la entrevista por resultados de ese tipo en su pasado.\n\nLa misión también protege del fenómeno de la persona ocupada pero inútil: alguien que cumple todas las tareas del manual sin lograr nada que importe. Si el norte es el propósito y no la actividad, es más difícil que eso pase inadvertido.\n\nEl consejo de los autores es escribir la misión en pocas frases, en lenguaje simple, de modo que cualquiera en la empresa entienda por qué existe ese cargo. Si no puedes explicar el propósito de un puesto con claridad, quizá aún no tienes claro a quién necesitas."
+        }
+      ],
+      "examen": {
+        "preguntas": [
+          {
+            "q": "¿Qué tres elementos responde una ficha de perfil (scorecard)?",
+            "opciones": [
+              "Tareas, horario y salario",
+              "Currículum, referencias y pruebas",
+              "Misión, resultados y competencias",
+              "Estrategia, ejecución y cultura"
+            ],
+            "correcta": 2,
+            "porque": "La ficha es el plano del puesto: define para qué existe, qué debe lograr y con qué competencias."
+          },
+          {
+            "q": "¿Cómo deben ser los resultados de la ficha?",
+            "opciones": [
+              "Vagos y flexibles para no atar al candidato",
+              "Entre tres y ocho, medibles y con plazo, ordenados por importancia",
+              "Una lista infinita de tareas diarias",
+              "Idénticos para cualquier empresa del sector"
+            ],
+            "correcta": 1,
+            "porque": "Resultados con número y fecha separan a los jugadores A, que se comprometen con cifras, del resto que prefiere descripciones vagas."
+          },
+          {
+            "q": "¿Qué diferencia a la misión de una lista de tareas?",
+            "opciones": [
+              "La misión es más larga y detallada",
+              "La misión enumera todas las actividades del día",
+              "No hay una diferencia práctica real",
+              "La misión describe el propósito y qué cuenta como éxito, no la mera actividad"
+            ],
+            "correcta": 3,
+            "porque": "Una lista de tareas describe actividad; alguien puede cumplirlas todas y aun así no lograr nada que importe."
+          },
+          {
+            "q": "¿Por qué conviene ordenar los resultados por prioridad?",
+            "opciones": [
+              "Porque casi ningún candidato será excelente en todo y necesitas saber dónde no ceder",
+              "Porque así la ficha se ve más profesional",
+              "Porque lo exige el área de recursos humanos",
+              "Porque reduce el número de entrevistas necesarias"
+            ],
+            "correcta": 0,
+            "porque": "Sin ese orden terminas comparando peras con manzanas y eligiendo por simpatía en vez de por lo que el puesto necesita."
+          }
+        ],
+        "reflexion": "Resume con tus palabras qué diferencia a una ficha de perfil de una descripción de tareas tradicional, y por qué esa diferencia cambia a quién terminas contratando."
+      }
+    },
+    {
+      "id": "cap-03",
+      "numero": 3,
+      "titulo": "La fuente de candidatos",
+      "tesis": "Los mejores candidatos rara vez responden a un anuncio. Necesitas un flujo constante de buenos nombres, generado sobre todo a través de referidos y de una búsqueda que no se detiene.",
+      "tarjetas": [
+        {
+          "id": "cap-03-t01",
+          "texto": "El mayor error al buscar candidatos es empezar cuando ya tienes la vacante abierta y urgencia por llenarla. Con prisa, contratas al mejor de los que aparecieron, que casi nunca es el mejor posible. Los autores insisten en lo contrario: generar un flujo de buenos candidatos de forma continua, antes de necesitarlos. Cuando tienes una lista de gente valiosa a mano, contratas por elección y no por desesperación.",
+          "casoId": "cantera-anticipada"
+        },
+        {
+          "id": "cap-03-t02",
+          "texto": "La mejor fuente de jugadores A son los referidos. La gente buena conoce a otra gente buena, y una recomendación de alguien de confianza vale más que cien currículums llegados por un portal. Por eso conviene preguntar sistemáticamente a tu red: '¿A quién conoces que sea excelente en esto?'. No esperes a tener la vacante; pregunta siempre. Cada persona capaz que conoces es una puerta a varias más."
+        },
+        {
+          "id": "cap-03-t03",
+          "texto": "Los autores recomiendan convertir a tu red en cazatalentos. Pide nombres a tus empleados, proveedores, clientes, colegas del sector, a cualquiera con criterio. Una técnica simple: al final de cada reunión o conversación, pregunta si conocen a alguien bueno en tal área. Si haces de esto un hábito, en poco tiempo tendrás una lista de personas de referencia que ni siquiera están buscando trabajo, que suelen ser las mejores.",
+          "casoId": "preguntar-nombres"
+        },
+        {
+          "id": "cap-03-t04",
+          "texto": "Además de tu red, puedes usar reclutadores y buscadores profesionales para ampliar el alcance, sobre todo en puestos difíciles. Lo importante es no delegar el criterio: ellos generan nombres, pero la evaluación con el método sigue siendo tuya. Un buen reclutador entiende tu ficha de perfil y te trae candidatos que encajan con resultados concretos, no simplemente currículums que rellenan la vacante."
+        },
+        {
+          "id": "cap-03-t05",
+          "texto": "Buscar candidatos no es una campaña que se enciende y apaga, sino un hábito permanente. Los líderes que contratan bien mantienen siempre los ojos abiertos: guardan contactos de gente impresionante que cruzan en su camino, aunque hoy no tengan un puesto para ella. Así, cuando surge la necesidad, no arrancan de cero. Tener una cantera propia es lo que te libera de la tiranía del candidato disponible."
+        },
+        {
+          "id": "cap-03-t06",
+          "texto": "Generar nombres no basta; hay que cultivar la relación. Cuando alguien capaz aparece en tu radar, mantén un contacto ocasional y genuino, sin agenda inmediata. La gente valiosa cambia de trabajo pocas veces y por buenas razones; quieres estar presente cuando ese momento llegue. Un mensaje cada tanto, un café, interés real por lo que hace: eso construye la confianza que después convierte una referencia en una contratación."
+        },
+        {
+          "id": "cap-03-t07",
+          "texto": "Conviene llevar un registro sencillo de los candidatos potenciales: quién es, qué hace bien, quién lo recomendó, cuándo hablaste con él. No hace falta un sistema sofisticado; una lista ordenada basta. Lo que importa es no perder los nombres buenos entre el ruido del día a día. Cuando abras una vacante, ese registro es tu primer lugar de búsqueda, mucho antes que cualquier anuncio."
+        },
+        {
+          "id": "cap-03-t08",
+          "texto": "El sourcing es un juego de cantidad al servicio de la calidad. Cuantos más buenos candidatos generes, más selectivo puedes ser al aplicar el método de las cuatro entrevistas. Los autores sugieren dedicar una parte fija de tu tiempo, cada semana, a pedir nombres y cultivar contactos, igual que un vendedor prospecta. No es tiempo robado a tu trabajo: para un líder, conseguir a la gente correcta es el trabajo."
+        }
+      ],
+      "casos": [
+        {
+          "id": "preguntar-nombres",
+          "titulo": "La pregunta que rinde nombres",
+          "entradilla": "Una pregunta sencilla convierte a toda tu red en buscadora de talento.",
+          "cuerpo": "La técnica más barata y potente de sourcing cabe en una sola pregunta: '¿A quién conoces que sea excelente en...?'. Los autores proponen hacerla de forma habitual, casi automática, a todo el que tenga criterio.\n\nFunciona así. Al terminar una reunión con un proveedor, en vez de despedirte sin más, preguntas: '¿A quién conoces que sea un vendedor excepcional?'. En una cena con colegas del sector, lo mismo. A tus propios empleados buenos, con más razón, porque la gente capaz suele tener amigos capaces. Cada respuesta te da uno o dos nombres nuevos.\n\nEl poder está en la constancia. Una sola pregunta rinde poco; hacerla cientos de veces al año construye una red de nombres que crece sola. Y como pides recomendaciones a personas con buen juicio, el filtro de calidad ya viene puesto: rara vez alguien serio te recomienda a un incompetente y arriesga su reputación.\n\nHay un matiz importante. Cuando pides nombres, sé específico sobre lo que buscas, apoyándote en tu ficha de perfil. No preguntes por 'alguien bueno' en abstracto, sino por 'alguien que haya llevado un equipo de ventas de dos a cinco millones'. Cuanto más concreta la pregunta, más útil la respuesta.\n\nDespués, da seguimiento. Un nombre suelto no sirve si no lo contactas y cultivas la relación. Pero el primer paso, el que casi nadie da con disciplina, es simplemente preguntar, una y otra vez, hasta que se vuelva un reflejo. La mayoría de los grandes fichajes empieza en una recomendación pedida a tiempo."
+        },
+        {
+          "id": "cantera-anticipada",
+          "titulo": "La cantera se construye antes",
+          "entradilla": "Por qué buscar candidatos antes de tener la vacante te ahorra malas decisiones.",
+          "cuerpo": "Piensa en dos gerentes ante la misma necesidad: se les acaba de ir un jefe de operaciones y hay que reemplazarlo.\n\nEl primero empieza de cero. Publica un anuncio, espera currículums, revisa lo que llega y, presionado por el vacío que dejó el puesto, contrata al mejor de un puñado de candidatos mediocres. En tres meses sospecha que se equivocó, pero ya es tarde.\n\nEl segundo lleva un año cultivando una cantera. Cada vez que cruzó a alguien impresionante en su sector, guardó el contacto y mantuvo una relación ligera. Tiene una lista de tres o cuatro personas que sabe que son buenas, aunque ninguna estaba buscando trabajo. Cuando se abre la vacante, no arranca desde el anuncio: llama a esa lista. Contrata por elección, comparando a los mejores entre sí, no al menos malo de los disponibles.\n\nLa diferencia no es suerte ni tamaño de empresa; es hábito. El segundo gerente entendió que la urgencia es enemiga de la buena contratación. Cuando buscas bajo presión, bajas la vara sin darte cuenta y racionalizas la decisión. Cuando ya tienes buenos nombres a mano, la presión desaparece.\n\nPor eso los autores insisten en que el sourcing es continuo, no una reacción. Dedicar un rato cada semana a pedir nombres y cultivar contactos parece un lujo cuando no tienes vacantes, pero es exactamente lo que hace que la próxima contratación sea tranquila en lugar de desesperada. La cantera se construye antes de necesitarla, nunca durante la emergencia."
+        }
+      ],
+      "examen": {
+        "preguntas": [
+          {
+            "q": "Según los autores, ¿cuál es la mejor fuente de jugadores A?",
+            "opciones": [
+              "Los portales de empleo",
+              "Los anuncios en prensa",
+              "Los referidos",
+              "Los tests de personalidad"
+            ],
+            "correcta": 2,
+            "porque": "La gente buena conoce a otra gente buena, y una recomendación de confianza vale más que cien currículums de un portal."
+          },
+          {
+            "q": "¿Cuándo conviene generar candidatos?",
+            "opciones": [
+              "Solo cuando la vacante ya está abierta",
+              "De forma continua, antes de necesitarlos",
+              "Únicamente al recibir una renuncia",
+              "Cuando llega la temporada alta del negocio"
+            ],
+            "correcta": 1,
+            "porque": "Con una cantera lista contratas por elección y no por desesperación; buscar con prisa baja la vara sin darte cuenta."
+          },
+          {
+            "q": "Al usar reclutadores profesionales, ¿qué no se debe hacer?",
+            "opciones": [
+              "Delegarles el criterio de evaluación",
+              "Compartirles la ficha de perfil",
+              "Pedirles nombres de candidatos",
+              "Usarlos para puestos difíciles"
+            ],
+            "correcta": 0,
+            "porque": "Ellos generan nombres, pero la evaluación con el método sigue siendo tuya."
+          },
+          {
+            "q": "¿Qué pregunta sencilla convierte a tu red en buscadora de talento?",
+            "opciones": [
+              "¿Cuánto quieres ganar?",
+              "¿Estás buscando trabajo?",
+              "¿Cuándo podrías empezar?",
+              "¿A quién conoces que sea excelente en esto?"
+            ],
+            "correcta": 3,
+            "porque": "Hecha con constancia y de forma específica, esa pregunta hace crecer sola una red de buenos nombres."
+          }
+        ],
+        "reflexion": "Explica con tus palabras por qué buscar candidatos antes de tener la vacante conduce a mejores decisiones que buscar bajo presión."
+      }
+    },
+    {
+      "id": "cap-04",
+      "numero": 4,
+      "titulo": "Seleccionar con las cuatro entrevistas",
+      "tesis": "Seleccionar bien es una secuencia de cuatro entrevistas con propósitos distintos: una para descartar rápido, una para recorrer toda la trayectoria, una para profundizar en lo que el puesto exige y una para verificar con referencias.",
+      "tarjetas": [
+        {
+          "id": "cap-04-t01",
+          "texto": "El corazón del método es una secuencia de cuatro entrevistas, cada una con un objetivo distinto. La de selección telefónica descarta rápido a quien no encaja. La cronológica, o entrevista 'Who', recorre toda la carrera del candidato paso a paso. La focalizada profundiza en los resultados y competencias de tu ficha. Y las referencias verifican lo que dijo con quienes lo vieron trabajar. Juntas, sustituyen la corazonada por evidencia."
+        },
+        {
+          "id": "cap-04-t02",
+          "texto": "La primera es una entrevista de selección, breve y por teléfono. Su fin no es contratar sino descartar: eliminar rápido a quien claramente no encaja, antes de invertir horas. Cuatro preguntas bastan. Cuáles son tus metas de carrera. En qué eres realmente bueno. En qué eres flojo o no disfrutas. Y cómo te calificarían tus últimos jefes. En veinte o treinta minutos sabes si vale la pena seguir."
+        },
+        {
+          "id": "cap-04-t03",
+          "texto": "En esa pregunta por los jefes se esconde una técnica clave: la amenaza de la verificación de referencias. Al preguntar 'cuando hable con tu antiguo jefe, ¿cómo te calificará?', el candidato sabe que podrías comprobarlo, así que tiende a ser honesto. Es una forma sencilla de que las respuestas se acerquen a la realidad en lugar de al guion ensayado. La usarás una y otra vez a lo largo del proceso."
+        },
+        {
+          "id": "cap-04-t04",
+          "texto": "La segunda entrevista, la más importante, es cronológica: se recorre la carrera del candidato empleo por empleo, desde el más antiguo al más reciente. En cada puesto se hacen las mismas preguntas: para qué te contrataron, qué lograste, qué salió mal, con quién trabajaste y cómo te calificaría tu jefe, y por qué te fuiste. Los patrones que emergen a lo largo de los años predicen mucho mejor que cualquier respuesta aislada.",
+          "casoId": "entrevista-cronologica"
+        },
+        {
+          "id": "cap-04-t05",
+          "texto": "El valor de recorrer toda la trayectoria está en los patrones. Una mala salida se explica; tres seguidas cuentan otra historia. Alguien que en cada empleo dice haber tenido un jefe injusto o compañeros incompetentes probablemente sea el denominador común. Y al revés: una escalada constante de logros y responsabilidades, con buenas relaciones dejadas atrás, es la huella típica de un jugador A. La cronología deja ver la película, no solo una foto."
+        },
+        {
+          "id": "cap-04-t06",
+          "texto": "En la entrevista cronológica hay que profundizar sin miedo. Cuando alguien dice 'mejoramos mucho las ventas', no te conformes: pregunta cuánto, comparado con qué, cuál fue tu papel exacto. Los autores sugieren indagar hasta entender de verdad, contrastando el logro con las metas fijadas, con el año anterior y con los pares. Interrumpir con cortesía y pedir detalles es lo que separa una charla agradable de una evaluación real."
+        },
+        {
+          "id": "cap-04-t07",
+          "texto": "La tercera es la entrevista focalizada. Aquí varias personas del equipo, cada una asignada a partes de la ficha, profundizan en resultados y competencias específicas. Se pregunta directamente por lo que el puesto exige: '¿cuál es tu mayor logro en tal área?', '¿cómo has construido equipos antes?'. Al repartir el foco, se cubre a fondo lo que importa y se contrasta lo que el candidato contó en la entrevista anterior."
+        },
+        {
+          "id": "cap-04-t08",
+          "texto": "La cuarta y última son las referencias, y no son un trámite. Elige tú a quién llamar —sobre todo antiguos jefes— en vez de conformarte con los contactos que el candidato ofrece. Pídele que sea él quien organice las llamadas: si le cuesta conseguir que sus exjefes hablen bien de él, eso ya dice algo. Pregunta por hechos concretos y escucha tanto lo que dicen como lo que callan.",
+          "casoId": "referencias-bien"
+        },
+        {
+          "id": "cap-04-t09",
+          "texto": "El método también sirve para frenar a tiempo. Si en la selección telefónica o en la cronológica aparecen señales claras de que no es un jugador A, corta el proceso sin gastar más energía. La tentación de seguir adelante 'porque ya invertimos tiempo' es cara. Cada entrevista es una puerta que puede cerrarse; solo los candidatos que superan todas, con evidencia real, llegan al final."
+        }
+      ],
+      "casos": [
+        {
+          "id": "entrevista-cronologica",
+          "titulo": "Recorrer la carrera entera",
+          "entradilla": "Cómo repasar toda la trayectoria revela lo que un currículum esconde.",
+          "cuerpo": "La entrevista cronológica, que da nombre al libro, consiste en repasar la vida laboral del candidato empleo por empleo, en orden. En cada puesto se hacen cinco preguntas: para qué te contrataron, cuáles fueron tus mayores logros, cuáles los puntos bajos, con quién trabajaste —y cómo te calificaría tu jefe de entonces— y por qué te fuiste.\n\nLa magia no está en cada respuesta suelta, sino en la secuencia. Imagina a un candidato que en su primer empleo dice que se fue porque el jefe no lo valoraba. Se explica. En el segundo, lo mismo: otro jefe injusto. En el tercero, culpa a compañeros incompetentes. Al cuarto relato, el patrón grita: el problema recurrente es él. Ese hilo jamás aparece en un currículum, que solo muestra cargos y fechas.\n\nAl revés funciona igual. Un jugador A suele mostrar una escalada: más responsabilidad en cada paso, logros medibles, salidas por oportunidades mejores y no por conflictos, y exjefes que —lo dice el propio candidato— lo calificarían alto.\n\nUn ingrediente que sostiene la honestidad es la amenaza de verificación. Cuando preguntas 'cómo te calificará tu jefe cuando hablemos', y el candidato sabe que de verdad piensas llamarlo, tiende a ajustar sus respuestas a la realidad.\n\nOtro requisito es profundizar. Ante un logro vago, hay que preguntar cuánto, comparado con qué, cuál fue su papel exacto. La entrevista es larga y exige interrumpir con cortesía muchas veces. Pero al terminar tienes algo que ninguna charla informal da: la película completa de cómo esa persona ha trabajado durante años."
+        },
+        {
+          "id": "referencias-bien",
+          "titulo": "Referencias que sí verifican",
+          "entradilla": "Convertir las referencias de un trámite en la última prueba real.",
+          "cuerpo": "La mayoría trata las referencias como una formalidad: se llama a los contactos que dio el candidato, se escucha un elogio previsible y se marca la casilla. Los autores proponen usarlas como una verificación seria, la última antes de decidir.\n\nEmpieza por elegir a quién llamar. Los contactos que ofrece el candidato están seleccionados para hablar bien de él. Pide hablar con personas concretas, sobre todo antiguos jefes, incluidas algunas que el candidato no mencionó. Y pídele que sea él quien organice esas llamadas: si un candidato tiene dificultades para que varios exjefes acepten dedicarte unos minutos, esa resistencia ya es información.\n\nHacer varias referencias, no una, permite contrastar. Si tres exjefes coinciden en la misma fortaleza o en la misma debilidad, tienes una señal sólida.\n\nLas preguntas importan tanto como a quién preguntas. En vez de 'cómo era', pide hechos: '¿en qué destacaba de verdad?', '¿en qué necesitaba mejorar?', '¿cómo lo compararías con otros que has visto en ese rol?', '¿volverías a contratarlo?'. Escucha no solo lo que dicen, sino cómo lo dicen. Un elogio tibio, un silencio incómodo o una respuesta demasiado diplomática ante '¿lo volverías a contratar?' pueden decir más que las palabras.\n\nLa clave es no relajarse en esta etapa. Después de horas de entrevistas es fácil querer cerrar y ver las referencias como puro trámite. Pero es justo aquí donde se atrapan los errores: candidatos que sonaron muy bien en persona y a quienes sus antiguos jefes describen de otra manera. Una referencia bien hecha es la red que evita el mal fichaje en el último metro."
+        }
+      ],
+      "examen": {
+        "preguntas": [
+          {
+            "q": "¿Cuál es el propósito de la entrevista de selección telefónica?",
+            "opciones": [
+              "Contratar al candidato en el acto",
+              "Descartar rápido a quien claramente no encaja",
+              "Negociar el salario de entrada",
+              "Verificar las referencias del candidato"
+            ],
+            "correcta": 1,
+            "porque": "Su fin no es contratar sino eliminar rápido a quien no encaja antes de invertir horas."
+          },
+          {
+            "q": "¿Cómo se recorre la entrevista cronológica?",
+            "opciones": [
+              "Empleo por empleo, del más antiguo al más reciente",
+              "Solo el último empleo en detalle",
+              "Saltando entre empleos al azar",
+              "Del empleo más reciente al más antiguo"
+            ],
+            "correcta": 0,
+            "porque": "Recorrer la carrera completa en orden deja ver los patrones, que predicen mucho mejor que una respuesta aislada."
+          },
+          {
+            "q": "Sobre las referencias, ¿qué recomiendan los autores?",
+            "opciones": [
+              "Conformarse con los contactos que ofrece el candidato",
+              "Tratarlas como un simple trámite final",
+              "Elegir tú a quién llamar y pedir que el candidato organice las llamadas",
+              "Llamar a un solo contacto para ahorrar tiempo"
+            ],
+            "correcta": 2,
+            "porque": "Si al candidato le cuesta que varios exjefes hablen bien de él, esa resistencia ya es información."
+          },
+          {
+            "q": "Si en el proceso aparecen señales claras de que no es un jugador A, ¿qué conviene hacer?",
+            "opciones": [
+              "Seguir adelante porque ya se invirtió tiempo",
+              "Contratarlo de todos modos para no empezar de cero",
+              "Ignorar las señales hasta la última entrevista",
+              "Cortar el proceso sin gastar más energía"
+            ],
+            "correcta": 3,
+            "porque": "Seguir 'porque ya invertimos tiempo' es caro; cada entrevista es una puerta que puede cerrarse."
+          }
+        ],
+        "reflexion": "Describe con tus palabras qué revela recorrer toda la trayectoria de un candidato que un currículum o una charla suelta no muestran."
+      }
+    },
+    {
+      "id": "cap-05",
+      "numero": 5,
+      "titulo": "Vender el puesto",
+      "tesis": "Encontrar al jugador A no basta: hay que convencerlo de aceptar y de quedarse. Vender el puesto es parte del método, no un extra, y se apoya en cinco motivos que de verdad importan a la gente buena.",
+      "tarjetas": [
+        {
+          "id": "cap-05-t01",
+          "texto": "Identificar al candidato correcto es media tarea; la otra media es que diga que sí. Los jugadores A suelen tener opciones, así que rara vez están desesperados por tu oferta. Si no los cortejas de forma activa, los pierdes frente a otra empresa o frente a su statu quo. Vender no es rebajarse ni exagerar: es mostrar con honestidad por qué este puesto es la mejor jugada para esa persona en este momento."
+        },
+        {
+          "id": "cap-05-t02",
+          "texto": "Los autores agrupan las razones para aceptar un empleo en cinco palabras que, en inglés, empiezan por F. Encaje, con la misión y los valores. Familia, es decir cómo el trabajo afecta a la vida personal y a los seres queridos. Libertad, la autonomía para decidir y actuar. Fortuna, la recompensa económica y de carrera. Y diversión, el entorno y la gente con quien se comparte el día. Casi todo lo que motiva a alguien cabe ahí.",
+          "casoId": "cinco-efes"
+        },
+        {
+          "id": "cap-05-t03",
+          "texto": "El encaje es que la persona vea cómo su trabajo conecta con la misión de la empresa y con lo que a ella le importa. La gente buena quiere sentir que su esfuerzo suma a algo mayor y coincide con sus valores. Al vender, no repitas un eslogan corporativo: muestra de forma concreta cómo este puesto encaja con lo que ese candidato busca en su carrera y en su vida."
+        },
+        {
+          "id": "cap-05-t04",
+          "texto": "La familia suele ser el factor que se olvida y el que hunde muchas ofertas. Un cambio de trabajo afecta a la pareja, los hijos, la mudanza, los horarios. Si ignoras esa dimensión, el candidato puede decir que no por razones que nunca salieron en la entrevista. Los autores recomiendan hablarlo abiertamente, ayudar con lo que se pueda y tener en cuenta a los seres queridos como parte real de la decisión."
+        },
+        {
+          "id": "cap-05-t05",
+          "texto": "La libertad es el grado de autonomía que tendrá para hacer su trabajo a su manera. Los jugadores A rinden cuando se les da un objetivo claro y espacio para decidir cómo llegar, no cuando se les vigila cada paso. Al vender, deja claro qué margen de decisión tendrá la persona. Prometer autonomía y luego microgestionar es una de las formas más rápidas de perder a alguien bueno recién contratado."
+        },
+        {
+          "id": "cap-05-t06",
+          "texto": "La fortuna es la recompensa: sueldo, incentivos, participación y, sobre todo, hacia dónde puede llevar su carrera este puesto. No se trata solo de pagar más que el vecino, sino de mostrar un futuro económico y profesional creíble. La gente valiosa piensa en años, no en el cheque del mes. Explica cómo este cargo puede hacer crecer su patrimonio y su trayectoria si logra los resultados acordados."
+        },
+        {
+          "id": "cap-05-t07",
+          "texto": "La diversión es el entorno y la gente. ¿Con quién trabajará a diario, qué ambiente hay, disfrutará viniendo cada mañana? Puede sonar menor frente al dinero, pero pesa mucho más de lo que parece, porque la gente pasa gran parte de su vida en el trabajo. Al vender, deja que el candidato conozca al equipo y sienta el clima. Un buen ambiente es a menudo lo que inclina la balanza."
+        },
+        {
+          "id": "cap-05-t08",
+          "texto": "Vender no es un discurso al final, sino algo que se hace en varios momentos. Cuando contactas por primera vez al candidato. Al cerrar cada entrevista. En el lapso delicado entre que aceptas hacer la oferta y la haces. Después de que dice que sí, mientras aún no empieza y podría arrepentirse. Y en los primeros meses, cuando todavía está decidiendo si se queda. En cada punto puede enfriarse, así que en cada uno hay que reforzar.",
+          "casoId": "momentos-venta"
+        },
+        {
+          "id": "cap-05-t09",
+          "texto": "A veces el mejor candidato duda o dice que no de entrada. No lo des por perdido enseguida. A menudo el no esconde una preocupación concreta —la familia, un temor sobre el proyecto, una contraoferta— que puedes atender si la descubres. Pregunta con honestidad qué haría falta para que aceptara, y escucha. Perseverar con respeto, sin acosar, recupera a muchos jugadores A que en el primer impulso habrían quedado fuera."
+        }
+      ],
+      "casos": [
+        {
+          "id": "cinco-efes",
+          "titulo": "Las cinco razones para aceptar",
+          "entradilla": "Los cinco factores por los que la gente buena acepta o rechaza un trabajo.",
+          "cuerpo": "Los autores resumen lo que mueve a un candidato en cinco factores. En inglés todos empiezan por F, y conviene tenerlos presentes al cortejar a un jugador A, porque distintos candidatos pesan cada uno de forma distinta.\n\nEl primero es el encaje: cómo el puesto conecta con la misión de la empresa y con los valores de la persona. Un A quiere que su trabajo signifique algo y vaya en la dirección de su carrera.\n\nEl segundo es la familia. Un empleo nuevo toca la vida personal: mudanzas, horarios, la opinión de la pareja. Ignorarlo hace caer ofertas por razones que nunca se hablaron.\n\nEl tercero es la libertad: cuánta autonomía tendrá para trabajar a su manera. La gente capaz huye de la microgestión y florece con espacio para decidir.\n\nEl cuarto es la fortuna: la recompensa económica y el futuro profesional. No solo el sueldo de hoy, sino a dónde puede llevar este puesto en unos años.\n\nEl quinto es la diversión: el ambiente y la gente con quien pasará sus días.\n\nLa utilidad práctica es doble. Primero, te obliga a preparar tu oferta cubriendo las cinco dimensiones, no solo el dinero. Segundo, y más importante, te empuja a preguntar al candidato cuál pesa más para él. Para uno será la autonomía; para otro, la estabilidad familiar; para otro, el reto y el crecimiento. Vender bien no es recitar los cinco factores, sino descubrir cuáles importan a esta persona en concreto y hablarle con honestidad justo de esos. Lo demás es ruido."
+        },
+        {
+          "id": "momentos-venta",
+          "titulo": "Vender en cada momento",
+          "entradilla": "Por qué la venta no termina con la firma y cómo recuperar a quien duda.",
+          "cuerpo": "Un error común es pensar que vender el puesto es un discurso final, justo antes de la oferta. Los autores lo ven como algo repartido en varios momentos, cada uno con su riesgo de que el candidato se enfríe.\n\nEl primero es el contacto inicial: la impresión que dejas al acercarte marca si querrá siquiera escucharte. El segundo es el cierre de cada entrevista: conviene terminar recordando por qué el puesto es atractivo. El tercero es el lapso entre que decides ofrecerle el trabajo y se lo comunicas formalmente; ese silencio, si se alarga, siembra dudas. El cuarto llega después del sí, cuando aún no ha empezado: es un periodo peligroso, porque su empresa actual puede hacerle una contraoferta o el miedo al cambio puede crecer. El quinto son los primeros meses en el nuevo puesto, cuando todavía está decidiendo, en el fondo, si se queda.\n\nEn cada uno de estos puntos el líder debe reforzar, con contacto genuino, mostrando de nuevo por qué esta es la decisión correcta.\n\nEl caso del candidato reticente ilustra el valor de perseverar. Supón que tu primera opción dice que no. En vez de tacharlo, pregunta con calma qué haría falta para que aceptara. A menudo el no esconde algo concreto: la pareja no está convencida de la mudanza, teme que el proyecto sea inestable, recibió una contraoferta. Descubierta la preocupación real, muchas veces puedes atenderla.\n\nLa clave es insistir con respeto, sin acosar. Muchos jugadores A que habrían quedado fuera por un rechazo inicial terminan aceptando cuando alguien se toma el trabajo de entender y resolver la verdadera objeción."
+        }
+      ],
+      "examen": {
+        "preguntas": [
+          {
+            "q": "¿Qué agrupan los autores en las cinco efes?",
+            "opciones": [
+              "Las razones por las que la gente buena acepta o rechaza un empleo",
+              "Los pasos de la entrevista cronológica",
+              "Los tipos de contratación vudú",
+              "Los elementos de la ficha de perfil"
+            ],
+            "correcta": 0,
+            "porque": "Encaje, familia, libertad, fortuna y diversión resumen casi todo lo que motiva a un candidato."
+          },
+          {
+            "q": "Las cinco efes son encaje, libertad, fortuna, diversión y...",
+            "opciones": [
+              "Fama",
+              "Familia",
+              "Formación",
+              "Fidelidad"
+            ],
+            "correcta": 1,
+            "porque": "La familia es una de las cinco razones y toca la vida personal: pareja, hijos, mudanza, horarios."
+          },
+          {
+            "q": "¿Cuál es el factor que, según el capítulo, se suele olvidar y hunde muchas ofertas?",
+            "opciones": [
+              "La fortuna",
+              "La diversión",
+              "La familia",
+              "La libertad"
+            ],
+            "correcta": 2,
+            "porque": "Si se ignora esa dimensión, el candidato puede decir que no por razones que nunca salieron en la entrevista."
+          },
+          {
+            "q": "Si el mejor candidato dice que no de entrada, ¿qué recomiendan los autores?",
+            "opciones": [
+              "Descartarlo de inmediato",
+              "Subir la oferta económica sin preguntar nada",
+              "Buscar otro candidato enseguida",
+              "Preguntar con honestidad qué haría falta para que aceptara"
+            ],
+            "correcta": 3,
+            "porque": "A menudo el no esconde una preocupación concreta que puedes atender si la descubres."
+          }
+        ],
+        "reflexion": "Con tus palabras, resume por qué vender el puesto es parte del método y no un extra, y cómo usarías las cinco efes con un candidato concreto."
+      }
+    },
+    {
+      "id": "cap-06",
+      "numero": 6,
+      "titulo": "Cómo evitar los errores comunes",
+      "tesis": "Aun con un buen método, los viejos hábitos vuelven. Conocer los errores más comunes —y cómo evitarlos— es lo que sostiene la disciplina de contratar bien en el tiempo.",
+      "tarjetas": [
+        {
+          "id": "cap-06-t01",
+          "texto": "El riesgo mayor, una vez aprendido el método, es volver a las viejas costumbres bajo presión. La corazonada es cómoda y rápida; el proceso estructurado da trabajo. Cuando hay prisa por llenar un puesto, es tentador saltarse entrevistas, no verificar referencias o convencerse de que un candidato dudoso 'servirá'. La disciplina consiste justamente en seguir el método cuando menos ganas tienes, porque es entonces cuando más te protege del error."
+        },
+        {
+          "id": "cap-06-t02",
+          "texto": "La prisa es enemiga de la buena contratación. Un puesto vacío duele, y ese dolor empuja a bajar la vara y aceptar al primer candidato razonable. Pero un mal fichaje cuesta mucho más que unas semanas más de búsqueda. La solución de fondo es no llegar nunca con prisa: mantener la cantera de candidatos siempre alimentada, para que la vacante no te agarre empezando de cero.",
+          "casoId": "presion-atajos"
+        },
+        {
+          "id": "cap-06-t03",
+          "texto": "Otro error clásico es enamorarse de un candidato y explicar las señales de alarma en lugar de tomarlas en serio. Cuando alguien te cae muy bien, el cerebro busca razones para contratarlo y minimiza lo que no encaja. El método existe precisamente para contrapesar ese sesgo con evidencia. Si las referencias o la cronología muestran un patrón preocupante, hazles caso aunque la persona te encante en la charla."
+        },
+        {
+          "id": "cap-06-t04",
+          "texto": "Saltarse o descuidar las referencias es de los atajos más caros. Después de horas de entrevistas, es fácil dar por hecho que ya conoces al candidato y tratar las referencias como un trámite. Pero es ahí donde a menudo aparece la información que contradice la buena impresión. Verificar con antiguos jefes, con preguntas concretas y escuchando los silencios, es la última defensa antes de decidir. Nunca la omitas por comodidad."
+        },
+        {
+          "id": "cap-06-t05",
+          "texto": "Dar por hecho que el candidato aceptará es otro tropiezo frecuente. Encuentras al jugador A, le haces la oferta y supones que dirá que sí porque tu empresa es estupenda. Mientras tanto, no cortejas, no atiendes sus dudas, no cuidas los momentos delicados. La gente buena tiene opciones; si no vendes de forma activa, la pierdes. Recuerda que encontrar a la persona correcta y conseguir que se sume son dos tareas distintas."
+        },
+        {
+          "id": "cap-06-t06",
+          "texto": "El método no termina en la contratación: se prolonga en cómo gestionas al equipo. Rodearte de jugadores A obliga a mantener alto el estándar de forma continua, a dar autonomía real y a no tolerar durante años a quien claramente rinde por debajo. Un solo jugador C protegido contamina al resto y ahuyenta a los A. Cuidar el 'quién' es una tarea permanente, no un evento aislado.",
+          "casoId": "estandar-equipo"
+        },
+        {
+          "id": "cap-06-t07",
+          "texto": "Contratar bien deja de ser frágil cuando se vuelve un hábito compartido por toda la organización. Si solo tú aplicas el método y el resto sigue con la corazonada, los buenos fichajes serán la excepción. Los autores recomiendan enseñar la ficha de perfil, las cuatro entrevistas y la venta a todo el que contrata, para que el estándar sea el mismo en cada rincón de la empresa. Un lenguaje común sostiene la disciplina."
+        },
+        {
+          "id": "cap-06-t08",
+          "texto": "Por último, el método exige valentía para actuar sobre lo que descubres. De poco sirve un proceso impecable si luego no te atreves a decir que no a un candidato agradable pero flojo, o a corregir a tiempo un error ya cometido. Contratar bien es, en el fondo, una serie de decisiones difíciles tomadas con honestidad. La recompensa es un equipo de gente A que hace que todo lo demás sea más fácil."
+        }
+      ],
+      "casos": [
+        {
+          "id": "presion-atajos",
+          "titulo": "La prisa y sus atajos",
+          "entradilla": "Cómo la urgencia empuja a saltarse justo los pasos que evitan el error.",
+          "cuerpo": "El método de las cuatro entrevistas, la ficha de perfil y la venta funciona cuando se sigue completo. El problema es que la vida real presiona para recortarlo, y casi siempre en el peor momento.\n\nImagina un equipo corto de personal, con un puesto clave vacío hace semanas. El trabajo se acumula, la gente se queja, el jefe siente el peso cada día. Aparece un candidato que en la primera charla suena bien. La tentación es enorme: saltarse la entrevista cronológica larga 'porque ya se ve que vale', no molestar a antiguos jefes con las referencias 'para no perder tiempo', y hacer la oferta cuanto antes.\n\nCada atajo elimina justo la parte del proceso que detecta problemas. La cronología revela patrones que una charla no muestra. Las referencias contradicen impresiones favorables. Al recortarlas, aumentas exactamente el riesgo que el método existe para reducir, y lo haces cuando estás más vulnerable porque necesitas llenar el puesto ya.\n\nLos autores insisten en que la disciplina se prueba bajo presión. Es fácil seguir el método cuando sobra tiempo; lo difícil, y lo valioso, es seguirlo cuando duele.\n\nLa mejor defensa es estructural: no llegar nunca con prisa. Si mantienes una cantera de buenos candidatos alimentada de forma continua, una vacante no te obliga a empezar de cero ni a bajar la vara. La urgencia, más que un problema del momento, suele ser el síntoma de no haber hecho sourcing con antelación. Contratar sin prisa no es tener suerte: es haber preparado el terreno antes de necesitarlo."
+        },
+        {
+          "id": "estandar-equipo",
+          "titulo": "Un solo jugador C basta",
+          "entradilla": "Por qué tolerar a alguien que no da la talla puede vaciar un equipo de jugadores A.",
+          "cuerpo": "Contratar bien no basta si después dejas que el estándar se erosione. Los autores subrayan que cuidar el 'quién' es una tarea permanente, y que uno de los mayores errores es tolerar durante años a alguien que claramente rinde por debajo.\n\nPiensa en un equipo mayormente formado por jugadores A: gente que se exige, que resuelve sola, que empuja el nivel hacia arriba. Metes a un jugador C —alguien que no da la talla— y lo dejas ahí por comodidad, por evitar el conflicto o por no reconocer el error de haberlo contratado.\n\nEl daño no se queda en su parte del trabajo. Los A notan enseguida que se está permitiendo un rendimiento bajo. Algunos tienen que cubrir lo que el C no hace. Otros se preguntan por qué se esfuerzan tanto si el listón es tan blando. Y como la gente buena tiene opciones, los mejores empiezan a irse. Así, un solo caso mal gestionado termina degradando a todo el equipo.\n\nLa lección es doble. Primero, mantener alto el estándar exige actuar sobre los errores, no ocultarlos: corregir a tiempo, o dejar ir, es parte de cuidar al equipo A, no una crueldad. Segundo, la mejor manera de no llegar a esa situación es contratar con el método desde el principio, para que entren pocos C.\n\nRodearte de jugadores A no es un logro puntual que se consigue una vez. Es un equilibrio que hay que sostener: cada nueva contratación, cada decisión de tolerar o corregir, sube o baja el nivel del conjunto. El líder que lo entiende trata el 'quién' como su trabajo más importante, siempre."
+        }
+      ],
+      "examen": {
+        "preguntas": [
+          {
+            "q": "Una vez aprendido el método, ¿cuál es el mayor riesgo?",
+            "opciones": [
+              "Volver a las viejas costumbres bajo presión",
+              "Usar demasiadas entrevistas",
+              "Depender en exceso de las referencias",
+              "Definir fichas de perfil muy detalladas"
+            ],
+            "correcta": 0,
+            "porque": "La corazonada es cómoda y rápida; la disciplina consiste en seguir el método cuando menos ganas tienes."
+          },
+          {
+            "q": "¿Qué efecto tiene tolerar a un solo jugador C en un equipo de jugadores A?",
+            "opciones": [
+              "Ninguno, mientras haga su parte",
+              "Mejora el ambiente al bajar la exigencia",
+              "Puede degradar y vaciar de jugadores A al equipo",
+              "Solo afecta a su propia parte del trabajo"
+            ],
+            "correcta": 2,
+            "porque": "Los A notan que se permite un rendimiento bajo, algunos deben cubrirlo y los mejores, que tienen opciones, empiezan a irse."
+          },
+          {
+            "q": "¿Cuál es la mejor defensa de fondo contra la prisa al contratar?",
+            "opciones": [
+              "Bajar la vara temporalmente",
+              "Mantener la cantera de candidatos siempre alimentada",
+              "Saltarse la entrevista cronológica",
+              "Aceptar al primer candidato razonable"
+            ],
+            "correcta": 1,
+            "porque": "Si la cantera está llena, una vacante no te obliga a empezar de cero ni a bajar la vara."
+          },
+          {
+            "q": "¿Por qué no basta con encontrar al jugador A?",
+            "opciones": [
+              "Porque siempre pide demasiado dinero",
+              "Porque los jugadores A no existen en la práctica",
+              "Porque las referencias suelen fallar",
+              "Porque encontrar a la persona correcta y lograr que se sume son dos tareas distintas"
+            ],
+            "correcta": 3,
+            "porque": "La gente buena tiene opciones; si no vendes de forma activa, la pierdes aunque la hayas encontrado."
+          }
+        ],
+        "reflexion": "Explica con tus palabras por qué la disciplina de contratar bien se pone a prueba justo bajo presión, y qué error te costaría más caro evitar."
+      }
+    }
+  ]
+}

@@ -1,0 +1,771 @@
+{
+  "id": "almanack-naval",
+  "titulo": "The Almanack of Naval Ravikant",
+  "autor": "Eric Jorgenson",
+  "subtitulo": "Una guía para la riqueza y la felicidad",
+  "tema": "riqueza sin suerte y felicidad como habilidad",
+  "marca": {
+    "motivoId": "rings",
+    "paleta": {
+      "fondo": "#E7EBEA",
+      "tinta": "#17201E",
+      "primario": "#1F5C57",
+      "secundario": "#869089",
+      "foco": "#B39A5B",
+      "tenue": "#869089"
+    },
+    "tipografiaDisplay": "serif sereno de contraste medio",
+    "tipografiaLectura": "serif humanista para lectura larga",
+    "fondoLectura": "verde muy pálido, calmo, casi neutro",
+    "motivo": "círculos concéntricos con un punto de apoyo: apalancamiento, claridad y primer principio",
+    "notaDireccion": "Calma, primer principio, apalancamiento. Teal profundo y oro discreto. Nada de ruido. Sin crema."
+  },
+  "capitulos": [
+    {
+      "id": "cap-01",
+      "numero": 1,
+      "titulo": "Construir riqueza",
+      "tesis": "La riqueza son activos que ganan mientras duermes; se busca de forma ética, con la mira puesta en poseer y no en alquilar tu tiempo.",
+      "tarjetas": [
+        {
+          "id": "cap-01-t01",
+          "texto": "Distingue riqueza de dinero y estatus. La riqueza son activos que producen ingresos aunque no estés presente: empresas, propiedad, acciones. El dinero es cómo trasladamos tiempo y valor entre personas. El estatus es tu lugar en una jerarquía social. Perseguir estatus es un juego de suma cero: para que tú subas, alguien baja. La riqueza es de suma positiva, se puede crear sin quitársela a nadie. Ten claro cuál persigues, porque confundirlos te lleva a competir por lo que en realidad no querías."
+        },
+        {
+          "id": "cap-01-t02",
+          "texto": "Nadie se hace rico alquilando su tiempo. Si cobras por horas, tu ingreso tiene un techo y se detiene en cuanto paras. Necesitas propiedad: una parte de un negocio, un producto, una obra que trabaje por ti mientras descansas. Busca ser dueño de algo, aunque sea pequeño. La diferencia entre quien rema y quien tiene el barco no es el esfuerzo, es la posición. Sin equity no hay libertad financiera real."
+        },
+        {
+          "id": "cap-01-t03",
+          "texto": "La riqueza que perdura no viene de la suerte ciega, sino de construir juicio y habilidades que el mercado necesita. Puedes fabricar tu propia fortuna aplicando conocimiento raro con responsabilidad. La clave no es trabajar más duro, sino trabajar en lo correcto, con las personas correctas, de la forma correcta. La suerte llega, sí, pero se prepara: te vuelves la clase de persona a la que le pasan cosas buenas.",
+          "casoId": "riqueza-sin-suerte"
+        },
+        {
+          "id": "cap-01-t04",
+          "texto": "Aprende a vender y aprende a construir. Si dominas ambas cosas, eres imparable. El que construye crea el producto; el que vende consigue que llegue a la gente y se pague. Muchos ingenieros brillantes nunca despegan porque desprecian la venta; muchos vendedores no tienen nada sólido que ofrecer. Reúne las dos capacidades en ti, o en una sociedad pequeña y honesta donde cada uno cubra una mitad."
+        },
+        {
+          "id": "cap-01-t05",
+          "texto": "Cobra por tu criterio, no por tu tiempo. A medida que ganas reputación y conocimiento específico, tu aporte deja de medirse en horas. Una decisión acertada puede valer más que mil horas de ejecución obediente. Por eso conviene desarrollar juicio: es lo único que escala sin que tengas que estar presente, igual que un activo que rinde solo. Tu tiempo tiene un precio; tu criterio, no."
+        },
+        {
+          "id": "cap-01-t06",
+          "texto": "Juega juegos de largo plazo con personas de largo plazo. Casi todos los retornos de la vida, en riqueza, en relaciones y en conocimiento, vienen del interés compuesto, y el interés compuesto necesita tiempo y confianza. Trabajar durante años con gente íntegra permite que la confianza se acumule y que los tratos se cierren rápido, sin vigilar cada cláusula. Los tramposos ganan una vez y quedan fuera del juego para siempre.",
+          "casoId": "largo-plazo"
+        },
+        {
+          "id": "cap-01-t07",
+          "texto": "No perseguirás la riqueza si en el fondo la desprecias. Mucha gente dice querer dinero pero, sin darse cuenta, cree que es sucio o que solo se consigue explotando a otros. Con esa creencia enterrada, sabotean cada oportunidad que se les cruza. Convéncete primero de que crear riqueza es un acto legítimo, incluso generoso: resuelves problemas de otros a escala. Si no lo crees, tu propia mente jugará en tu contra."
+        },
+        {
+          "id": "cap-01-t08",
+          "texto": "Trabaja mientras la sociedad duerme y aprende mientras descansa. La riqueza suele exigir hacer lo que otros todavía no pueden hacer. Si solo repites lo que cualquiera hace, cobrarás lo que cualquiera cobra. Busca ese punto donde tu curiosidad genuina coincide con algo que el mundo pagaría, y trabájalo con una intensidad que a ti no te pesa porque te interesa de verdad. Ahí está tu ventaja."
+        }
+      ],
+      "casos": [
+        {
+          "id": "riqueza-sin-suerte",
+          "titulo": "Crear riqueza sin depender de la suerte",
+          "entradilla": "La fortuna no siempre es azar; buena parte se puede fabricar con juicio, habilidad y constancia.",
+          "cuerpo": "Hay una idea de Naval que desmonta el mito del golpe de fortuna: la suerte no es una sola cosa, sino varias, y solo la primera es puro azar.\n\nLa suerte ciega es la que te toca sin hacer nada: dónde naces, en qué familia, qué herencia recibes. Sobre esa no tienes control, y por eso no vale la pena obsesionarse con ella.\n\nLa segunda suerte viene del movimiento. Si trabajas mucho y agitas tu entorno, generas energía y aumentas la probabilidad de que algo bueno se cruce en tu camino. No sabes qué será, pero al estar activo te expones a más oportunidades que quien permanece quieto.\n\nLa tercera suerte aparece cuando desarrollas tanto criterio en un campo que reconoces la oportunidad que los demás no ven pasar. Estás tan preparado que, cuando llega el golpe de azar, eres el único capaz de detectarlo y aprovecharlo. La preparación convierte la casualidad en ventaja.\n\nLa cuarta, y la más poderosa, es la suerte que te busca a ti. Se construye siendo tan bueno, tan fiable y tan singular en lo tuyo que las oportunidades vienen a llamarte. Tu reputación y tu carácter se vuelven un imán. Esta suerte ya no parece suerte: es el resultado de quién eres.\n\nLa lección práctica es que casi toda la fortuna sostenible pertenece a los últimos tres tipos, y esos sí se cultivan. No esperas el billete premiado: construyes, durante años, la clase de persona a la que le pasan cosas buenas."
+        },
+        {
+          "id": "largo-plazo",
+          "titulo": "Jugar a largo plazo con gente de largo plazo",
+          "entradilla": "Casi todos los grandes retornos de la vida nacen del interés compuesto, y el interés compuesto necesita tiempo y confianza.",
+          "cuerpo": "Naval insiste en que los beneficios de verdad, en dinero, en conocimiento y en relaciones, vienen del interés compuesto. Y componer exige dos cosas: repetir la misma actividad durante mucho tiempo y hacerlo con las mismas personas.\n\nCuando trabajas años con alguien íntegro, se acumula un capital invisible: la confianza. Con confianza, los tratos se cierran rápido, no hace falta vigilar cada cláusula, y ambos pueden pensar en el pastel grande en lugar de pelear por las migajas de hoy. Cada interacción se apoya en las anteriores, y el valor crece de forma no lineal.\n\nLo contrario también es cierto. Quien juega a corto plazo trata cada trato como si fuera el último. Exprime, engaña, gana una vez. Pero el mundo de la gente valiosa es más pequeño de lo que parece, y la reputación viaja. El tramposo consigue una victoria y queda fuera del juego para siempre; nadie serio vuelve a sentarse con él.\n\nPor eso conviene elegir con cuidado con quién te asocias, y luego quedarte. Buscar personas inteligentes, con energía y, sobre todo, íntegras, y comprometerte a jugar con ellas durante décadas. Los negocios y las amistades más valiosos no se construyen en una transacción, sino en cientos de interacciones donde cada una hace más fácil la siguiente.\n\nLa idea práctica es sencilla: deja de perseguir victorias rápidas contra desconocidos y empieza a construir una red pequeña de relaciones largas. El tiempo hará el trabajo pesado. Lo único que tienes que hacer es no romper la cadena."
+        }
+      ],
+      "examen": {
+        "preguntas": [
+          {
+            "q": "¿Qué es la riqueza según el capítulo?",
+            "opciones": [
+              "El dinero con que trasladamos tiempo y valor entre personas",
+              "Activos que producen ingresos aunque no estés presente",
+              "Tu lugar dentro de una jerarquía social",
+              "Cobrar por cada hora que trabajas"
+            ],
+            "correcta": 1,
+            "porque": "La riqueza son activos como empresas, propiedad o acciones que generan ingresos aun cuando no estás presente."
+          },
+          {
+            "q": "¿Qué dice el capítulo sobre la suerte y la riqueza que perdura?",
+            "opciones": [
+              "La riqueza duradera depende sobre todo de la suerte ciega",
+              "La única suerte que cuenta es la que te toca al nacer",
+              "Buena parte de la fortuna se fabrica con juicio, habilidad y constancia",
+              "Prepararte no cambia la probabilidad de que te pasen cosas buenas"
+            ],
+            "correcta": 2,
+            "porque": "Los tipos de suerte que no son ciega se cultivan hasta volverte la clase de persona a la que le pasan cosas buenas."
+          },
+          {
+            "q": "¿Por qué conviene jugar juegos de largo plazo con personas de largo plazo?",
+            "opciones": [
+              "Porque el interés compuesto necesita tiempo y confianza",
+              "Porque así puedes exprimir cada trato al máximo",
+              "Porque el tramposo gana varias veces seguidas",
+              "Porque evita tener que confiar en nadie"
+            ],
+            "correcta": 0,
+            "porque": "Casi todos los retornos vienen del interés compuesto, que exige repetir durante años con las mismas personas íntegras."
+          },
+          {
+            "q": "¿Por qué alguien puede sabotear sus propias oportunidades de crear riqueza?",
+            "opciones": [
+              "Porque cobra por su criterio en lugar de por su tiempo",
+              "Porque juega a largo plazo con gente íntegra",
+              "Porque domina tanto vender como construir",
+              "Porque en el fondo cree que el dinero es sucio y desprecia la riqueza"
+            ],
+            "correcta": 3,
+            "porque": "Con la creencia enterrada de que la riqueza es sucia, la propia mente sabotea cada oportunidad que se cruza."
+          }
+        ],
+        "reflexion": "Escribe con tus palabras qué diferencia hay entre poseer y alquilar tu tiempo, y qué paso concreto darías para empezar a ser dueño de algo, aunque sea pequeño."
+      }
+    },
+    {
+      "id": "cap-02",
+      "numero": 2,
+      "titulo": "Apalancamiento específico",
+      "tesis": "El conocimiento específico, sumado al apalancamiento moderno (capital, personas y productos sin coste marginal como el código y los medios), es lo que vuelve tu esfuerzo desproporcionado.",
+      "tarjetas": [
+        {
+          "id": "cap-02-t01",
+          "texto": "El conocimiento específico es aquello que no se enseña en un aula ni se subcontrata con facilidad. Se parece más a una vocación que a una carrera: lo aprendiste jugando, siguiendo tu curiosidad, casi sin esfuerzo consciente. Para ti es natural; para otros parece magia. Nadie puede formarte en ello porque es demasiado tuyo, demasiado ligado a tu manera de ser. Persíguelo, porque es la base sobre la que se apoya todo lo demás.",
+          "casoId": "conocimiento-especifico"
+        },
+        {
+          "id": "cap-02-t02",
+          "texto": "El apalancamiento multiplica lo que haces. Hay tres tipos. El primero es el capital: dinero de otros que amplifica tus decisiones, pero exige que alguien te lo confíe. El segundo son las personas: gente que trabaja para ti, difícil de gestionar y que también requiere permiso. El tercero es nuevo y no pide permiso a nadie: productos sin coste marginal de replicación, como el código y los contenidos.",
+          "casoId": "apalancamiento"
+        },
+        {
+          "id": "cap-02-t03",
+          "texto": "El código y los medios son ejércitos que trabajan de noche. Escribes un programa una vez y sirve a millones mientras duermes. Grabas un pódcast y se reproduce para siempre sin que muevas un dedo. Es la palanca más democrática de la historia: no necesitas nacer rico ni caer bien a un jefe que te la conceda. Solo necesitas talento, algo que decir y una conexión a internet.",
+          "casoId": "apalancamiento"
+        },
+        {
+          "id": "cap-02-t04",
+          "texto": "Elige un oficio donde el mejor gane muchísimo más que el promedio. En trabajos apalancados, la diferencia entre bueno y excelente no es del veinte por ciento, es de cien veces. Un ingeniero excepcional o un creador con audiencia propia no compiten en la misma liga que el resto. Busca terrenos donde la excelencia se pague de forma desproporcionada, no aquellos donde todos cobran casi lo mismo hagan lo que hagan."
+        },
+        {
+          "id": "cap-02-t05",
+          "texto": "La responsabilidad atrae apalancamiento. Cuando pones tu nombre y aceptas el riesgo de fracasar en público, la gente te confía más recursos y más decisiones. El que se esconde tras el anonimato limita su techo. Asumir riesgo reputacional, con criterio, es el precio de que te dejen manejar palancas cada vez más grandes. Nadie entrega grandes responsabilidades a quien no responde por nada."
+        },
+        {
+          "id": "cap-02-t06",
+          "texto": "Construye conocimiento específico, hazte responsable y consigue apalancamiento. Es la receta, y el orden importa. Sin conocimiento propio, el apalancamiento solo amplifica tus errores. Sin responsabilidad, nadie te entrega las palancas. Con las tres juntas, tu esfuerzo deja de ser lineal y empieza a producir resultados que no guardan ninguna relación con las horas invertidas. Ese desajuste entre esfuerzo y resultado es la señal de que vas bien."
+        },
+        {
+          "id": "cap-02-t07",
+          "texto": "La especialización cambió: hoy ganas siendo tú mismo a fondo. Antes convenía encajar en un molde. Ahora, cuanto más raro y auténtico es tu conjunto de habilidades e intereses, menos competencia tienes. Nadie puede competir contigo en ser tú. Junta lo que amas, lo que se te da de forma natural y lo que el mercado valora, y habrás creado algo parecido a un monopolio de una sola persona."
+        },
+        {
+          "id": "cap-02-t08",
+          "texto": "Persigue tu curiosidad por encima de lo que hoy está de moda. La moda cambia y llega saturada; para cuando todos entran, el margen ya se fue. La curiosidad genuina, en cambio, te mantiene aprendiendo durante años sin quemarte, y esa constancia es la que acaba pagando. Además, lo que te fascina de verdad casi siempre termina encontrando un hueco de valor que nadie había ocupado todavía."
+        }
+      ],
+      "casos": [
+        {
+          "id": "conocimiento-especifico",
+          "titulo": "El conocimiento específico y cómo encontrarlo",
+          "entradilla": "Lo que no se puede enseñar ni subcontratar es justo lo que te vuelve irremplazable.",
+          "cuerpo": "El conocimiento específico, en la idea de Naval, es esa habilidad que no aparece en ningún plan de estudios y que no se puede simplemente contratar en el mercado abierto. Si existiera un curso para adquirirlo, dejaría de ser específico: cualquiera lo tendría y su valor caería.\n\nSe reconoce por varias señales. Lo aprendiste siguiendo tu curiosidad genuina, casi jugando, no porque alguien te obligara. A ti te resulta natural, incluso divertido, mientras que a los demás les parece trabajo duro o directamente magia. Y suele estar en la intersección rara de tus intereses, tu personalidad y tus talentos: una combinación que nadie más comparte exactamente.\n\nPor eso no se persigue estudiando lo que está de moda, sino prestando atención a lo que te absorbe sin esfuerzo. Aquello que harías gratis, en lo que pierdes la noción del tiempo, en lo que ya sabes más que la gente de tu entorno sin habértelo propuesto. Ahí hay una pista importante.\n\nEl conocimiento específico es la base de todo lo demás en la fórmula de la riqueza, porque es lo único que el apalancamiento merece amplificar. Aplicar capital, equipo o código sobre una habilidad genérica solo produce resultados genéricos. Aplicarlos sobre algo que solo tú dominas produce resultados que nadie puede copiar.\n\nLa dificultad es que no se planifica. Se cultiva viviendo con honestidad hacia tus propios intereses, en lugar de forzarte hacia lo que se supone que deberías querer. Persigue tu curiosidad de verdad y, con los años, se irá convirtiendo en un conocimiento que el mundo terminará valorando."
+        },
+        {
+          "id": "apalancamiento",
+          "titulo": "Las tres palancas: capital, personas y productos",
+          "entradilla": "El mismo esfuerzo produce resultados muy distintos según la palanca sobre la que se apoye.",
+          "cuerpo": "Naval divide el apalancamiento, es decir, aquello que multiplica el efecto de tu trabajo, en tres formas.\n\nLa primera es el capital: dinero que otros te confían para que lo dirijas. Es una palanca poderosa y escalable, pero tiene un problema: necesitas permiso. Alguien debe decidir darte ese dinero, y para eso ya tienes que haber demostrado criterio. Históricamente ha sido la palanca de quienes ya tenían acceso.\n\nLa segunda son las personas: trabajadores que hacen cosas por ti. Es la forma más antigua de apalancamiento y una de las más difíciles de manejar, porque gestionar gente es agotador y también requiere permiso: los demás tienen que querer seguirte. Muchos la persiguen por estatus, aunque no siempre sea la mejor opción.\n\nLa tercera es nueva y, según Naval, la más importante de nuestra época: los productos sin coste marginal de replicación. Código y contenidos. Escribes un programa, grabas un vídeo, publicas un libro, y esa creación trabaja para millones de personas mientras duermes, sin que cada copia adicional te cueste nada.\n\nLo revolucionario de esta tercera palanca es que no pide permiso a nadie. No necesitas que un inversor te elija ni que un equipo te obedezca. Basta talento, tiempo y una conexión a internet. Es la palanca más democrática que ha existido, y por eso hoy una sola persona puede alcanzar mercados que antes exigían fábricas y ejércitos de empleados.\n\nLa recomendación es directa: si empiezas sin capital ni equipo, arranca por el código y los medios. Son las únicas palancas que puedes accionar tú solo, desde ahora mismo."
+        }
+      ],
+      "examen": {
+        "preguntas": [
+          {
+            "q": "¿Qué caracteriza al conocimiento específico?",
+            "opciones": [
+              "Se enseña en un aula y se subcontrata con facilidad",
+              "Se aprende siguiendo la curiosidad y es difícil de enseñar o subcontratar",
+              "Es un título universitario prestigioso",
+              "Lo tiene mucha gente, y por eso resulta valioso"
+            ],
+            "correcta": 1,
+            "porque": "Es aquello que aprendiste casi jugando siguiendo tu curiosidad, demasiado tuyo como para formar a otro en ello."
+          },
+          {
+            "q": "¿Qué distingue a la tercera palanca, el código y los medios?",
+            "opciones": [
+              "Necesita que un inversor te confíe su capital",
+              "Requiere que un equipo quiera seguirte y obedecerte",
+              "No pide permiso a nadie y no tiene coste marginal de replicación",
+              "Solo pueden usarla quienes ya nacen ricos"
+            ],
+            "correcta": 2,
+            "porque": "El código y los contenidos se replican sin coste y no exigen permiso: basta talento, tiempo y una conexión a internet."
+          },
+          {
+            "q": "¿Cuál es el orden correcto de la receta de Naval?",
+            "opciones": [
+              "Conocimiento específico, responsabilidad y luego apalancamiento",
+              "Apalancamiento, responsabilidad y luego conocimiento",
+              "Responsabilidad, apalancamiento y luego conocimiento",
+              "Apalancamiento primero, porque amplifica cualquier habilidad"
+            ],
+            "correcta": 0,
+            "porque": "Sin conocimiento propio el apalancamiento solo amplifica errores, y sin responsabilidad nadie te entrega las palancas."
+          },
+          {
+            "q": "¿Qué conviene perseguir según el capítulo?",
+            "opciones": [
+              "Lo que hoy está de moda, porque deja más margen",
+              "Un molde estándar en el que encajar",
+              "Un oficio donde todos cobren casi lo mismo hagan lo que hagan",
+              "Tu curiosidad genuina, que te mantiene aprendiendo sin quemarte"
+            ],
+            "correcta": 3,
+            "porque": "La moda llega saturada y sin margen, mientras la curiosidad sostiene el aprendizaje y acaba encontrando un hueco de valor."
+          }
+        ],
+        "reflexion": "Resume con tus palabras qué es para ti el conocimiento específico y qué palanca podrías accionar hoy tú solo, sin pedir permiso a nadie."
+      }
+    },
+    {
+      "id": "cap-03",
+      "numero": 3,
+      "titulo": "Aprender a juzgar",
+      "tesis": "En un mundo de apalancamiento, el juicio pesa más que el esfuerzo: una decisión correcta vale más que años de trabajo bien ejecutado en la dirección equivocada.",
+      "tarjetas": [
+        {
+          "id": "cap-03-t01",
+          "texto": "El juicio es saber qué hacer, no solo cómo hacerlo. En la era del apalancamiento es lo más valioso que tienes, porque cada decisión se multiplica por las palancas que manejas. Puedes tener capital, código y equipo, pero si apuntas mal, todo eso amplifica tu error a la misma escala. Por eso conviene invertir en criterio antes que en velocidad: primero acertar el rumbo, luego acelerar.",
+          "casoId": "juicio"
+        },
+        {
+          "id": "cap-03-t02",
+          "texto": "Trabaja tan duro como quieras en lo correcto; identificar qué es lo correcto es el verdadero trabajo. Mucha gente se enorgullece de sus horas mientras rema con energía en la dirección equivocada. Antes de acelerar, detente a preguntar si el destino merece de verdad el viaje. Una hora pensando la pregunta correcta puede ahorrarte meses de ejecución perfecta pero inútil."
+        },
+        {
+          "id": "cap-03-t03",
+          "texto": "Lee para pensar, no para presumir. Es mejor dominar los fundamentos de pocas disciplinas que acumular datos sueltos sobre muchas. La aritmética, la lógica, la persuasión y algo de ciencia básica te sirven en casi cualquier decisión que tomarás. Los principios sólidos son pocos y muy reutilizables; la información de moda es abundante, ruidosa y caduca enseguida. Prioriza lo que no cambia.",
+          "casoId": "leer-fundamentos"
+        },
+        {
+          "id": "cap-03-t04",
+          "texto": "Lee lo que amas hasta amar leer. No importa por dónde empieces, aunque sean cómics o novelas ligeras. El hábito importa más que el prestigio del título. Una vez que leer se vuelve un placer y no una obligación, tu propia curiosidad tira de ti hacia textos cada vez más exigentes. La cantidad acumulada de lectura, con los años, se convierte en juicio.",
+          "casoId": "leer-fundamentos"
+        },
+        {
+          "id": "cap-03-t05",
+          "texto": "Los modelos mentales son atajos para decidir bien. Son ideas comprimidas de muchas disciplinas que puedes aplicar sin volver a razonarlo todo desde cero. El coste de oportunidad, la evolución, el interés compuesto o el pensamiento desde primeros principios te dan ángulos distintos sobre el mismo problema. Cuantos más tengas, menos probable es que te quedes atrapado en una única forma de mirar."
+        },
+        {
+          "id": "cap-03-t06",
+          "texto": "Piensa desde primeros principios. En lugar de copiar lo que hacen los demás, descompón el problema hasta sus verdades básicas y reconstruye desde ahí. La mayoría razona por analogía, imitando lo que ya existe; el que baja a los cimientos ve opciones que los otros ni consideran. Es más lento y más solitario, pero te libera de heredar los errores de todo el mundo."
+        },
+        {
+          "id": "cap-03-t07",
+          "texto": "Desconfía de tu propio deseo cuando juzgas. Queremos que ciertas cosas sean verdad y eso nubla el análisis sin que lo notemos. La honestidad radical contigo mismo es una herramienta de pensamiento: si no puedes verte con claridad, tampoco verás la realidad. Separa siempre lo que quieres que pase de lo que probablemente pasará; son dos preguntas distintas."
+        },
+        {
+          "id": "cap-03-t08",
+          "texto": "La claridad viene de la calma, no de la prisa. Las mejores decisiones rara vez se toman bajo presión o con la mente saturada de ruido. Reduce el número de decisiones importantes, dales tiempo y espera a que la respuesta se aclare sola. Y recuerda una regla útil: si algo no es un sí evidente, probablemente sea un no."
+        }
+      ],
+      "casos": [
+        {
+          "id": "juicio",
+          "titulo": "El juicio, la habilidad más apalancada",
+          "entradilla": "Cuando cada decisión se multiplica por tus palancas, acertar en la dirección vale más que correr.",
+          "cuerpo": "En una economía de apalancamiento, sostiene Naval, el bien más escaso ya no es el esfuerzo, sino el juicio. La razón es casi aritmética: si manejas capital, código y equipo, cada decisión tuya se multiplica por todas esas palancas. Una buena decisión produce un resultado enorme; una mala, un desastre igual de grande. El esfuerzo se vuelve barato comparado con la calidad de la elección.\n\nDe ahí una de sus frases más útiles: trabaja tan duro como quieras en lo correcto, pero identificar qué es lo correcto es el verdadero trabajo. Mucha gente confunde actividad con progreso. Se enorgullece de sus jornadas largas mientras rema con energía en la dirección equivocada. Habrían avanzado más deteniéndose una hora a pensar el problema que sumando otro día de ejecución.\n\nEl juicio, además, es lo único que escala sin tu presencia física. Puedes ejecutar una tarea a la vez, pero una decisión acertada sigue produciendo valor mientras duermes, igual que el código o un buen activo. Por eso, a medida que creces, tu aporte deja de medirse en horas y pasa a medirse en la calidad de tus llamadas importantes.\n\n¿Cómo se construye? Con experiencia acumulada, sí, pero sobre todo leyendo los fundamentos de muchas disciplinas y razonando desde primeros principios en vez de copiar. El juicio no es un don misterioso: es criterio destilado tras años de observar la realidad con honestidad y de haber acertado y fallado lo suficiente como para reconocer los patrones.\n\nLa conclusión práctica: invierte en pensar mejor, no solo en hacer más. Una hora de claridad puede rendir más que un mes de ejecución ciega."
+        },
+        {
+          "id": "leer-fundamentos",
+          "titulo": "Leer, los fundamentos y el criterio",
+          "entradilla": "El juicio se construye leyendo, pero importa más dominar pocos fundamentos que acumular datos de moda.",
+          "cuerpo": "Para Naval, la lectura es la herramienta central para construir criterio, pero no cualquier lectura ni con cualquier objetivo.\n\nSu primer consejo suena poco solemne: lee lo que ames hasta que ames leer. No importa si empiezas por cómics, novelas de aventuras o libros considerados menores. El objetivo inicial no es el prestigio del título, sino convertir la lectura en un placer. Una vez que deja de ser una obligación y se vuelve un hábito gozoso, tu propia curiosidad te empuja hacia textos cada vez más profundos. La cantidad, con los años, se transforma en juicio.\n\nSu segundo consejo es sobre qué priorizar. Es mucho más valioso dominar de verdad los fundamentos de unas pocas disciplinas que acumular datos sueltos sobre muchas. La aritmética, la probabilidad, la lógica, la persuasión y algo de ciencia básica se aplican en casi cualquier decisión que tomarás en la vida. Son principios pocos y muy reutilizables. La información de última hora, en cambio, es abundante, ruidosa y caduca enseguida.\n\nDe ahí una preferencia clara: los libros viejos sobre los nuevos, la ciencia y las matemáticas sobre las noticias, los principios sobre las tácticas. Lo que ha sobrevivido siglos suele contener verdades más resistentes que lo que hoy es tendencia.\n\nLeer, además, no es una carrera. No se trata de terminar libros para sumarlos a una lista, sino de pensar mientras lees. Abandonar uno que no aporta es legítimo; releer diez veces el que sí lo hace, también.\n\nAl final, quien lee bien durante décadas acumula una biblioteca mental de modelos que aplica sin esfuerzo. Eso, y no la memoria de datos, es lo que llamamos criterio."
+        }
+      ],
+      "examen": {
+        "preguntas": [
+          {
+            "q": "¿Qué es el juicio según el capítulo?",
+            "opciones": [
+              "Saber ejecutar una tarea lo más rápido posible",
+              "Saber qué hacer, no solo cómo hacerlo",
+              "Acumular muchos datos de actualidad",
+              "Trabajar más horas que los demás"
+            ],
+            "correcta": 1,
+            "porque": "El juicio es saber qué hacer, y en la era del apalancamiento cada decisión se multiplica por las palancas que manejas."
+          },
+          {
+            "q": "Según el capítulo, ¿cuál es el verdadero trabajo?",
+            "opciones": [
+              "Sumar la mayor cantidad de horas posible",
+              "Ejecutar con energía sin detenerse a dudar",
+              "Identificar qué es lo correcto antes de acelerar",
+              "Copiar por analogía lo que ya hacen los demás"
+            ],
+            "correcta": 2,
+            "porque": "Una hora pensando la pregunta correcta puede ahorrar meses de ejecución perfecta pero en la dirección equivocada."
+          },
+          {
+            "q": "¿Qué recomienda el capítulo sobre qué leer para construir criterio?",
+            "opciones": [
+              "Dominar de verdad los fundamentos de pocas disciplinas",
+              "Acumular datos sueltos sobre muchos temas distintos",
+              "Priorizar la información de moda y las noticias",
+              "Leer sobre todo para poder presumir de lecturas"
+            ],
+            "correcta": 0,
+            "porque": "Los principios sólidos son pocos y muy reutilizables, mientras la información de moda es ruidosa y caduca enseguida."
+          },
+          {
+            "q": "¿Qué regla ofrece el capítulo para decidir con claridad?",
+            "opciones": [
+              "Decidir siempre rápido y bajo presión",
+              "Confiar en lo que deseas que sea verdad",
+              "Acelerar primero y pensar el rumbo después",
+              "Si algo no es un sí evidente, probablemente sea un no"
+            ],
+            "correcta": 3,
+            "porque": "La claridad viene de la calma; cuando la respuesta no es un sí evidente, conviene tratarla como un no."
+          }
+        ],
+        "reflexion": "Explica con tus palabras por qué una buena decisión puede valer más que meses de ejecución, y cómo distinguirías lo correcto antes de acelerar."
+      }
+    },
+    {
+      "id": "cap-04",
+      "numero": 4,
+      "titulo": "Cómo pensar con claridad",
+      "tesis": "Pensar con claridad exige una mente serena, honestidad brutal con uno mismo y voluntad de razonar desde cero en vez de repetir lo que dicen los demás.",
+      "tarjetas": [
+        {
+          "id": "cap-04-t01",
+          "texto": "Un pensador claro es alguien que ve la realidad sin el filtro de lo que le conviene creer. La mayoría de los errores no son de inteligencia, sino de deseo: distorsionamos los hechos para que encajen con lo que queremos que sea verdad. El primer paso, entonces, es querer la verdad más que querer tener razón. Suena simple y es de lo más difícil que existe.",
+          "casoId": "honestidad-radical"
+        },
+        {
+          "id": "cap-04-t02",
+          "texto": "La mente sobrecargada no piensa, solo reacciona. Igual que el cuerpo, la mente se entrena, pero también se intoxica. Demasiada información, demasiado ruido, demasiadas opiniones ajenas la dejan reactiva: devuelve lo último que leyó en lugar de lo que de verdad concluye. Necesita espacio y silencio para producir ideas propias. Guarda tiempo sin estímulos; ahí aparece lo que realmente piensas.",
+          "casoId": "mente-serena"
+        },
+        {
+          "id": "cap-04-t03",
+          "texto": "Desconfía de las verdades heredadas. Muchas cosas que damos por ciertas son solo ideas repetidas que nunca examinamos por nuestra cuenta. Vale la pena bajar de vez en cuando a los cimientos y preguntar si eso que todos aceptan resiste tu propio razonamiento. No para llevar la contraria por deporte, sino para no cargar durante años con los errores de otra gente."
+        },
+        {
+          "id": "cap-04-t04",
+          "texto": "La memoria y la identidad son cadenas para el pensamiento. Nos aferramos a lo que dijimos ayer y a la imagen que tenemos de nosotros mismos, y eso nos impide cambiar de opinión ante nueva evidencia. Cuanto menos te identifiques con tus propias ideas, más libre serás para soltarlas cuando dejen de ser ciertas. Tus opiniones son herramientas, no partes de tu cuerpo.",
+          "casoId": "honestidad-radical"
+        },
+        {
+          "id": "cap-04-t05",
+          "texto": "Explica algo con claridad y sabrás si de verdad lo entiendes. Si no puedes exponer una idea en términos simples, probablemente la estás repitiendo, no comprendiendo. La jerga suele esconder confusión. Obligarte a hablar claro es una prueba de honestidad intelectual: revela justo dónde tu entendimiento tiene agujeros que habías disimulado con palabras difíciles."
+        },
+        {
+          "id": "cap-04-t06",
+          "texto": "La emoción fuerte es enemiga del buen juicio. Cuando estás muy enfadado, muy asustado o muy eufórico, no es momento de decidir nada importante. Esas olas suben y bajan. Aprende a reconocerlas y aplaza las decisiones grandes hasta que el agua vuelva a estar quieta. La paciencia, en estos casos, es una forma concreta de inteligencia.",
+          "casoId": "mente-serena"
+        },
+        {
+          "id": "cap-04-t07",
+          "texto": "Las matemáticas y la lógica son la base de todo pensamiento serio. No hace falta ser un genio; basta dominar de verdad la aritmética, la probabilidad y el razonamiento básico. Con eso detectas falacias, evalúas riesgos y no te dejas engañar por relatos bonitos que no tienen números detrás. Es un suelo firme bajo cualquier decisión importante."
+        },
+        {
+          "id": "cap-04-t08",
+          "texto": "Piensa por ti mismo desde primeros principios. Copiar la conclusión de otro es cómodo, pero te deja a merced de sus errores. Reconstruir un problema desde sus verdades básicas es lento y solitario, aunque es la única forma de llegar a algo genuinamente tuyo, y a veces a algo que nadie más ha visto todavía. Ahí está la ventaja de pensar solo."
+        }
+      ],
+      "casos": [
+        {
+          "id": "mente-serena",
+          "titulo": "La mente serena como herramienta de pensamiento",
+          "entradilla": "No se piensa bien con la mente saturada; la claridad nace del silencio y el espacio.",
+          "cuerpo": "Naval compara la mente con el cuerpo: se entrena, pero también se intoxica. Y la intoxicación más común hoy es el exceso: demasiada información, demasiadas opiniones ajenas, demasiado ruido entrando sin pausa. Una mente así no piensa, solo reacciona. Devuelve lo último que leyó, no lo que de verdad concluye.\n\nPor eso la claridad no viene de acelerar, sino de crear espacio. Hace falta tiempo sin estímulos, silencio, momentos en los que no consumes nada y dejas que las ideas propias emerjan. Es en esos huecos, y no en medio del bombardeo, donde aparece lo que realmente piensas.\n\nLa serenidad tiene además un enemigo concreto: la emoción intensa. Cuando estás muy enfadado, muy asustado o muy eufórico, tu juicio se distorsiona y no es momento de decidir nada importante. Esas olas suben y bajan; la persona sabia las reconoce y aplaza las grandes decisiones hasta que el agua vuelve a estar quieta. La paciencia, aquí, es una forma de inteligencia.\n\nHay también una cuestión de higiene mental. Reducir el número de decisiones diarias, simplificar la vida y quitar compromisos innecesarios libera capacidad para lo que sí importa. Una mente sobrecargada de trivialidades no tiene reservas para los problemas grandes.\n\nLa meditación encaja aquí no como misticismo, sino como entrenamiento: sentarte a observar tu propia mente hasta que sus bucles pierden fuerza. Con el tiempo descubres que muchos de tus problemas son solo pensamientos repetidos, y observarlos sin engancharte los desactiva.\n\nLa idea práctica: si quieres pensar mejor, no añadas más información. Quita ruido, baja el ritmo y dale espacio a la mente para que haga su trabajo."
+        },
+        {
+          "id": "honestidad-radical",
+          "titulo": "La honestidad radical con uno mismo",
+          "entradilla": "Casi todos los errores de pensamiento no son de inteligencia, sino de deseo: creemos lo que nos conviene.",
+          "cuerpo": "Naval sostiene que el mayor obstáculo para pensar con claridad no es la falta de inteligencia, sino la falta de honestidad con uno mismo. Distorsionamos los hechos para que encajen con lo que queremos que sea verdad. Queremos tener razón, quedar bien, no cambiar de opinión, y esos deseos filtran la realidad antes de que lleguemos siquiera a analizarla.\n\nEl primer paso, entonces, es querer la verdad más que querer tener razón. Suena fácil y es dificilísimo, porque exige separar constantemente lo que deseas que ocurra de lo que probablemente ocurrirá. Si no puedes verte a ti mismo con claridad, tampoco verás el mundo.\n\nHay dos cadenas concretas que conviene señalar. Una es la memoria: nos aferramos a lo que dijimos ayer y sentimos que contradecirlo es perder. La otra es la identidad: construimos una imagen de quiénes somos y defendemos las ideas que la sostienen aunque la evidencia las derribe. Cuanto menos te identifiques con tus opiniones, más libre serás para soltarlas cuando dejen de ser ciertas.\n\nUna prueba práctica de esta honestidad es la capacidad de explicar algo con claridad. Si no puedes exponer una idea en términos simples, probablemente la estás repitiendo, no comprendiendo. La jerga suele esconder confusión, y obligarte a hablar claro revela justo dónde tu entendimiento tiene agujeros.\n\nLa honestidad radical tiene además un beneficio social: cuando dejas de mentirte, dejas de necesitar mentir a los demás, y eso simplifica tu vida y refuerza tu reputación. Vivir sin doble discurso ahorra una enorme cantidad de energía mental.\n\nEn el fondo, pensar bien y ser honesto contigo mismo son la misma habilidad."
+        }
+      ],
+      "examen": {
+        "preguntas": [
+          {
+            "q": "¿De dónde vienen la mayoría de los errores de pensamiento?",
+            "opciones": [
+              "De la falta de inteligencia",
+              "De no leer suficientes noticias",
+              "Del deseo: distorsionamos los hechos para que encajen con lo que queremos",
+              "De no memorizar suficientes datos"
+            ],
+            "correcta": 2,
+            "porque": "Los errores son sobre todo de deseo, no de inteligencia; el primer paso es querer la verdad más que tener razón."
+          },
+          {
+            "q": "Para pensar mejor, ¿qué recomienda el caso de la mente serena?",
+            "opciones": [
+              "Añadir más información y más opiniones ajenas",
+              "Quitar ruido, bajar el ritmo y dar espacio a la mente",
+              "Decidir las cosas importantes bajo presión",
+              "Consumir estímulos sin pausa"
+            ],
+            "correcta": 1,
+            "porque": "Una mente saturada solo reacciona; la claridad nace del silencio y del espacio sin estímulos."
+          },
+          {
+            "q": "¿Por qué la memoria y la identidad son cadenas para el pensamiento?",
+            "opciones": [
+              "Porque nos hacen cambiar de opinión demasiado rápido",
+              "Porque mejoran la honestidad con uno mismo",
+              "Porque ayudan a ver la realidad con más claridad",
+              "Porque nos aferran a lo dicho ayer y a nuestra imagen, e impiden cambiar de opinión"
+            ],
+            "correcta": 3,
+            "porque": "Cuanto menos te identificas con tus ideas, más libre eres para soltarlas cuando la evidencia las derriba."
+          },
+          {
+            "q": "¿Qué prueba revela si de verdad entiendes algo?",
+            "opciones": [
+              "Poder explicarlo con claridad en términos simples",
+              "Poder usar mucha jerga técnica",
+              "Decidirlo mientras estás muy enfadado o eufórico",
+              "Repetir la conclusión de otra persona"
+            ],
+            "correcta": 0,
+            "porque": "Si no puedes exponer una idea en términos simples, probablemente la repites sin comprenderla; la jerga esconde confusión."
+          }
+        ],
+        "reflexion": "Cuenta con tus palabras qué te impide más ver la realidad (el deseo, el ruido o la identidad) y qué harías para reducirlo."
+      }
+    },
+    {
+      "id": "cap-05",
+      "numero": 5,
+      "titulo": "La felicidad es una elección",
+      "tesis": "La felicidad no es algo que se encuentra fuera, sino una habilidad que se entrena y una elección que se renueva: la paz que aparece cuando dejas de creer que te falta algo.",
+      "tarjetas": [
+        {
+          "id": "cap-05-t01",
+          "texto": "La felicidad es la ausencia de la sensación de que algo falta. No es euforia ni una lista de placeres conseguidos; es el estado que queda cuando la mente deja de perseguir y de huir. Cuando no quieres estar en otro sitio ni ser otra persona, eso es paz. Y esa paz, lejos de ser un golpe de suerte, se puede cultivar con práctica.",
+          "casoId": "felicidad-habilidad"
+        },
+        {
+          "id": "cap-05-t02",
+          "texto": "La felicidad es una habilidad que se entrena, no un premio que se recibe. Igual que aprendiste a leer o a andar en bici, puedes aprender hábitos mentales que te acercan a la calma: notar cuándo te comparas, soltar deseos innecesarios, elegir mejor los pensamientos que alimentas. No naces feliz o infeliz para siempre; tu punto base de bienestar es más maleable de lo que crees.",
+          "casoId": "felicidad-habilidad"
+        },
+        {
+          "id": "cap-05-t03",
+          "texto": "Cada deseo es un contrato que firmas para ser infeliz hasta conseguirlo. Desear no tiene nada de malo, pero conviene hacerlo con conciencia. Elige uno o dos deseos grandes y acepta que, mientras no se cumplan, estarás algo insatisfecho. Llenar la vida de deseos pequeños y constantes es garantizarte un fondo perpetuo de descontento, porque siempre habrá algo que todavía falta.",
+          "casoId": "deseo-sufrimiento"
+        },
+        {
+          "id": "cap-05-t04",
+          "texto": "Buena parte de la infelicidad viene de compararse. El deseo y la envidia nos empujan a medirnos contra otros sin parar, y siempre hay alguien por delante. En el momento en que compites por estatus, entras en un juego de suma cero que no se puede ganar del todo. La salida no es ganar la comparación, sino dejar de jugarla por completo.",
+          "casoId": "deseo-sufrimiento"
+        },
+        {
+          "id": "cap-05-t05",
+          "texto": "El presente es el único lugar donde se puede ser feliz. La mente vive escapándose al pasado que lamenta o al futuro que teme, pero la vida solo ocurre ahora. Entrenarse en volver al momento presente, una y otra vez, es casi toda la práctica. Un niño es feliz en parte porque todavía no arrastra el ayer ni anticipa el mañana."
+        },
+        {
+          "id": "cap-05-t06",
+          "texto": "La paz interior importa más que el éxito exterior. Puedes conseguir todo lo que perseguías y seguir intranquilo, porque la inquietud viaja contigo a cualquier destino. Por eso vale la pena trabajar la mente al menos tanto como la carrera. De nada sirve ganar el mundo entero si no puedes sentarte a solas contigo mismo cinco minutos en calma."
+        },
+        {
+          "id": "cap-05-t07",
+          "texto": "Tu cuerpo y tu mente responden a hábitos, no a intenciones. Dormir bien, moverte cada día, comer sin excesos y meditar hacen más por tu ánimo que cualquier discurso motivacional. La felicidad tiene una base física que solemos ignorar. Cuida el sustrato y muchos problemas que creías mentales se disuelven casi solos, sin necesidad de grandes teorías."
+        },
+        {
+          "id": "cap-05-t08",
+          "texto": "Elige ser feliz y reordena tu vida alrededor de esa elección. Suena ingenuo, pero funciona como una brújula: si decides que la paz es prioritaria, empiezas a soltar personas, hábitos y ambiciones que la erosionan. La felicidad deja de ser un accidente que esperas y se vuelve una decisión que tomas, en lo pequeño, todos los días."
+        }
+      ],
+      "casos": [
+        {
+          "id": "felicidad-habilidad",
+          "titulo": "La felicidad como habilidad y elección",
+          "entradilla": "No es un premio que llega desde fuera, sino un estado que se entrena y se decide.",
+          "cuerpo": "La tesis de Naval sobre la felicidad rompe con la idea habitual. Para él, la felicidad no es una emoción intensa ni una lista de placeres conseguidos, sino la ausencia de la sensación de que algo falta. Es el estado que queda cuando la mente deja de perseguir y de huir; cuando no quieres estar en otro sitio ni ser otra persona.\n\nSi la felicidad se define así, entonces no es algo que se encuentra, sino algo que se cultiva. Es una habilidad, como leer o andar en bici. Naciste con cierta predisposición, sí, pero puedes aprender hábitos mentales que te acercan a la calma: notar cuándo te comparas, soltar deseos innecesarios, volver al presente, elegir mejor los pensamientos que alimentas. Con práctica, tu punto base de bienestar se mueve.\n\nDe ahí que Naval hable también de elección. Decidir que la paz interior es una prioridad funciona como una brújula. Una vez tomada esa decisión, empiezas a soltar personas, hábitos y ambiciones que erosionan tu calma, y a proteger los que la sostienen. La felicidad deja de ser un accidente que esperas y se convierte en una decisión que renuevas cada día.\n\nHay una base física que no conviene ignorar: dormir bien, moverte, comer sin excesos y meditar hacen más por tu ánimo que cualquier discurso. La mente serena se apoya en un cuerpo cuidado.\n\nY hay una advertencia: la paz interior importa más que el éxito exterior, porque la inquietud viaja contigo. Puedes conseguir todo lo que perseguías y seguir intranquilo. Si no sabes estar a solas contigo cinco minutos en calma, ningún logro externo lo va a arreglar."
+        },
+        {
+          "id": "deseo-sufrimiento",
+          "titulo": "El deseo como fuente de sufrimiento",
+          "entradilla": "Cada deseo es un contrato para estar insatisfecho hasta cumplirlo; elige pocos y con conciencia.",
+          "cuerpo": "Una de las ideas más citadas de Naval es que el deseo es un contrato que firmas contigo mismo para ser infeliz hasta que lo consigas. No dice que desear esté mal ni propone una vida sin ambiciones. Lo que propone es hacerlo con los ojos abiertos.\n\nEl mecanismo es sencillo. En el momento en que decides que necesitas algo que no tienes, creas una brecha entre tu situación actual y la deseada, y esa brecha se vive como insatisfacción. Mientras el deseo esté activo, una parte de ti estará descontenta con el presente. Un solo deseo grande es manejable. El problema es llenar la vida de deseos pequeños y constantes: entonces te garantizas un fondo perpetuo de descontento, porque siempre falta algo.\n\nLa recomendación práctica es elegir. Selecciona conscientemente uno o dos deseos importantes, acepta que mientras no se cumplan estarás algo insatisfecho, y suelta el resto. No dejes que cada anuncio, cada comparación y cada impulso se conviertan en un nuevo contrato de infelicidad.\n\nAquí entra la comparación, que Naval señala como una de las mayores fuentes de sufrimiento. El deseo y la envidia nos empujan a medirnos contra otros sin parar, y siempre habrá alguien por delante. Competir por estatus es entrar en un juego que no se puede ganar, porque es de suma cero y no tiene final. La salida no es ganar la comparación, sino dejar de jugarla.\n\nEn el fondo, gran parte de la práctica de ser feliz consiste en querer menos, no en tener más. Reducir deseos es, paradójicamente, una de las formas más fiables de sentirte rico."
+        }
+      ],
+      "examen": {
+        "preguntas": [
+          {
+            "q": "¿Cómo define el capítulo la felicidad?",
+            "opciones": [
+              "Euforia y una lista de placeres conseguidos",
+              "La ausencia de la sensación de que algo falta",
+              "Ganar la comparación con los demás",
+              "Un golpe de suerte que llega desde fuera"
+            ],
+            "correcta": 1,
+            "porque": "Es el estado que queda cuando la mente deja de perseguir y de huir, y no quieres estar en otro sitio ni ser otra persona."
+          },
+          {
+            "q": "¿Qué es cada deseo, según Naval?",
+            "opciones": [
+              "Una garantía de felicidad inmediata",
+              "Algo que siempre conviene evitar por completo",
+              "Un contrato que firmas para ser infeliz hasta conseguirlo",
+              "Una forma segura de ganar el juego del estatus"
+            ],
+            "correcta": 2,
+            "porque": "Mientras el deseo esté activo abre una brecha con el presente que se vive como insatisfacción."
+          },
+          {
+            "q": "¿Qué es la felicidad según el capítulo?",
+            "opciones": [
+              "Una habilidad que se entrena, no un premio que se recibe",
+              "Un rasgo fijo con el que naces para siempre",
+              "El resultado de acumular más posesiones",
+              "Algo que se encuentra fuera, en otro lugar"
+            ],
+            "correcta": 0,
+            "porque": "Como leer o andar en bici, se aprenden hábitos mentales que mueven tu punto base de bienestar."
+          },
+          {
+            "q": "¿Cuál es la salida al sufrimiento de compararse?",
+            "opciones": [
+              "Esforzarse por ganar siempre la comparación",
+              "Competir más duro por el estatus",
+              "Buscar a alguien con menos para sentirte mejor",
+              "Dejar de jugar la comparación por completo"
+            ],
+            "correcta": 3,
+            "porque": "Competir por estatus es un juego de suma cero sin final; la salida no es ganarlo, sino no jugarlo."
+          }
+        ],
+        "reflexion": "Describe con tus palabras qué deseo podrías soltar para sentirte más en paz, y qué significaría para ti elegir la felicidad cada día."
+      }
+    },
+    {
+      "id": "cap-06",
+      "numero": 6,
+      "titulo": "Salvarte a ti mismo",
+      "tesis": "Nadie va a rescatarte: la salud, la mente y la libertad son responsabilidad tuya, y se construyen con hábitos diarios sostenidos más que con soluciones externas.",
+      "tarjetas": [
+        {
+          "id": "cap-06-t01",
+          "texto": "Al final, solo tú puedes salvarte. Ni un médico, ni un gurú, ni un cambio de circunstancias harán el trabajo por ti. Pueden ayudarte, pero la responsabilidad última sobre tu salud, tu mente y tu vida es intransferible. Y aceptarlo es liberador: si todo depende de ti, entonces siempre hay algo que puedes hacer al respecto, empezando hoy mismo.",
+          "casoId": "libertad-interior"
+        },
+        {
+          "id": "cap-06-t02",
+          "texto": "Cuida el cuerpo como base de todo lo demás. La mente clara y el buen ánimo se apoyan en un organismo bien tratado. Moverte a diario, levantar algo de peso, dormir suficiente y comer alimentos reales no son lujos, son cimientos. Es muy difícil pensar bien o sentirte en paz cuando el cuerpo está descuidado y agotado.",
+          "casoId": "salud-habitos"
+        },
+        {
+          "id": "cap-06-t03",
+          "texto": "La dieta que la evolución no conoce probablemente te perjudica. El azúcar constante y los alimentos ultraprocesados son novedades para las que tu cuerpo no está diseñado. No hace falta contar calorías ni seguir planes complicados: elimina lo que claramente hace daño y come de forma sencilla. En este terreno, la simplicidad casi siempre le gana a la sofisticación.",
+          "casoId": "salud-habitos"
+        },
+        {
+          "id": "cap-06-t04",
+          "texto": "La meditación es sentarte a observar tu propia mente. No es alcanzar un estado místico, sino ver cómo funcionan tus pensamientos hasta que pierden fuerza sobre ti. Con el tiempo, muchos problemas resultan ser bucles mentales repetidos. Observarlos sin engancharte los desactiva. Basta sentarse en silencio y no hacer nada con lo que aparezca, una y otra vez."
+        },
+        {
+          "id": "cap-06-t05",
+          "texto": "Los hábitos, no los propósitos, moldean tu vida. Un buen día se construye con rutinas que ya no requieren fuerza de voluntad. Sustituye poco a poco los malos hábitos por buenos y deja que el tiempo componga el resultado. No te juzgues por un desliz aislado; juzga la tendencia, porque la dirección importa mucho más que cualquier día suelto."
+        },
+        {
+          "id": "cap-06-t06",
+          "texto": "Rodéate de personas sanas y de largo plazo. Con quién pasas el tiempo te moldea más de lo que te gusta admitir: sus hábitos, su ánimo y sus valores se te contagian sin que lo notes. Elige gente de la que puedas aprender y con la que quieras crecer durante años. Y aléjate sin culpa de quien te arrastra hacia abajo."
+        },
+        {
+          "id": "cap-06-t07",
+          "texto": "La libertad interior es el objetivo final. No solo libertad para hacer lo que quieras, sino libertad de tus propias reacciones, miedos y hábitos. De nada sirve no tener jefe si sigues siendo esclavo de tu ira o de tu ansiedad. La verdadera independencia empieza dentro y se nota en la calma con que respondes al mundo.",
+          "casoId": "libertad-interior"
+        },
+        {
+          "id": "cap-06-t08",
+          "texto": "Baja el ritmo para llegar más lejos. La cultura empuja a hacerlo todo rápido y a la vez, pero la salud, la mente y las relaciones se cuidan despacio. Menos objetivos, más presencia. Un ritmo sostenible durante décadas vence a los arranques intensos que terminan en agotamiento y abandono. La constancia tranquila es la que compone."
+        }
+      ],
+      "casos": [
+        {
+          "id": "salud-habitos",
+          "titulo": "Salud, hábitos y responsabilidad propia",
+          "entradilla": "Nadie va a cuidar tu cuerpo y tu mente por ti; se sostienen con rutinas diarias, no con soluciones externas.",
+          "cuerpo": "El punto de partida de Naval en este terreno es incómodo pero liberador: al final, solo tú puedes salvarte. Ningún médico, gurú o cambio de circunstancias hará el trabajo por ti. Pueden ayudarte, pero la responsabilidad última sobre tu salud y tu mente es intransferible. Y si depende de ti, entonces siempre hay algo que puedes hacer.\n\nSobre el cuerpo, su enfoque es simple y contrario a los planes complicados. No hacen falta dietas elaboradas ni contar calorías. Basta eliminar lo que claramente hace daño, sobre todo el azúcar constante y los alimentos ultraprocesados, novedades para las que el cuerpo humano no está diseñado. Comer alimentos reales, moverse a diario, levantar algo de peso y dormir suficiente hacen más por tu ánimo y tu claridad mental que casi cualquier otra cosa.\n\nSobre la mente, propone la meditación entendida sin misticismo: sentarte en silencio a observar tus propios pensamientos hasta que pierden fuerza sobre ti. Con el tiempo descubres que muchos problemas son bucles mentales repetidos, y verlos sin engancharte los desactiva.\n\nEl principio que une todo es el poder de los hábitos frente a los propósitos. Un buen día se construye con rutinas que ya no exigen fuerza de voluntad. Sustituye poco a poco los malos hábitos por buenos y deja que el tiempo componga el resultado. No te juzgues por un desliz aislado; juzga la tendencia, porque la dirección importa más que cualquier día suelto.\n\nY cuida el entorno: con quién pasas el tiempo se te contagia. Rodéate de personas sanas y de largo plazo, y aléjate sin culpa de quien te arrastra hacia abajo. La salud, al final, también es una cuestión de compañías."
+        },
+        {
+          "id": "libertad-interior",
+          "titulo": "La libertad interior",
+          "entradilla": "De poco sirve no tener jefe si sigues siendo esclavo de tu ira, tu miedo o tu ansiedad.",
+          "cuerpo": "Cuando la gente habla de libertad, suele pensar en la libertad externa: no tener jefe, poder viajar, hacer lo que quieras con tu tiempo. Naval valora esa libertad, pero sostiene que hay otra más profunda y más difícil: la libertad interior. La libertad de tus propias reacciones, hábitos, miedos y emociones descontroladas.\n\nEl argumento es directo. Puedes conseguir toda la independencia externa del mundo y seguir esclavizado por dentro. Si tu ira decide por ti, si tu ansiedad te gobierna, si necesitas la aprobación ajena para estar tranquilo, entonces no eres libre por mucho que nadie te dé órdenes. La cárcel es interna. Y al revés: alguien con pocas posesiones pero dueño de sus reacciones puede vivir con una libertad que el poderoso intranquilo nunca llega a probar.\n\nPor eso Naval sitúa la paz interior por encima del éxito exterior. La inquietud viaja contigo a cualquier logro, a cualquier destino. Trabajar la mente, entonces, no es un lujo espiritual, sino la inversión más rentable en tu propia libertad.\n\nEsta libertad se nota en algo concreto: la calma con que respondes al mundo. La persona interiormente libre no reacciona en automático ante cada provocación; deja pasar la ola emocional antes de decidir. Elige sus respuestas en lugar de sufrirlas.\n\nY conecta con un consejo cultural: baja el ritmo. La cultura empuja a hacerlo todo rápido y a la vez, pero la mente serena, la salud y las relaciones se cuidan despacio. Menos objetivos, más presencia. Un ritmo sostenible durante décadas construye más libertad que los arranques que terminan en agotamiento. La verdadera independencia, en resumen, empieza dentro."
+        }
+      ],
+      "examen": {
+        "preguntas": [
+          {
+            "q": "¿Qué idea abre el capítulo?",
+            "opciones": [
+              "Un buen médico o gurú hará el trabajo por ti",
+              "Al final solo tú puedes salvarte, y aceptarlo es liberador",
+              "La responsabilidad sobre tu salud es transferible",
+              "Nada de lo que hagas hoy cambia tu situación"
+            ],
+            "correcta": 1,
+            "porque": "La responsabilidad última sobre tu salud, tu mente y tu vida es intransferible, y por eso siempre hay algo que puedes hacer hoy."
+          },
+          {
+            "q": "¿Qué propone el capítulo sobre la dieta?",
+            "opciones": [
+              "Contar calorías y seguir planes complicados",
+              "Buscar la sofisticación por encima de la simplicidad",
+              "Eliminar lo que claramente hace daño y comer de forma sencilla",
+              "Confiar en los alimentos ultraprocesados"
+            ],
+            "correcta": 2,
+            "porque": "El azúcar constante y los ultraprocesados son novedades que perjudican; aquí la simplicidad le gana a la sofisticación."
+          },
+          {
+            "q": "¿Cuál es el objetivo final según el capítulo?",
+            "opciones": [
+              "La libertad interior: ser dueño de tus reacciones, miedos y hábitos",
+              "No tener jefe, aunque sigas dominado por tu ira",
+              "Acumular la mayor cantidad de posesiones",
+              "Hacerlo todo lo más rápido posible y a la vez"
+            ],
+            "correcta": 0,
+            "porque": "De nada sirve no tener jefe si sigues siendo esclavo de tu ansiedad; la verdadera independencia empieza dentro."
+          },
+          {
+            "q": "¿Qué moldea de verdad tu vida?",
+            "opciones": [
+              "Los propósitos y las buenas intenciones",
+              "Los arranques intensos y rápidos",
+              "Juzgarte por cada desliz aislado",
+              "Los hábitos sostenidos, cuya tendencia importa más que un día suelto"
+            ],
+            "correcta": 3,
+            "porque": "Un buen día se construye con rutinas que ya no exigen fuerza de voluntad; cuenta la dirección, no el día aislado."
+          }
+        ],
+        "reflexion": "Resume con tus palabras qué hábito diario cuidarías primero y por qué la libertad interior te importa más que la externa."
+      }
+    },
+    {
+      "id": "cap-07",
+      "numero": 7,
+      "titulo": "Filosofía",
+      "tesis": "Sin metas cósmicas ni verdades absolutas, lo que queda es vivir con lucidez, jugar juegos que valgan la pena por sí mismos y encontrar el sentido en la propia experiencia.",
+      "tarjetas": [
+        {
+          "id": "cap-07-t01",
+          "texto": "La vida no trae un propósito prefabricado esperándote; el sentido lo pones tú. Puede sonar frío, pero es liberador: si nada está escrito, eres libre de elegir qué juegos jugar y qué considerar valioso. El sentido no se encuentra en algún lugar del mundo, se construye con las decisiones y la atención de cada día.",
+          "casoId": "sentido-propio"
+        },
+        {
+          "id": "cap-07-t02",
+          "texto": "Todos estamos aquí de paso, y eso relativiza casi todo. Recordar que el tiempo es breve y que nada de esto es permanente quita peso a las preocupaciones pequeñas. No para caer en el nihilismo, sino para elegir mejor: si el tiempo es limitado, la pregunta útil es en qué merece de verdad la pena gastarlo.",
+          "casoId": "sentido-propio"
+        },
+        {
+          "id": "cap-07-t03",
+          "texto": "El interés compuesto opera también en la reputación y en las relaciones. Cada acción honesta suma a una cuenta que tarda años en dar frutos y que puede arruinarse en un instante. Ser confiable durante mucho tiempo con las mismas personas es una de las inversiones más rentables que existen, aunque no aparezca en ningún balance ni la veas crecer día a día.",
+          "casoId": "compuesto-reputacion"
+        },
+        {
+          "id": "cap-07-t04",
+          "texto": "La reputación es el activo que abre puertas antes de que tú llegues. Cuando la gente sabe que cumples, te buscan las mejores oportunidades y los mejores socios sin que los persigas. Se construye lento, con coherencia, y se destruye rápido con una sola traición sonada. Cuídala como el capital más valioso que tienes, porque en el largo plazo lo es.",
+          "casoId": "compuesto-reputacion"
+        },
+        {
+          "id": "cap-07-t05",
+          "texto": "El dinero resuelve los problemas del dinero, no los demás. Sirve para dejar de preocuparte por lo material y para comprar tu tiempo, y eso ya es mucho. Pero no compra paz, ni sentido, ni relaciones verdaderas. Confundir la herramienta con el fin es como escalar una montaña entera para descubrir arriba que era la equivocada."
+        },
+        {
+          "id": "cap-07-t06",
+          "texto": "El tiempo es el único recurso verdaderamente escaso. Puedes recuperar el dinero, nunca las horas. Y sin embargo lo regalamos con ligereza a cosas que ni siquiera elegimos. Trátalo como lo más caro que posees: protege tu atención, aprende a decir que no con frecuencia y reserva tus mejores horas para lo que de verdad importa."
+        },
+        {
+          "id": "cap-07-t07",
+          "texto": "Vive de forma que no necesites esperar recompensas futuras. Si solo aguantas el presente pensando en un premio lejano, algo va mal. Busca actividades y personas que valgan la pena por sí mismas, aquí y ahora. La mejor vida es la que disfrutarías aunque no llevara a ningún sitio, porque en el fondo ningún camino lleva a un destino final."
+        },
+        {
+          "id": "cap-07-t08",
+          "texto": "Al final, casi todo se reduce a paz y libertad. No fama, no acumulación, no ganar discusiones. Una mente tranquila, un cuerpo sano y la libertad de vivir según tus propios términos. Si tus decisiones apuntan a eso, es difícil equivocarse demasiado. Casi todo lo demás es ruido que confundimos con el destino.",
+          "casoId": "sentido-propio"
+        }
+      ],
+      "casos": [
+        {
+          "id": "compuesto-reputacion",
+          "titulo": "El interés compuesto en reputación y relaciones",
+          "entradilla": "La confianza y el buen nombre se acumulan despacio durante años y se destruyen en un instante.",
+          "cuerpo": "Solemos asociar el interés compuesto con el dinero, pero Naval insiste en que opera igual, o con más fuerza, en la reputación y las relaciones. Cada acción honesta, cada compromiso cumplido, cada trato en el que quedaste bien suma a una cuenta invisible que tarda años en dar frutos.\n\nLa reputación funciona como un activo que llega antes que tú. Cuando la gente sabe que cumples, que no engañas y que haces buen trabajo, las mejores oportunidades y los mejores socios te buscan sin que tengas que perseguirlos. Se te abren puertas que ni sabías que existían. Ese es el rendimiento compuesto de años de coherencia.\n\nPero tiene una asimetría brutal: se construye lento y se destruye rápido. Décadas de fiabilidad pueden evaporarse con una sola traición sonada. Por eso conviene tratar la reputación como el capital más valioso que posees, aunque no aparezca en ningún balance, y no arriesgarla nunca por una ganancia puntual.\n\nEsto enlaza con jugar a largo plazo con la misma gente. Cuando repites interacciones con personas íntegras durante años, la confianza se acumula: los tratos se cierran rápido, no hace falta vigilar cada cláusula y ambos pueden dedicarse a crear valor en lugar de protegerse. Cada interacción se apoya en las anteriores, y el resultado crece de forma no lineal.\n\nLa consecuencia práctica es paciencia y consistencia. No busques la victoria rápida que quema un puente. Sé la clase de persona con la que otros quieren hacer negocios y compartir la vida durante décadas, y deja que el tiempo componga. En reputación y relaciones, como en el dinero, lo importante no es el arranque, sino no romper nunca la cadena."
+        },
+        {
+          "id": "sentido-propio",
+          "titulo": "Construir el propio sentido",
+          "entradilla": "Si la vida no trae un propósito de fábrica, eres libre de elegir qué juegos jugar y qué considerar valioso.",
+          "cuerpo": "Naval adopta una postura sin adornos sobre el sentido de la vida: no hay un propósito prefabricado esperándote ahí fuera. Puede sonar frío, pero él lo vive como algo liberador. Si nada está escrito, entonces eres libre de elegir qué juegos jugar, qué considerar valioso y a qué dedicar tu atención. El sentido no se encuentra, se construye con las decisiones y la atención de cada día.\n\nEsta lucidez viene acompañada de otra: todos estamos aquí de paso. Recordar que el tiempo es breve y que nada de esto es permanente no tiene por qué llevar al nihilismo. Al contrario, afila las prioridades. Si el tiempo es limitado, la pregunta útil es en qué merece la pena gastarlo.\n\nY el tiempo, para Naval, es el único recurso verdaderamente escaso. El dinero se recupera; las horas no. Sin embargo, lo regalamos con ligereza a cosas que ni siquiera elegimos. Tratarlo como lo más caro que posees, protegiendo la atención y aprendiendo a decir que no, es una de las decisiones más sensatas que existen.\n\nDe ahí se sigue una forma de vivir: busca actividades y personas que valgan la pena por sí mismas, aquí y ahora, no como peaje hacia una recompensa futura. Si solo aguantas el presente pensando en un premio lejano, algo va mal, porque en el fondo ningún camino lleva a un destino final.\n\nAl final, casi todo se reduce a dos cosas: paz y libertad. No fama, no acumulación, no ganar discusiones. Una mente tranquila, un cuerpo sano y la libertad de vivir según tus propios términos. Si tus decisiones apuntan ahí, es difícil equivocarse demasiado. Todo lo demás suele ser ruido que confundimos con el destino."
+        }
+      ],
+      "examen": {
+        "preguntas": [
+          {
+            "q": "¿Qué dice el capítulo sobre el sentido de la vida?",
+            "opciones": [
+              "Viene prefabricado y hay que encontrarlo ahí fuera",
+              "Lo pones tú: el sentido se construye con tus decisiones y tu atención",
+              "Está escrito de antemano y no se puede elegir",
+              "Solo lo dan la fama y la acumulación"
+            ],
+            "correcta": 1,
+            "porque": "Si nada está escrito, eres libre de elegir qué juegos jugar y qué considerar valioso."
+          },
+          {
+            "q": "¿Qué resuelve el dinero, según el capítulo?",
+            "opciones": [
+              "La paz, el sentido y las relaciones verdaderas",
+              "Todos los problemas de la vida por igual",
+              "Los problemas del dinero, no los demás",
+              "Absolutamente nada"
+            ],
+            "correcta": 2,
+            "porque": "Sirve para dejar de preocuparte por lo material y comprar tu tiempo, pero no compra paz, sentido ni relaciones."
+          },
+          {
+            "q": "¿Cómo opera el interés compuesto en la reputación?",
+            "opciones": [
+              "Se acumula lento durante años y puede arruinarse en un instante",
+              "Se construye rápido y se pierde despacio",
+              "No influye en las oportunidades que te llegan",
+              "Solo cuenta si aparece en un balance"
+            ],
+            "correcta": 0,
+            "porque": "Cada acción honesta suma a una cuenta que tarda años en dar frutos y puede destruirse con una sola traición sonada."
+          },
+          {
+            "q": "¿A qué se reduce casi todo al final, según el capítulo?",
+            "opciones": [
+              "A la fama y a ganar discusiones",
+              "A la acumulación de posesiones",
+              "A hacerlo todo rápido y a la vez",
+              "A la paz y la libertad"
+            ],
+            "correcta": 3,
+            "porque": "Una mente tranquila, un cuerpo sano y vivir según tus propios términos; casi todo lo demás es ruido."
+          }
+        ],
+        "reflexion": "Explica con tus palabras qué juegos valen la pena por sí mismos para ti, y por qué casi todo podría reducirse a paz y libertad."
+      }
+    }
+  ]
+}

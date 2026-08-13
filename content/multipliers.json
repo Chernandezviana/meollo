@@ -1,0 +1,760 @@
+{
+  "id": "multipliers",
+  "titulo": "Multipliers",
+  "autor": "Liz Wiseman",
+  "subtitulo": "Cómo los mejores líderes multiplican la inteligencia de todos",
+  "tema": "líderes que multiplican frente a líderes que restan",
+  "marca": {
+    "motivoId": "multiply",
+    "paleta": {
+      "fondo": "#EAEAF0",
+      "tinta": "#1B1A26",
+      "primario": "#3B3A6B",
+      "secundario": "#8E8DA0",
+      "foco": "#5B8CCB",
+      "tenue": "#8E8DA0"
+    },
+    "tipografiaDisplay": "grotesca de peso alto",
+    "tipografiaLectura": "serif humanista para lectura larga",
+    "fondoLectura": "gris lavanda muy claro, frío",
+    "motivo": "una línea que se multiplica en muchas: la inteligencia que un líder amplifica en su equipo",
+    "notaDireccion": "Índigo que se abre en muchos trazos. Idea de amplificación. Sin crema."
+  },
+  "capitulos": [
+    {
+      "id": "cap-01",
+      "numero": 1,
+      "titulo": "El efecto multiplicador",
+      "tesis": "Algunos líderes hacen a todos más inteligentes; otros apagan lo mejor de su gente. La diferencia no está en el talento del jefe, sino en cuánta capacidad ajena consigue activar.",
+      "tarjetas": [
+        {
+          "id": "cap-01-t01",
+          "texto": "Wiseman parte de una observación incómoda: casi todos hemos trabajado para dos clases de jefes muy distintas. Con unos, salíamos de cada reunión sintiéndonos más capaces, con ideas que no sabíamos que teníamos. Con otros, nos volvíamos torpes, callados, a la defensiva. El mismo trabajador rendía el doble o la mitad según quién lo dirigía. Ese contraste es el punto de partida del libro: el líder no solo aporta su inteligencia, define cuánta inteligencia ajena llega a usarse.",
+          "casoId": "dos-jefes"
+        },
+        {
+          "id": "cap-01-t02",
+          "texto": "Llama a los dos tipos multiplicadores y disminuidores. El disminuidor es el genio que necesita ser el más listo de la sala; absorbe la energía y las decisiones, y deja a su alrededor gente infrautilizada. El multiplicador es un creador de genios: no presume de su propio talento, sino de despertar el de los demás. Su medida de éxito no es cuánto sabe él, sino cuánta capacidad extrae del equipo."
+        },
+        {
+          "id": "cap-01-t03",
+          "texto": "La cifra que sostiene el argumento: los equipos rendían en torno al doble bajo un multiplicador que bajo un disminuidor. No es que el disminuidor no tuviera gente brillante; la tenía, pero solo aprovechaba una fracción. El multiplicador, con la misma plantilla, obtenía casi el cien por cien. La ganancia no venía de contratar mejor, sino de usar mejor lo que ya estaba ahí."
+        },
+        {
+          "id": "cap-01-t04",
+          "texto": "El mecanismo es sutil. El disminuidor no siempre grita ni humilla. Muchas veces solo ocupa todo el espacio: responde primero, tiene siempre la mejor idea, corrige cada detalle. Con eso enseña al equipo a esperar instrucciones y a apagarse. La gente aprende que pensar no cambia nada, así que deja de hacerlo. El daño no está en un insulto, sino en un patrón que reduce la contribución.",
+          "casoId": "genio-que-resta"
+        },
+        {
+          "id": "cap-01-t05",
+          "texto": "El multiplicador hace lo contrario: crea tensión y exigencia, pero deja el trabajo mental en manos del equipo. Plantea preguntas difíciles, espera respuestas y no rescata a la primera. Esa presión, combinada con confianza, obliga a la gente a estirarse. El resultado es que las personas dan más de lo que ellas mismas creían tener, y descubren una capacidad que estaba dormida."
+        },
+        {
+          "id": "cap-01-t06",
+          "texto": "Wiseman insiste en que esto no va de ser blando. Los multiplicadores son exigentes, a veces incómodos. No reparten elogios fáciles ni bajan el listón. La diferencia con el tirano está en dónde ponen la dificultad: el disminuidor exige y además hace el trabajo mental por ti; el multiplicador exige y te deja a ti el reto de resolverlo. Duro con los estándares, generoso con la responsabilidad."
+        },
+        {
+          "id": "cap-01-t07",
+          "texto": "El libro organiza la diferencia en cinco roles o disciplinas: imán de talento, liberador, retador, creador de debate e inversor. Cada uno tiene su sombra disminuidora: constructor de imperios, tirano, sabelotodo, decisor y microgestor. No hace falta dominar los cinco; basta con mejorar en uno o dos para cambiar el rendimiento de un equipo entero."
+        },
+        {
+          "id": "cap-01-t08",
+          "texto": "La idea más incómoda llega al final: casi todos somos disminuidores sin saberlo. El disminuidor accidental tiene buenas intenciones —quiere ayudar, animar, proteger— y aun así apaga a su gente. Reconocerlo no es una acusación, es una oportunidad. Si el problema no es maldad sino un hábito, se puede cambiar. Ese es el verdadero punto de partida para volverse multiplicador."
+        }
+      ],
+      "casos": [
+        {
+          "id": "dos-jefes",
+          "titulo": "Cenar con Gladstone o con Disraeli",
+          "entradilla": "Una vieja anécdota británica capta la diferencia entre restar y multiplicar.",
+          "cuerpo": "Wiseman abre el libro con una anécdota de la Inglaterra victoriana. Una joven cenó una noche con William Gladstone, primer ministro, y otra noche con su gran rival, Benjamin Disraeli. Al preguntarle qué impresión le habían dejado, respondió: tras cenar con Gladstone, pensé que él era el hombre más listo de Inglaterra; tras cenar con Disraeli, pensé que yo era la mujer más lista de Inglaterra.\n\nEsa frase resume el argumento entero. Gladstone brillaba y dejaba a su interlocutor admirado, pero pequeño. Disraeli hacía lo contrario: dedicaba su atención a la otra persona hasta que esta se descubría más capaz de lo que creía. Uno mostraba su propia inteligencia; el otro despertaba la ajena.\n\nWiseman traslada el contraste al trabajo. El disminuidor es como Gladstone en la mesa: sales de la reunión impresionado por lo brillante que es tu jefe y algo disminuido en lo tuyo. El multiplicador es como Disraeli: sales pensando mejor, con ideas que no sabías que tenías. La medida no es cuánto luce el líder, sino cómo te deja a ti.\n\nLa anécdota es antigua y su literalidad histórica es discutible, pero funciona como brújula. Ante cualquier jefe cabe una sola pregunta: cuando la gente sale de su despacho, ¿se siente más lista o más torpe? La respuesta separa a los dos tipos de líder mejor que cualquier currículum. El talento del jefe importa menos que el efecto que produce en la inteligencia de los demás. Ese efecto, y no su cociente intelectual, es lo que decide cuánta capacidad del equipo llega a usarse."
+        },
+        {
+          "id": "genio-que-resta",
+          "titulo": "Dos jefes en la misma Intel",
+          "entradilla": "El mismo ingeniero rindió el doble o la mitad según qué director de división lo dirigía.",
+          "cuerpo": "Wiseman ilustra su tesis dentro de una sola empresa, Intel, para aislar la variable jefe. Un ingeniero capaz, al que el libro llama Vikram, trabajó bajo dos directores de división muy distintos.\n\nEl primero, George Schneer, era un multiplicador. En las reuniones hablaba alrededor del diez por ciento del tiempo. Planteaba el problema y dejaba que el equipo cargara con el pensamiento. Bajo su dirección, la gente se sentía, en palabras de un colaborador, brillante. Su división logró un crecimiento de ingresos notable y ayudó a Intel a dar el salto al negocio de los microprocesadores.\n\nEl segundo director era, sobre el papel, aún más impresionante: un arquitecto de microprocesadores, quizá más inteligente que casi cualquiera de su equipo. Pero hacía todo el pensamiento él. Resolvía los problemas antes de que los demás terminaran de plantearlos y, en palabras del propio Vikram, mataba sus ideas. La gente valiosa que tenía alrededor empezó a marcharse o a amenazar con hacerlo, y la empresa tuvo que reforzar la estructura para compensar la fuga.\n\nEl detalle clave es que el ingeniero era el mismo. Su capacidad no cambió; cambió cuánta se ponía en juego. Con Schneer daba casi todo; con el arquitecto, una fracción, y con menos ganas.\n\nEste es el retrato del disminuidor genio: no un tirano que grita, sino alguien tan capaz que ocupa todo el espacio mental y deja a su alrededor un vacío de pensamiento. Su valor real, el que desperdiciaba, no era ser el más listo, sino hacer que los demás lo fueran."
+        }
+      ],
+      "examen": {
+        "preguntas": [
+          {
+            "q": "Según el capítulo, ¿en qué se diferencia principalmente un multiplicador de un disminuidor?",
+            "opciones": [
+              "En que el multiplicador tiene mayor talento personal que el disminuidor",
+              "En cuánta capacidad ajena consigue activar en su equipo",
+              "En que el multiplicador contrata a mejor gente",
+              "En que el disminuidor trabaja menos horas"
+            ],
+            "correcta": 1,
+            "porque": "La tesis es que la diferencia no está en el talento del jefe, sino en cuánta inteligencia ajena llega a usarse."
+          },
+          {
+            "q": "En el caso de Intel, ¿por qué rindió tan distinto el mismo ingeniero (Vikram) con cada director?",
+            "opciones": [
+              "Porque con el segundo director cambió de puesto y de tareas",
+              "Porque su capacidad bajó al cambiar de jefe",
+              "Porque cambió cuánta de su capacidad se ponía en juego, no la capacidad misma",
+              "Porque el segundo director le pagaba menos"
+            ],
+            "correcta": 2,
+            "porque": "El detalle clave es que el ingeniero era el mismo; lo que cambió fue cuánta capacidad se activaba."
+          },
+          {
+            "q": "¿Cuál es la idea más incómoda del capítulo sobre nosotros mismos?",
+            "opciones": [
+              "Que casi todos somos disminuidores accidentales sin saberlo",
+              "Que nadie puede llegar a ser multiplicador de verdad",
+              "Que los multiplicadores nacen, no se hacen",
+              "Que ser exigente siempre convierte a un jefe en tirano"
+            ],
+            "correcta": 0,
+            "porque": "El capítulo cierra señalando que casi todos restamos sin darnos cuenta, con buenas intenciones."
+          },
+          {
+            "q": "Según el capítulo, ¿por qué ser multiplicador no equivale a ser blando?",
+            "opciones": [
+              "Porque el multiplicador reparte elogios fáciles para motivar",
+              "Porque baja el listón para que nadie se sienta presionado",
+              "Porque evita cualquier tensión en el equipo",
+              "Porque es exigente con los estándares pero deja el reto mental al equipo"
+            ],
+            "correcta": 3,
+            "porque": "El multiplicador es duro con los estándares y generoso con la responsabilidad, no blando."
+          }
+        ],
+        "reflexion": "Piensa en dos jefes que hayas tenido y describe con tus palabras cómo te dejaba cada uno al salir de una reunión: mas capaz o mas pequeño."
+      }
+    },
+    {
+      "id": "cap-02",
+      "numero": 2,
+      "titulo": "El imán de talento",
+      "tesis": "Los multiplicadores atraen talento y lo usan al máximo; los constructores de imperios lo acaparan y lo dejan marchitar.",
+      "tarjetas": [
+        {
+          "id": "cap-02-t01",
+          "texto": "El primer rol es el imán de talento. Frente a él está el constructor de imperios, que colecciona gente buena para engrosar su territorio, pero luego la infrautiliza. Acumula nombres brillantes en su organigrama y los deja atascados en tareas por debajo de su capacidad. El talento entra, pero no crece ni rinde. Con el tiempo, la mejor gente se va, y la que se queda aprende a no destacar.",
+          "casoId": "imperio"
+        },
+        {
+          "id": "cap-02-t02",
+          "texto": "El imán de talento hace justo lo contrario: la gente buena quiere trabajar con él porque sabe que allí crecerá y se la verá. Cuatro prácticas lo definen. Busca talento en todas partes, sin importar el silo o la etiqueta. Encuentra el genio nativo de cada uno. Lo lleva a su máximo uso. Y luego quita los obstáculos, incluido él mismo si estorba."
+        },
+        {
+          "id": "cap-02-t03",
+          "texto": "La idea central es el genio nativo: eso que una persona hace de forma tan natural que ni lo considera un talento. No es lo que le costó aprender, sino lo que le sale sin esfuerzo y hasta gratis. El imán de talento observa hasta detectarlo y luego coloca a la persona donde ese don rinde de verdad. Aprovecha una capacidad que muchas veces el propio dueño no valora.",
+          "casoId": "genio-nativo"
+        },
+        {
+          "id": "cap-02-t04",
+          "texto": "Buscar talento sin fronteras significa ignorar los límites del propio equipo. El imán no piensa \"esta persona es mía\"; piensa dónde encaja mejor su don, aunque sea en otro departamento. Mira más allá de títulos, currículos y prejuicios. Por eso encuentra joyas que otros pasan por alto: gente etiquetada como corriente que, en el sitio adecuado, resulta extraordinaria."
+        },
+        {
+          "id": "cap-02-t05",
+          "texto": "Llevar a la gente a su máximo uso es un trabajo activo. No basta con contratar bien; hay que reasignar, ascender y estirar continuamente. El imán empuja a las personas hacia retos por encima de su nivel actual y les da visibilidad ante quien decide. Se convierte en un agente de su carrera, no en un dueño que las retiene."
+        },
+        {
+          "id": "cap-02-t06",
+          "texto": "Quitar bloqueos incluye una prueba difícil: apartarse uno mismo. A veces el mayor obstáculo para una estrella es su propio jefe. El imán está dispuesto a dejar ir a alguien que ya superó el puesto, aunque perderlo le duela. Sabe que esa reputación —\"con esa jefa la gente crece y avanza\"— es lo que atrae a la siguiente generación de talento."
+        },
+        {
+          "id": "cap-02-t07",
+          "texto": "El constructor de imperios cae en la trampa opuesta: retiene a la gente para protegerla o para lucirla, y la asfixia. Bloquea traslados, se queda con el crédito, no promueve para no quedarse sin su mejor recurso. El mensaje que envía es que aquí no se crece. La consecuencia es un flujo de salida silencioso: los buenos buscan la puerta."
+        },
+        {
+          "id": "cap-02-t08",
+          "texto": "La prueba práctica es sencilla. Pregúntate si la gente que ha pasado por tu equipo salió más fuerte y con más carrera, o estancada. Si tienes fama de \"cementerio de talento\", eres constructor de imperios aunque tu intención fuera cuidar. Si eres un trampolín, eres imán. El talento sigue a quien lo hace crecer."
+        }
+      ],
+      "casos": [
+        {
+          "id": "genio-nativo",
+          "titulo": "El jugador al que llamó rápido",
+          "entradilla": "Un entrenador convirtió una etiqueta en capacidad real.",
+          "cuerpo": "Larry Gelwix entrenó durante treinta y cuatro años al equipo de rugby del instituto Highland, en Utah, con un récord extraordinario: alrededor de 392 victorias y solo 9 derrotas. Parte de su método era su forma de ver el talento.\n\nSegún cuenta el libro, con un jugador nuevo e inseguro Gelwix observó algo y lo nombró en voz alta: le dijo, y repitió ante el equipo, que era rápido. No fue un halago vacío. Al colocarle esa etiqueta cambió la idea que el chico tenía de sí mismo. El jugador empezó a comportarse como alguien rápido: a situarse donde la velocidad importaba, a arriesgar carreras que antes no intentaba. La etiqueta se volvió capacidad.\n\nEsto ilustra el trabajo del imán de talento y su idea central, el genio nativo: eso que una persona hace de forma tan natural que ni lo considera un talento. Gelwix no esperó a que el jugador demostrara velocidad con un cronómetro. Vio el don, lo nombró y colocó a la persona donde ese don rendía.\n\nEl contraste con el constructor de imperios es directo. El constructor mira el organigrama y las etiquetas heredadas: este es del montón. El imán mira qué hace cada uno sin esfuerzo y lo lleva a su máximo uso, aunque implique reasignarlo o darle un papel por encima de su nivel.\n\nLo llamativo del método de Gelwix es cuánto rendimiento sacó de adolescentes corrientes. No fichaba estrellas; en parte las creaba, nombrando el genio que cada uno ya traía y no sabía que tenía. El talento no siempre viene con etiqueta; muchas veces está delante, esperando que alguien lo vea."
+        },
+        {
+          "id": "imperio",
+          "titulo": "El jefe que coleccionaba estrellas",
+          "entradilla": "Acumuló a los mejores y, uno a uno, los vio marcharse.",
+          "cuerpo": "El siguiente retrato es una ilustración, no una persona concreta, pero recoge un patrón que Wiseman documenta una y otra vez.\n\nUn director de marketing tenía fama de fichar a lo mejor del mercado. Le gustaba tener en su equipo a la gente más brillante, y lo lograba: su organigrama parecía un dream team. El problema empezaba después. Cuando otro departamento pedía prestada a uno de sus talentos para un proyecto, él lo bloqueaba. Cuando surgía una promoción fuera de su área, no la mencionaba. Y en las presentaciones a dirección, el mérito del equipo aparecía siempre firmado por él.\n\nSus estrellas se dieron cuenta pronto. Estaban en un equipo prestigioso, sí, pero atascadas. No crecían, no se las veía, no avanzaban. La primera se fue a la competencia. Luego otra. El director interpretó cada salida como una deslealtad, sin ver el patrón que él mismo había creado: había construido un imperio de talento y lo estaba asfixiando.\n\nCon el tiempo, su reputación se invirtió. La gente buena dejó de querer entrar en su equipo porque corría la voz: \"ahí no creces\". Lo que había sido un imán se convirtió en un lugar del que escapar. El contraste con el imán de talento es exacto. El imán presta a su gente, la promociona aunque sea fuera, le da visibilidad y crédito. Por eso los mejores quieren trabajar con él. El constructor de imperios retiene y acapara, y por eso acaba solo, rodeado del talento que no supo dejar crecer."
+        }
+      ],
+      "examen": {
+        "preguntas": [
+          {
+            "q": "¿Qué es el 'genio nativo' según el capítulo?",
+            "opciones": [
+              "El talento que a una persona le costó mucho aprender",
+              "Eso que alguien hace de forma tan natural que ni lo considera un talento",
+              "El puesto de mayor rango dentro del equipo",
+              "La capacidad que solo aparece tras años de formación"
+            ],
+            "correcta": 1,
+            "porque": "El genio nativo es lo que sale sin esfuerzo y que muchas veces el propio dueño no valora."
+          },
+          {
+            "q": "En el caso de Larry Gelwix, ¿qué hizo con el jugador nuevo e inseguro?",
+            "opciones": [
+              "Lo mandó al banquillo hasta que mejorara con un cronómetro",
+              "Le pidió que copiara a los jugadores más veloces",
+              "Nombró en voz alta que era rápido, y esa etiqueta se volvió capacidad",
+              "Lo cambió a otro equipo del instituto"
+            ],
+            "correcta": 2,
+            "porque": "Gelwix vio el don, lo nombró ante el equipo y el chico empezó a comportarse como alguien rápido."
+          },
+          {
+            "q": "¿Cuál es la prueba práctica para distinguir a un imán de talento de un constructor de imperios?",
+            "opciones": [
+              "Si la gente que pasó por tu equipo salió más fuerte y con más carrera, o estancada",
+              "Cuántos premios ha ganado tu equipo",
+              "Cuánta gente brillante figura en tu organigrama",
+              "Cuántas horas trabaja cada miembro del equipo"
+            ],
+            "correcta": 0,
+            "porque": "Ser trampolín indica imán; tener fama de cementerio de talento indica constructor de imperios."
+          },
+          {
+            "q": "El capítulo dice que el mayor obstáculo para una estrella puede ser algo contraintuitivo. ¿Qué es?",
+            "opciones": [
+              "La falta de formación técnica",
+              "Un salario demasiado bajo",
+              "La competencia entre compañeros",
+              "Su propio jefe, que debe estar dispuesto a apartarse o dejarla ir"
+            ],
+            "correcta": 3,
+            "porque": "El imán a veces debe quitarse de en medio y dejar marchar a quien ya superó el puesto."
+          }
+        ],
+        "reflexion": "Recuerda un talento tuyo que te salga sin esfuerzo y explica con tus palabras por que podría ser tu genio nativo."
+      }
+    },
+    {
+      "id": "cap-03",
+      "numero": 3,
+      "titulo": "El liberador",
+      "tesis": "Los liberadores crean un clima intenso donde la gente da su mejor pensamiento; los tiranos generan una tensión que lo apaga.",
+      "tarjetas": [
+        {
+          "id": "cap-03-t01",
+          "texto": "El liberador crea un espacio donde la gente se atreve a pensar y a arriesgar. Su opuesto es el tirano, que genera un clima de miedo en el que todos se encogen. Ojo: liberar no es relajar. El liberador produce tensión, pero del tipo correcto: la exigencia de dar lo mejor, no el terror a equivocarse. Dos ambientes intensos, con efectos opuestos sobre la mente.",
+          "casoId": "el-tirano"
+        },
+        {
+          "id": "cap-03-t02",
+          "texto": "La paradoja del liberador es que da espacio y a la vez exige mucho. Baja el miedo y sube el listón al mismo tiempo. Crea seguridad para hablar, disentir y probar, y encima reclama el mejor trabajo de cada uno. No es \"haz lo que quieras\"; es \"aquí puedes arriesgar, pero tienes que rendir de verdad\". Libertad con obligación, no libertad sin consecuencias.",
+          "casoId": "libertad-exigencia"
+        },
+        {
+          "id": "cap-03-t03",
+          "texto": "Una práctica clave es dosificar la propia voz. El jefe que habla el noventa por ciento del tiempo se queda con todo el oxígeno de la sala. El liberador se contiene, hace preguntas y espera. Al dejar huecos deliberados, obliga a los demás a llenarlos con su pensamiento. Renuncia a tener siempre la última palabra para que aparezcan las palabras de los demás."
+        },
+        {
+          "id": "cap-03-t04",
+          "texto": "Otra práctica es separar sus opiniones de sus órdenes. Cuando un jefe poderoso lanza una opinión al aire, el equipo la toma como mandato y deja de pensar. El liberador marca cuándo habla en firme y cuándo solo explora. Así evita cerrar el debate sin querer y mantiene abierta la posibilidad de que alguien lo contradiga con datos."
+        },
+        {
+          "id": "cap-03-t05",
+          "texto": "El liberador también hace seguro equivocarse, pero sin bajar el estándar. Distingue entre el error que enseña y el descuido que se repite. Trata los fallos como material de aprendizaje y pide extraer la lección en voz alta. Con eso convierte el miedo al error en curiosidad, y la gente se atreve a intentar cosas que de otro modo evitaría."
+        },
+        {
+          "id": "cap-03-t06",
+          "texto": "El tirano funciona al revés. Crea tanta tensión que la gente dedica su energía a protegerse en lugar de a pensar. Cambia de opinión de golpe, castiga al mensajero, humilla en público. El equipo aprende a leerle el ánimo y a decir solo lo que quiere oír. El resultado es una sala llena de gente lista que actúa como si no lo fuera."
+        },
+        {
+          "id": "cap-03-t07",
+          "texto": "Curiosamente, el tirano cree que su presión mejora el rendimiento. Y a corto plazo obtiene obediencia. Pero pierde justo lo que más necesita: las malas noticias a tiempo, las ideas incómodas, el disenso que evita errores caros. La gente se guarda lo que sabe. La intensidad del tirano produce cumplimiento; la del liberador produce pensamiento."
+        },
+        {
+          "id": "cap-03-t08",
+          "texto": "La prueba del liberador es qué pasa cuando entra en la sala. ¿Sube o baja el nivel de conversación? ¿La gente aporta más o se calla y espera? Si tu presencia hace que los demás piensen mejor y hablen más claro, liberas. Si los apaga, aunque sea sin querer, restas. La intensidad no basta; importa hacia dónde la diriges."
+        }
+      ],
+      "casos": [
+        {
+          "id": "libertad-exigencia",
+          "titulo": "Exige lo mejor y comparte el éxito",
+          "entradilla": "Un directivo de Microsoft creaba un clima donde equivocarse era parte del trabajo.",
+          "cuerpo": "Lutz Ziob dirigió Microsoft Learning, el área de formación y certificación de Microsoft. Sus colaboradores lo describían como alguien que creaba un entorno donde pasan cosas buenas. La frase esconde una mezcla poco común.\n\nZiob reclutaba a gente muy buena y luego hacía tres cosas a la vez. Dejaba que cometieran errores, tratándolos como material de aprendizaje y no como faltas que castigar. Debatía a fondo las decisiones importantes, sin imponer la suya por rango. Y admitía sus propios fallos en público, lo que daba permiso a los demás para arriesgar sin miedo al ridículo.\n\nNada de esto era blandura. En palabras de su equipo, exige lo mejor de nosotros, pero luego comparte el éxito. Ese es el núcleo del liberador: baja el miedo y sube el listón al mismo tiempo. Crea seguridad para hablar, disentir y probar, y a la vez reclama un trabajo de verdad. No es haz lo que quieras; es aquí puedes arriesgar, pero tienes que rendir.\n\nEl efecto sobre la inteligencia del equipo es el opuesto al del tirano. El tirano genera tanta tensión que la energía se va a protegerse; la gente dice solo lo que el jefe quiere oír y se guarda las malas noticias. Ziob conseguía lo contrario: como equivocarse pensando no se castigaba, la gente se atrevía a intentar cosas y traía a la mesa lo incómodo cuando aún servía.\n\nLa lección es que el clima intenso puede empujar o apagar. Importa hacia dónde se dirige la intensidad. Ziob la dirigía a exigir pensamiento, no obediencia, y por eso su gente rendía por encima de lo que ella misma esperaba."
+        },
+        {
+          "id": "el-tirano",
+          "titulo": "La sala que decía que sí",
+          "entradilla": "Una jefa temida que solo escuchaba lo que quería oír.",
+          "cuerpo": "Este caso es ilustrativo, no una figura con nombre propio, aunque reproduce una dinámica que el libro describe con detalle.\n\nUna responsable de área era conocida por su intensidad. Cambiaba de prioridad de un día para otro, reaccionaba con dureza a las malas noticias y no dudaba en dejar en evidencia a quien la contradecía en público. No se veía a sí misma como una tirana; se veía como alguien exigente que empujaba al equipo a rendir.\n\nEl equipo aprendió a sobrevivir. Antes de cada reunión, sus colaboradores dedicaban más tiempo a anticipar su humor que a preparar el contenido. Presentaban solo lo que sabían que le gustaría. Los problemas se maquillaban o se retrasaban con la esperanza de resolverlos antes de que estallaran. Cuando alguien detectaba un riesgo serio, se lo pensaba dos veces antes de decirlo, porque el mensajero solía pagar.\n\nEl resultado era una organización llena de gente capaz que actuaba como si no lo fuera. La jefa recibía informes pulidos y asentimientos, y creía que todo marchaba. Se enteraba tarde de los problemas, cuando ya eran caros. Interpretaba el silencio como acuerdo, sin ver que era miedo. Este es el efecto del tirano: no destruye el talento, lo esconde. La energía que debería ir a pensar se va a protegerse. Frente a esto, el liberador consigue justo lo que a la tirana se le escapaba: las malas noticias a tiempo y las ideas incómodas cuando aún sirven. La intensidad de ambos era parecida; su efecto sobre la inteligencia del equipo, opuesto."
+        }
+      ],
+      "examen": {
+        "preguntas": [
+          {
+            "q": "Según el capítulo, ¿en qué se parecen y se diferencian el liberador y el tirano?",
+            "opciones": [
+              "Ambos evitan la tensión, pero el tirano exige más resultados",
+              "Ambos crean climas intensos, pero uno impulsa el pensamiento y el otro lo apaga",
+              "El liberador es relajado y el tirano intenso",
+              "El tirano da libertad y el liberador impone reglas"
+            ],
+            "correcta": 1,
+            "porque": "Los dos generan intensidad; lo que cambia es hacia dónde la dirigen y su efecto sobre la mente."
+          },
+          {
+            "q": "¿Cuál es la paradoja del liberador?",
+            "opciones": [
+              "Que da espacio y a la vez exige mucho: baja el miedo y sube el listón",
+              "Que exige poco pero espera grandes resultados",
+              "Que deja hacer lo que cada uno quiera sin consecuencias",
+              "Que evita el conflicto para mantener la calma"
+            ],
+            "correcta": 0,
+            "porque": "El liberador combina seguridad para arriesgar con la obligación de rendir de verdad."
+          },
+          {
+            "q": "En el caso de Lutz Ziob en Microsoft, ¿qué hacía que daba permiso a su gente para arriesgar?",
+            "opciones": [
+              "Premiaba económicamente cada acierto",
+              "Prohibía cometer errores para asegurar calidad",
+              "Admitía sus propios fallos en público",
+              "Tomaba él todas las decisiones importantes"
+            ],
+            "correcta": 2,
+            "porque": "Al reconocer sus errores en público, daba permiso a los demás para arriesgar sin miedo al ridículo."
+          },
+          {
+            "q": "El capítulo señala algo contraintuitivo sobre el tirano. ¿Qué es?",
+            "opciones": [
+              "Que su presión mejora el rendimiento de forma duradera",
+              "Que nunca obtiene obediencia de su equipo",
+              "Que destruye por completo el talento de su gente",
+              "Que su presión logra obediencia pero le hace perder las malas noticias a tiempo"
+            ],
+            "correcta": 3,
+            "porque": "El tirano cree que su presión ayuda, pero pierde el disenso y las malas noticias que más necesita."
+          }
+        ],
+        "reflexion": "Describe con tus palabras qué pasa con la conversación de una sala cuando entra un jefe que libera frente a uno que apaga."
+      }
+    },
+    {
+      "id": "cap-04",
+      "numero": 4,
+      "titulo": "El retador",
+      "tesis": "Los retadores plantean desafíos que estiran a la gente más allá de lo que se creía capaz; los sabelotodos limitan al equipo a lo que ellos ya saben.",
+      "tarjetas": [
+        {
+          "id": "cap-04-t01",
+          "texto": "El retador define oportunidades que hacen crecer al equipo. Su opuesto es el sabelotodo, que dirige desde lo que él ya sabe y marca su propio conocimiento como techo de los demás. El sabelotodo reparte respuestas; el retador reparte preguntas y desafíos. Uno pone al equipo a ejecutar lo conocido; el otro lo lanza hacia lo que aún nadie sabe hacer.",
+          "casoId": "sabelotodo"
+        },
+        {
+          "id": "cap-04-t02",
+          "texto": "El retador no arranca con una directriz, sino con una oportunidad grande y concreta. Muestra un reto que parece fuera de alcance y hace que el equipo lo vea posible. En lugar de decir qué hacer, siembra la pregunta que abre el camino. Con eso convierte una meta intimidante en algo que la gente quiere intentar.",
+          "casoId": "pregunta-imposible"
+        },
+        {
+          "id": "cap-04-t03",
+          "texto": "Una herramienta central es la pregunta difícil. En vez de exhibir su respuesta, el retador formula el interrogante que nadie tiene resuelto y deja que el equipo cargue con él. Las buenas preguntas hacen más trabajo que las buenas respuestas: obligan a investigar, a discutir y a pensar en grande. El líder se hace el que menos sabe para que los demás sepan más."
+        },
+        {
+          "id": "cap-04-t04",
+          "texto": "El retador también crea un desafío concreto y visible. No basta con hablar de aspiraciones; convierte el reto en algo que se puede ver, medir y tocar. Un hito difícil pero real da al equipo un blanco al que apuntar. La abstracción paraliza; el desafío concreto moviliza, porque la gente sabe exactamente qué está intentando lograr."
+        },
+        {
+          "id": "cap-04-t05",
+          "texto": "Un rasgo llamativo es que el retador genera creencia antes que capacidad. Convence al equipo de que puede hacer algo que aún no sabe hacer, y esa creencia libera el esfuerzo necesario para aprenderlo. No espera a tener todas las competencias; provoca el salto y confía en que la gente construya el puente al cruzarlo."
+        },
+        {
+          "id": "cap-04-t06",
+          "texto": "El sabelotodo, en cambio, cree que su papel es tener las respuestas. Juzga a la gente por lo cerca que está de su propia opinión y corrige hasta el detalle. El equipo aprende a adivinar qué piensa el jefe en vez de pensar por sí mismo. La organización queda limitada por lo que sabe una sola persona, por brillante que sea."
+        },
+        {
+          "id": "cap-04-t07",
+          "texto": "La diferencia se nota en el tamaño de lo que la gente se atreve a intentar. Bajo un sabelotodo, el equipo se mueve dentro de lo seguro y conocido para no fallar. Bajo un retador, apunta a metas que le dan vértigo. El primero protege el statu quo; el segundo estira los límites de lo que se cree posible."
+        },
+        {
+          "id": "cap-04-t08",
+          "texto": "Retar no es exigir por exigir. El retador acompaña el desafío con la convicción de que el equipo es capaz. Combina un listón muy alto con una fe genuina en la gente. Esa mezcla —reto grande más confianza— es lo que transforma el miedo en ambición. Sin la confianza, el reto abruma; sin el reto, la confianza no lleva a ninguna parte."
+        }
+      ],
+      "casos": [
+        {
+          "id": "pregunta-imposible",
+          "titulo": "La meta de la que se rió la junta",
+          "entradilla": "Un consejero delegado fijó un número que parecía absurdo, y el equipo lo superó.",
+          "cuerpo": "Matt McCauley llegó joven a la dirección de Gymboree, la cadena de ropa infantil. En lugar de repartir un plan detallado, planteó un reto que sonaba descabellado. La empresa ganaba alrededor de 0,69 dólares por acción; McCauley propuso llegar a 1,00 en un solo año. Se cuenta que la junta recibió la cifra con risas.\n\nNo dio la solución, porque no la tenía. Hizo algo distinto: convirtió el reto en un número concreto y visible, y recorrió las cuentas ante la organización, unas 9.500 personas, hasta que dejó de ser su meta y pasó a ser la de todos. La creencia llegó antes que la capacidad. Primero se convencieron de que era posible; esa convicción liberó el esfuerzo para descubrir cómo.\n\nEl resultado superó incluso la meta: 1,19 dólares por acción el primer año. McCauley repitió la jugada. Fijó 2,00 para el año siguiente y el equipo alcanzó 2,15. Luego apuntó a 3,00, y llegaron a 3,21 en el cuarto año. En conjunto, un aumento de casi cinco veces en cuatro años, con la misma gente.\n\nEste es el trabajo del retador. No exhibe su respuesta ni marca su conocimiento como techo, como haría un sabelotodo. Formula un desafío que parece fuera de alcance, lo hace medible y transmite una convicción incómoda: cree que el equipo puede, aunque el equipo aún no lo crea. Luego confía en que la gente construya el puente mientras lo cruza.\n\nLa cifra importa menos que el mecanismo. Un reto grande, concreto y creído moviliza una capacidad que estaba dormida."
+        },
+        {
+          "id": "sabelotodo",
+          "titulo": "El techo del que lo sabía todo",
+          "entradilla": "Bajo su mando, el equipo nunca intentaba nada que él no hubiera pensado antes.",
+          "cuerpo": "El retrato que sigue es una ilustración, no un caso real identificado, y sirve para mostrar el mecanismo del sabelotodo.\n\nUn jefe de ingeniería tenía respuesta para todo, y le gustaba darla. Cuando alguien traía una propuesta, la evaluaba por lo cerca que estaba de lo que él mismo habría hecho. Si coincidía, bien; si no, la corregía hasta dejarla como su versión. Era competente y trabajador, y estaba convencido de que su papel consistía en tener las respuestas correctas.\n\nEl equipo se adaptó a ese estilo. En lugar de pensar qué era lo mejor, aprendieron a adivinar qué pensaría el jefe y a proponer eso. Dejaron de arriesgar en ideas nuevas porque cualquier desviación acababa corregida. Se movían siempre dentro de lo seguro y conocido, que era el terreno de su jefe. La organización avanzaba, pero solo hasta donde llegaba el conocimiento de una sola persona.\n\nEl coste no se veía en los números inmediatos, sino en lo que no ocurría: las ideas que nadie se atrevía a plantear, los saltos que nadie intentaba. Gente capaz operaba muy por debajo de su potencial, limitada por el techo mental del jefe. El contraste con el retador es directo. El retador reparte preguntas y empuja al equipo hacia lo que aún no sabe hacer; el sabelotodo reparte respuestas y encierra al equipo en lo que él ya sabe. Uno hace crecer la inteligencia de la organización; el otro la congela en el tamaño de su propia cabeza."
+        }
+      ],
+      "examen": {
+        "preguntas": [
+          {
+            "q": "¿Cómo dirige un sabelotodo frente a un retador?",
+            "opciones": [
+              "El sabelotodo reparte preguntas y el retador reparte respuestas",
+              "El sabelotodo reparte respuestas y marca su conocimiento como techo del equipo",
+              "Ambos empujan al equipo hacia lo que aún no sabe hacer",
+              "El sabelotodo fija metas imposibles y el retador metas seguras"
+            ],
+            "correcta": 1,
+            "porque": "El sabelotodo pone su propio saber como techo; el retador lanza al equipo hacia lo desconocido."
+          },
+          {
+            "q": "En el caso de Matt McCauley en Gymboree, ¿qué reto planteó que la junta recibió con risas?",
+            "opciones": [
+              "Duplicar el número de tiendas en un año",
+              "Despedir a la mitad de la plantilla",
+              "Abrir mercado en otro país en seis meses",
+              "Pasar de unos 0,69 a 1,00 dólares por acción en un solo año"
+            ],
+            "correcta": 3,
+            "porque": "Propuso llegar a 1,00 dólar por acción en un año, una cifra que sonaba descabellada."
+          },
+          {
+            "q": "El capítulo destaca un rasgo llamativo del retador. ¿Cuál es?",
+            "opciones": [
+              "Genera creencia antes que capacidad: convence de que se puede antes de saber cómo",
+              "Espera a tener todas las competencias antes de fijar la meta",
+              "Da siempre la respuesta correcta al equipo",
+              "Reduce el reto hasta que sea totalmente seguro"
+            ],
+            "correcta": 0,
+            "porque": "El retador convence al equipo de que puede lograr algo que aún no sabe hacer, y esa creencia libera el esfuerzo."
+          },
+          {
+            "q": "Según el capítulo, ¿por qué retar no es exigir por exigir?",
+            "opciones": [
+              "Porque el reto debe ser siempre alcanzable con lo ya conocido",
+              "Porque el retador acompaña el desafío con fe genuina en que el equipo es capaz",
+              "Porque el retador reduce el listón para no abrumar",
+              "Porque exigir mucho basta por sí solo para motivar"
+            ],
+            "correcta": 1,
+            "porque": "La mezcla de reto grande y confianza es lo que transforma el miedo en ambición."
+          }
+        ],
+        "reflexion": "Piensa en un reto que te pareciera imposible y explica con tus palabras cómo el creer que podías cambió lo que intentaste."
+      }
+    },
+    {
+      "id": "cap-05",
+      "numero": 5,
+      "titulo": "El que abre el debate",
+      "tesis": "Los creadores de debate toman mejores decisiones sometiéndolas a discusión rigurosa; los decisores resuelven solos y la ejecución se resiente.",
+      "tarjetas": [
+        {
+          "id": "cap-05-t01",
+          "texto": "El creador de debate toma decisiones a través de una discusión rigurosa. Su opuesto es el decisor, que resuelve rápido, en su cabeza o con un círculo íntimo, y luego intenta imponer el resultado. El decisor cree que debatir es perder tiempo. El creador de debate sabe que el debate bien hecho produce decisiones más sólidas y, además, un equipo que las entiende y las ejecuta.",
+          "casoId": "decisor-solitario"
+        },
+        {
+          "id": "cap-05-t02",
+          "texto": "Un buen debate no se improvisa; se prepara. El creador de debate encuadra la pregunta con claridad, reúne los datos y arma el equipo adecuado antes de sentarse a discutir. Avisa de que quiere posturas fundamentadas, no opiniones sueltas. Ese trabajo previo evita el debate ruidoso y vacío, y crea las condiciones para uno que de verdad ilumine."
+        },
+        {
+          "id": "cap-05-t03",
+          "texto": "Durante el debate, el creador provoca el rigor. Pide evidencia, no impresiones. Hace preguntas que obligan a defender cada posición y a mirar los datos de frente. Su objetivo no es ganar ni que gane su favorito, sino que la mejor información salga a la luz. Empuja a la gente a pensar con cabeza fría sobre un tema que suele encenderse."
+        },
+        {
+          "id": "cap-05-t04",
+          "texto": "Una táctica clave es pedir a la gente que argumente contra su propia postura. Al forzar a cada uno a defender el otro lado, el creador de debate rompe las trincheras y saca a la superficie los supuestos ocultos. El debate deja de ser una pelea entre bandos y pasa a ser una investigación conjunta de qué es verdad.",
+          "casoId": "argumenta-en-contra"
+        },
+        {
+          "id": "cap-05-t05",
+          "texto": "El creador de debate también busca activamente el disenso. Invita a las voces incómodas, pregunta quién ve las cosas distinto y protege a quien lleva la contraria. Sabe que el mayor peligro de una decisión es el acuerdo prematuro. Si todos asienten demasiado rápido, sospecha que falta información sobre la mesa."
+        },
+        {
+          "id": "cap-05-t06",
+          "texto": "Tras el debate llega la decisión, y aquí el creador es claro. Explica cómo se tomará: si vota el grupo, si decide él con lo aportado, cuándo y con qué criterio. La gente acepta no salirse con la suya si entiende que su voz se escuchó y que el proceso fue limpio. La claridad del cierre evita que el debate se reabra sin fin."
+        },
+        {
+          "id": "cap-05-t07",
+          "texto": "El decisor produce el efecto contrario. Resuelve deprisa y sin mostrar el porqué, así que el equipo no entiende la lógica ni se compromete con ella. La ejecución se llena de dudas y de decisiones que hay que revisar una y otra vez. Lo que el decisor ahorró en la reunión lo paga con creces en la puesta en marcha."
+        },
+        {
+          "id": "cap-05-t08",
+          "texto": "El resultado del debate no es solo una mejor decisión, sino un equipo que sabe por qué. Cuando la gente ha visto los argumentos, entiende los porqués y puede ejecutar con criterio ante lo imprevisto. El debate rara vez es más lento en el cómputo total: invierte tiempo delante para no perderlo después."
+        }
+      ],
+      "casos": [
+        {
+          "id": "argumenta-en-contra",
+          "titulo": "Defiende la postura que odias",
+          "entradilla": "Una líder rompió las trincheras obligando a cada bando a defender al otro.",
+          "cuerpo": "El siguiente ejemplo es ilustrativo, no una anécdota con nombre propio, pero refleja una táctica que el libro recomienda.\n\nUn comité de dirección estaba atascado en una decisión de inversión. La mitad quería entrar en un nuevo mercado; la otra mitad lo veía como un error. Las reuniones se habían convertido en una pelea de trincheras: cada bando repetía sus argumentos y no escuchaba los del otro. La directora que lideraba el proceso probó algo distinto. Pidió a los partidarios de entrar que prepararan el mejor argumento en contra, y a los escépticos, el mejor argumento a favor.\n\nAl principio hubo resistencia. Pero al forzar a cada uno a defender la posición contraria, algo se soltó. Los partidarios descubrieron riesgos que habían minimizado; los escépticos encontraron oportunidades reales que habían ignorado por prejuicio. El debate dejó de ser una lucha por ganar y pasó a ser una investigación conjunta sobre qué era verdad. Salieron a la luz supuestos que nadie había puesto sobre la mesa.\n\nLa decisión final fue más matizada que cualquiera de las dos posturas iniciales, y —esto importa— todos entendían por qué se había tomado. La directora dejó claro cómo cerraría el asunto y con qué criterio, así que nadie sintió que se le había ignorado. Este es el trabajo del creador de debate: no evitar el conflicto, sino canalizarlo hacia el rigor. Un decisor habría zanjado en su cabeza y habría impuesto el resultado. Ella consiguió una decisión mejor y, de propina, un equipo que la entendía y la ejecutaba con convicción."
+        },
+        {
+          "id": "decisor-solitario",
+          "titulo": "La decisión que nadie entendió",
+          "entradilla": "Decidió rápido y solo; la ejecución se deshizo por el camino.",
+          "cuerpo": "Este es un caso ilustrativo, no una persona concreta, construido para mostrar cómo el decisor solitario se cobra su factura en la ejecución.\n\nUn director general se enorgullecía de decidir rápido. Consideraba que las reuniones largas eran una pérdida de tiempo y que su trabajo era cortar por lo sano. Ante una reorganización importante, consultó a dos personas de confianza, tomó la decisión en un fin de semana y la anunció el lunes como un hecho consumado. No explicó los porqués: dio por sentado que el equipo la ejecutaría sin más.\n\nNo salió así. La gente que tenía que llevar a cabo el cambio no entendía la lógica que había detrás. Ante cada situación imprevista —y hubo muchas— no sabían cómo decidir, porque no conocían el criterio con el que se había tomado la decisión original. Empezaron a preguntar, a dudar, a interpretar cada uno a su manera. Lo que el director había ahorrado en debate se multiplicó en confusión durante la puesta en marcha.\n\nPeor aún, quienes discrepaban en silencio no se sentían dueños de la decisión y la ejecutaron a medias, esperando que fracasara para poder decir que ya lo sabían. La reorganización tardó el triple de lo previsto y hubo que rehacer partes. El contraste con el creador de debate es claro. El debate riguroso no solo produce una decisión mejor: produce un equipo que entiende los porqués y puede actuar con criterio ante lo inesperado. El decisor solitario había ganado la reunión y perdido la ejecución. La velocidad de delante le costó carísima por detrás."
+        }
+      ],
+      "examen": {
+        "preguntas": [
+          {
+            "q": "¿Cómo toma decisiones un creador de debate frente a un decisor?",
+            "opciones": [
+              "Decide solo y rápido, y luego lo comunica",
+              "Evita decidir para no generar conflicto",
+              "Somete la decisión a una discusión rigurosa antes de cerrarla",
+              "Deja que gane siempre su opción favorita"
+            ],
+            "correcta": 2,
+            "porque": "El creador de debate produce decisiones más sólidas mediante discusión rigurosa, no resolviendo solo."
+          },
+          {
+            "q": "En el caso del comité atascado, ¿qué táctica usó la directora para romper las trincheras?",
+            "opciones": [
+              "Pidió a cada bando que preparara el mejor argumento de la postura contraria",
+              "Zanjó la decisión ella misma en un fin de semana",
+              "Dejó que votara solo el bando mayoritario",
+              "Aplazó la decisión hasta que uno de los bandos se rindiera"
+            ],
+            "correcta": 0,
+            "porque": "Al forzar a cada uno a defender el otro lado, salieron a la luz supuestos ocultos y el debate se volvió una investigación conjunta."
+          },
+          {
+            "q": "El capítulo advierte sobre un peligro al tomar decisiones. ¿Cuál es?",
+            "opciones": [
+              "Que el debate siempre resulta más lento en el cómputo total",
+              "El acuerdo prematuro: si todos asienten muy rápido, quizá falte información",
+              "Que pedir evidencia enfría demasiado el debate",
+              "Que buscar disenso rompe la unidad del equipo"
+            ],
+            "correcta": 1,
+            "porque": "El creador de debate sospecha del acuerdo demasiado rápido porque suele señalar que falta información sobre la mesa."
+          },
+          {
+            "q": "Contra la intuición del decisor, ¿qué produce un buen debate además de una mejor decisión?",
+            "opciones": [
+              "Más reuniones y menos ejecución",
+              "Un equipo que solo obedece sin entender",
+              "Una decisión que hay que revisar una y otra vez",
+              "Un equipo que entiende los porqués y ejecuta con criterio ante lo imprevisto"
+            ],
+            "correcta": 3,
+            "porque": "El debate invierte tiempo delante para no perderlo después: la gente sabe por qué y ejecuta mejor."
+          }
+        ],
+        "reflexion": "Describe con tus palabras por qué una decisión debatida a fondo puede ejecutarse mejor que una decidida en solitario."
+      }
+    },
+    {
+      "id": "cap-06",
+      "numero": 6,
+      "titulo": "El inversor",
+      "tesis": "Los inversores dan propiedad y responsabilidad para que la gente rinda cuentas y crezca; los microgestores lo controlan todo y crean dependencia.",
+      "tarjetas": [
+        {
+          "id": "cap-06-t01",
+          "texto": "El inversor entrega la propiedad del trabajo a su gente y la hace responsable de los resultados. Su opuesto es el microgestor, que se mete en cada detalle y termina siendo dueño de todo. El microgestor cree que así garantiza calidad; en realidad crea un equipo que no piensa porque sabe que él lo hará. El inversor construye capacidad que dura; el microgestor, dependencia.",
+          "casoId": "cuello-de-botella"
+        },
+        {
+          "id": "cap-06-t02",
+          "texto": "Invertir empieza por dar propiedad de verdad, no prestada. El inversor asigna la mayoría de la responsabilidad —digamos el cincuenta y uno por ciento— a la persona, para que quede claro quién manda en ese trabajo. No es delegar una tarea y vigilarla; es entregar el resultado completo. La persona sabe que el problema es suyo y que nadie va a resolverlo por ella."
+        },
+        {
+          "id": "cap-06-t03",
+          "texto": "Junto con la propiedad, el inversor da recursos y exige rendición de cuentas. Provee lo necesario para tener éxito, pero deja claro que espera resultados. No confunde apoyar con rescatar. Estar disponible no significa quitarle el marrón a la persona a la primera dificultad. Ayuda a pensar, no piensa por ella."
+        },
+        {
+          "id": "cap-06-t04",
+          "texto": "La prueba del inversor llega cuando algo se tuerce. El instinto del jefe es tomar el mando y arreglarlo. El inversor se resiste: devuelve el problema a quien lo tiene asignado. Pregunta \"¿y tú qué propones?\" en vez de dar la solución. Al no rescatar, mantiene la responsabilidad donde debe estar y deja que la persona resuelva y aprenda."
+        },
+        {
+          "id": "cap-06-t05",
+          "texto": "Una imagen útil es devolver el lápiz. Cuando alguien trae un problema, el microgestor coge el lápiz y escribe la respuesta. El inversor lo devuelve: \"es tu decisión, tú tienes la pluma\". Ese gesto pequeño y repetido enseña al equipo que aquí se espera que piensen y decidan, no que traigan problemas para que otro los resuelva.",
+          "casoId": "devolver-el-lapiz"
+        },
+        {
+          "id": "cap-06-t06",
+          "texto": "El inversor también deja que la gente asuma las consecuencias naturales de su trabajo, buenas y malas. No amortigua cada error ni se queda con cada mérito. Vivir el resultado —el cliente contento o el plazo fallado— es lo que enseña de verdad. Al proteger de toda consecuencia, el microgestor impide precisamente el aprendizaje que dice querer."
+        },
+        {
+          "id": "cap-06-t07",
+          "texto": "El microgestor agota a todos, empezando por sí mismo. Se convierte en cuello de botella: nada avanza sin su visto bueno, y su equipo espera de brazos cruzados. Genera adultos que se comportan como si necesitaran permiso para todo. Cuando el jefe se va de vacaciones, el trabajo se para, señal clara de que construyó dependencia, no capacidad."
+        },
+        {
+          "id": "cap-06-t08",
+          "texto": "El objetivo último del inversor es hacerse innecesario. Mide su éxito por lo bien que funciona el equipo cuando él no está. Deja atrás gente capaz de decidir, resolver y responder sin él. El microgestor deja atrás un vacío; el inversor deja atrás una capacidad instalada que sigue rindiendo mucho después de que él se haya ido."
+        }
+      ],
+      "casos": [
+        {
+          "id": "devolver-el-lapiz",
+          "titulo": "De dar respuestas a devolver preguntas",
+          "entradilla": "Un directivo de Salesforce dobló el rendimiento de su equipo cambiando un solo hábito.",
+          "cuerpo": "Elay Cohen era vicepresidente sénior en Salesforce, la empresa de software. Tenía un hábito servicial y aparentemente eficaz: cuando alguien de su equipo le escribía con un problema, respondía al momento con la solución. Rápido, claro, resuelto. Lo que ese hábito enseñaba, sin embargo, era que pensar era su trabajo, no el de ellos.\n\nCohen cambió una sola cosa. En vez de contestar con la respuesta, empezó a devolver una pregunta. Ante el problema de turno, en lugar de resolverlo, planteaba qué proponía la persona, la ayudaba a pensar y le dejaba la decisión. Cogía el problema y devolvía el lápiz.\n\nEl efecto fue rápido y medible. La utilización de su equipo, cuánta de su capacidad se ponía realmente en juego, pasó de un 30-40% a un 80-90% en cuestión de semanas. La gente empezó a sentirse al mando de su trabajo. No cambió la plantilla ni las horas; cambió quién hacía el pensamiento.\n\nEste es el gesto central del inversor: devolver el lápiz. El microgestor coge el problema y escribe él la respuesta, y así crea dependencia; su equipo aprende a traer problemas, no soluciones. El inversor aguanta la incomodidad de no rescatar y deja que la persona piense y decida. Es algo más lento el primer día y mucho más rentable después, porque construye capacidad en vez de consumirla.\n\nLa medida de éxito del inversor no es cuántos problemas resuelve él, sino cuántos deja de tener que resolver porque su gente ya los resuelve sola. Cohen no trabajó más; hizo que su equipo aprovechara la capacidad que ya tenía."
+        },
+        {
+          "id": "cuello-de-botella",
+          "titulo": "El jefe del que todo dependía",
+          "entradilla": "Nada avanzaba sin su visto bueno, y cuando faltaba, todo se paraba.",
+          "cuerpo": "El retrato que sigue es una ilustración, no una figura identificada, aunque recoge un patrón que Wiseman documenta repetidamente.\n\nUn director de operaciones controlaba cada detalle de su área. Revisaba personalmente los informes antes de que salieran, aprobaba cada gasto por pequeño que fuera y quería estar en cualquier decisión mínimamente relevante. Lo hacía con buena intención: creía que así garantizaba la calidad y evitaba errores. Y, en cierto modo, los evitaba. Pero a un coste que no veía.\n\nSu equipo se había acostumbrado a no decidir. ¿Para qué, si de todos modos había que pasar por él? Los expedientes se acumulaban en su mesa esperando su firma, mientras la gente aguardaba de brazos cruzados. Él trabajaba doce horas y aun así era el cuello de botella de todo. Cuando alguien tenía una duda, no la resolvía: se la llevaba. Había convertido a adultos capaces en personas que pedían permiso para casi todo.\n\nLa prueba llegó cuando se fue dos semanas de vacaciones. El área prácticamente se detuvo. Las decisiones se apilaron esperando su regreso, y varios asuntos urgentes se quedaron sin resolver porque nadie se sentía autorizado a actuar. Esa parálisis fue el diagnóstico: había construido dependencia, no capacidad. El contraste con el inversor es total. El inversor mide su éxito por lo bien que funciona el equipo cuando él no está; deja gente que decide y responde sola. El microgestor deja un vacío que se nota en cuanto se ausenta. Uno instala capacidad que perdura; el otro, una cola de expedientes esperando una firma."
+        }
+      ],
+      "examen": {
+        "preguntas": [
+          {
+            "q": "¿Qué entrega un inversor a su gente frente a lo que hace un microgestor?",
+            "opciones": [
+              "La propiedad del trabajo y la responsabilidad de los resultados",
+              "Instrucciones detalladas para cada tarea",
+              "El control de cada decisión mínima",
+              "La revisión de todo antes de que salga"
+            ],
+            "correcta": 0,
+            "porque": "El inversor da propiedad real y hace responsable a la persona; el microgestor se queda dueño de todo."
+          },
+          {
+            "q": "¿Qué representa la imagen de 'devolver el lápiz'?",
+            "opciones": [
+              "Corregir el trabajo de la persona con tus propias notas",
+              "Devolver el problema a quien lo tiene asignado para que piense y decida",
+              "Firmar rápidamente lo que trae el equipo",
+              "Quedarse con el mérito de la solución"
+            ],
+            "correcta": 1,
+            "porque": "Devolver el lápiz significa que la decisión es de la persona: se espera que piense, no que traiga problemas para otro."
+          },
+          {
+            "q": "En el caso de Elay Cohen en Salesforce, ¿qué único hábito cambió y qué efecto tuvo?",
+            "opciones": [
+              "Contrató a más gente y repartió las tareas",
+              "Aumentó las horas de trabajo del equipo",
+              "Empezó a revisar cada informe personalmente",
+              "Devolvió preguntas en vez de respuestas, y la utilización pasó de 30-40% a 80-90%"
+            ],
+            "correcta": 3,
+            "porque": "Cambió quién hacía el pensamiento, no la plantilla ni las horas, y la capacidad puesta en juego casi se dobló."
+          },
+          {
+            "q": "Contra la intuición del microgestor, ¿cuál es el objetivo último del inversor?",
+            "opciones": [
+              "Hacerse innecesario: que el equipo funcione bien cuando él no está",
+              "Ser el único que puede resolver los problemas del área",
+              "Estar presente en cada decisión para garantizar calidad",
+              "Acumular todo el conocimiento en su persona"
+            ],
+            "correcta": 0,
+            "porque": "El inversor mide su éxito por lo bien que funciona el equipo sin él; deja capacidad instalada, no dependencia."
+          }
+        ],
+        "reflexion": "Piensa en una vez que alguien te devolvió un problema en lugar de resolverlo, y escribe con tus palabras qué aprendiste."
+      }
+    },
+    {
+      "id": "cap-07",
+      "numero": 7,
+      "titulo": "Volverte multiplicador",
+      "tesis": "Casi nadie es multiplicador o disminuidor puro; la mayoría restamos sin querer. El cambio empieza por las creencias y se practica en gestos concretos.",
+      "tarjetas": [
+        {
+          "id": "cap-07-t01",
+          "texto": "El último capítulo lleva la teoría al espejo. Wiseman recuerda que casi nadie es multiplicador o disminuidor puro; casi todos tenemos algo de ambos según el día, el tema y la persona. La pregunta útil no es \"¿cuál soy?\", sino \"¿cuándo resto y cuándo multiplico?\". Ese matiz convierte el libro de una etiqueta en una práctica."
+        },
+        {
+          "id": "cap-07-t02",
+          "texto": "La idea más liberadora es el disminuidor accidental. Son jefes con buenísimas intenciones que apagan a su gente sin darse cuenta. No son tiranos; son el optimista que resta gravedad, el rescatador que salta a ayudar, el que va marcando el ritmo, el de las mil ideas. Su bondad, mal calibrada, roba a los demás el espacio para pensar y responder.",
+          "casoId": "disminuidor-accidental"
+        },
+        {
+          "id": "cap-07-t03",
+          "texto": "Piensa en el jefe de las ideas. Lanza ocurrencias sin parar creyendo que inspira. El efecto real es que el equipo pasa el día persiguiendo su última idea y nunca desarrolla las propias. O el rescatador: ayuda tan rápido que nadie llega a sentir el peso de su responsabilidad. Buenas intenciones, resultado disminuidor. Reconocer tu patrón es el primer paso."
+        },
+        {
+          "id": "cap-07-t04",
+          "texto": "El cambio de fondo está en los supuestos. El disminuidor asume \"esta gente no lo va a entender sin mí\". El multiplicador asume \"son listos y lo resolverán\". No es optimismo ingenuo; es una apuesta que se cumple sola, porque cuando tratas a la gente como capaz, se comporta como capaz. Cambiar de supuesto cambia mil comportamientos a la vez.",
+          "casoId": "cambio-de-supuesto"
+        },
+        {
+          "id": "cap-07-t05",
+          "texto": "Wiseman aconseja no intentar arreglarlo todo. Es más eficaz elegir una sola disciplina y trabajarla a fondo que repartir el esfuerzo entre las cinco. Igual de útil es atacar un solo mal hábito disminuidor —hablar de más, rescatar, corregir cada detalle— y sostener el cambio. Un punto de apoyo bien elegido mueve más que diez propósitos vagos."
+        },
+        {
+          "id": "cap-07-t06",
+          "texto": "Una táctica concreta son los experimentos pequeños. Por ejemplo, en la próxima reunión, hablar solo al final. O sustituir tus respuestas por preguntas durante un día entero. O jugar al líder que menos sabe y dejar que el equipo resuelva. Estos gestos, repetidos, reescriben el hábito mejor que cualquier propósito grande. Se aprende a multiplicar multiplicando."
+        },
+        {
+          "id": "cap-07-t07",
+          "texto": "También conviene saber lidiar con los disminuidores de arriba. No siempre se les puede cambiar, pero sí reducir su efecto: pedir tiempo antes de reaccionar, llevar datos, acotar qué información se les da, no dejar que su intensidad contamine al propio equipo. Ser multiplicador incluye proteger a tu gente del disminuidor que tienes por jefe."
+        },
+        {
+          "id": "cap-07-t08",
+          "texto": "El mensaje final es esperanzador y exigente a la vez. La capacidad de la gente que te rodea no es fija; depende en parte de ti. Restar o multiplicar es, sobre todo, una elección de conducta repetida. La buena noticia es que se puede aprender. La incómoda es que, si tu equipo rinde a medias, quizá parte de la respuesta esté en cómo lo diriges."
+        }
+      ],
+      "casos": [
+        {
+          "id": "disminuidor-accidental",
+          "titulo": "El jefe que ayudaba demasiado",
+          "entradilla": "Con la mejor intención, apagaba a su equipo sin darse cuenta.",
+          "cuerpo": "Este caso es ilustrativo, no una persona concreta, pero condensa el patrón del disminuidor accidental que describe el libro.\n\nUn jefe de equipo se consideraba, con razón, una buena persona. Era accesible, generoso con su tiempo y siempre estaba dispuesto a echar una mano. Cuando un colaborador se atascaba, él saltaba a ayudar de inmediato. Cuando surgía un problema, lo cogía y lo resolvía para quitarle presión a su gente. Se veía como un jefe protector, y no entendía por qué su equipo parecía tan poco autónomo.\n\nEl problema era precisamente su forma de ayudar. Al rescatar a la primera dificultad, nunca dejaba que nadie sintiera el peso de su propia responsabilidad. Al llenar los silencios con sus ideas, no dejaba espacio para las de los demás. Era un disminuidor accidental: sus intenciones eran excelentes y su efecto, el contrario del que buscaba. Restaba capacidad creyendo que la sumaba.\n\nEl cambio empezó cuando alguien le puso el espejo delante. Comprendió que su instinto de ayudar estaba robando a su gente la oportunidad de crecer. Eligió un solo hábito para cambiar: dejar de rescatar. En vez de resolver, empezó a preguntar \"¿tú qué harías?\" y a aguantar el silencio. Al principio le resultó casi doloroso no intervenir. Pero en unos meses su equipo empezó a traer soluciones en vez de problemas. Su historia resume el mensaje del libro: la mayoría no restamos por maldad, sino por hábitos bienintencionados. Y como son hábitos, se pueden cambiar. Reconocer el propio patrón es el primer paso para multiplicar."
+        },
+        {
+          "id": "cambio-de-supuesto",
+          "titulo": "Cambiar una sola creencia",
+          "entradilla": "Una directiva cambió lo que asumía sobre su gente, y con ello su forma de dirigir.",
+          "cuerpo": "El siguiente ejemplo es ilustrativo, no una anécdota con nombre propio, y muestra cómo un cambio de creencia arrastra a la conducta.\n\nUna directiva llegó a un equipo nuevo con una convicción heredada de sus jefes anteriores: si quieres que algo salga bien, tienes que estar encima. Asumía, sin decírselo a sí misma, que su gente no llegaría sin ella. Actuaba en consecuencia: revisaba todo, corregía mucho, hablaba primero en las reuniones. El equipo rendía a medias, y ella lo interpretaba como prueba de que necesitaban aún más supervisión.\n\nTras leer sobre los multiplicadores, hizo un experimento incómodo. Decidió cambiar un solo supuesto: en vez de \"no llegarán sin mí\", probaría con \"son listos y lo resolverán\". No cambió una lista de técnicas; cambió la creencia, y las conductas la siguieron casi solas. Empezó a esperar antes de dar su opinión, a devolver los problemas con una pregunta, a dejar que la gente asumiera la propiedad de sus decisiones.\n\nLos primeros días fueron raros y algo tensos. Pero al tratar a su equipo como capaz, el equipo empezó a comportarse como capaz. Aparecieron iniciativas que ella no había pedido; la gente traía soluciones en vez de esperar instrucciones. El rendimiento subió sin que ella trabajara más horas; de hecho, trabajaba menos. Su caso ilustra la idea de fondo del último capítulo: el cambio profundo no está en dominar cinco disciplinas a la vez, sino en revisar el supuesto desde el que diriges. Cambia lo que asumes sobre la gente y cambiarás, casi sin esfuerzo, mil comportamientos a la vez."
+        }
+      ],
+      "examen": {
+        "preguntas": [
+          {
+            "q": "Según el capítulo, ¿cuál es la pregunta útil sobre uno mismo?",
+            "opciones": [
+              "¿Soy multiplicador o disminuidor puro?",
+              "¿Cuándo resto y cuándo multiplico?",
+              "¿Quién de mi equipo resta más que yo?",
+              "¿Cuál de las cinco disciplinas es la más importante?"
+            ],
+            "correcta": 1,
+            "porque": "Casi nadie es puro; lo útil es ver en qué momentos restamos y en cuáles multiplicamos."
+          },
+          {
+            "q": "¿Qué caracteriza al 'disminuidor accidental'?",
+            "opciones": [
+              "Es un tirano que humilla a propósito",
+              "Es alguien indiferente a su equipo",
+              "Tiene buenas intenciones y aun así apaga a su gente sin darse cuenta",
+              "Es un jefe que nunca ayuda a nadie"
+            ],
+            "correcta": 2,
+            "porque": "El disminuidor accidental resta por hábitos bienintencionados, no por maldad."
+          },
+          {
+            "q": "En el caso de la directiva que cambió una sola creencia, ¿qué supuesto adoptó?",
+            "opciones": [
+              "Pasó de 'no llegarán sin mí' a 'son listos y lo resolverán'",
+              "Decidió supervisar aún más de cerca a su equipo",
+              "Asumió que debía dominar las cinco disciplinas a la vez",
+              "Concluyó que su equipo necesitaba más formación técnica"
+            ],
+            "correcta": 0,
+            "porque": "Cambió la creencia de base y las conductas la siguieron casi solas; al tratar al equipo como capaz, se comportó como capaz."
+          },
+          {
+            "q": "¿Qué aconseja Wiseman para empezar a cambiar, de forma contraintuitiva?",
+            "opciones": [
+              "Trabajar las cinco disciplinas a la vez para avanzar más rápido",
+              "Esperar a tener un puesto de más poder",
+              "Copiar el estilo de un multiplicador famoso",
+              "Elegir una sola disciplina o un solo mal hábito y trabajarlo a fondo"
+            ],
+            "correcta": 3,
+            "porque": "Un punto de apoyo bien elegido mueve más que diez propósitos vagos repartidos entre todo."
+          }
+        ],
+        "reflexion": "Identifica un hábito bienintencionado tuyo que quizá reste a los demás y escribe con tus palabras un experimento pequeño para cambiarlo."
+      }
+    }
+  ]
+}

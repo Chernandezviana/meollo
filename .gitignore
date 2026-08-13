@@ -1,0 +1,16 @@
+# Dependencias
+node_modules/
+
+# Datos personales / privados (NUNCA subir)
+waitlist/
+*.privado
+respuestas*.csv
+
+# Sistema
+.DS_Store
+Thumbs.db
+*.log
+
+# Despliegue
+.surge/
+CNAME

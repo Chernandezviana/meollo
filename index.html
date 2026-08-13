@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1">
+<meta name="theme-color" content="#1B1E1D">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Meollo">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="stylesheet" href="app/styles.css">
+<title>Meollo · Scroll que enseña</title>
+</head>
+<body>
+  <div id="app" aria-live="polite"></div>
+  <!-- Contenido: se carga por fetch de content/*.json cuando la app está servida.
+       Fallback offline (file://) desde content/bundle.js -->
+  <script src="content/bundle.js" onerror="window.__MEOLLO_NOBUNDLE__=true"></script>
+  <script src="app/app.js"></script>
+</body>
+</html>

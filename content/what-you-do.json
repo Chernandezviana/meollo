@@ -1,0 +1,1119 @@
+{
+  "id": "what-you-do",
+  "titulo": "What You Do Is Who You Are",
+  "autor": "Ben Horowitz",
+  "subtitulo": "Cómo crear la cultura de tu empresa",
+  "tema": "la cultura no es lo que dices, es lo que haces",
+  "marca": {
+    "motivoId": "seal",
+    "paleta": {
+      "fondo": "#E9E7E0",
+      "tinta": "#221F1B",
+      "primario": "#7C2E2E",
+      "secundario": "#4A4E4C",
+      "foco": "#8A6D3B",
+      "tenue": "#8A8578"
+    },
+    "tipografiaDisplay": "serif de peso alto, casi grabado en piedra",
+    "tipografiaLectura": "serif humanista para lectura larga",
+    "fondoLectura": "piedra caliza fría, mate",
+    "motivo": "reglas grabadas y un sello estampado: el código que una cultura repite hasta volverse identidad",
+    "notaDireccion": "Códigos de guerreros, reglas talladas. Oxblood y bronce sobre piedra. Serio, no decorativo. Sin crema ni terracota."
+  },
+  "capitulos": [
+    {
+      "id": "cap-01",
+      "numero": 1,
+      "titulo": "La cultura de Toussaint Louverture",
+      "tesis": "La cultura no es una lista de valores colgada en la pared, sino la suma de lo que la gente hace cuando nadie la vigila. Toussaint Louverture convirtió a un ejército de esclavos en la fuerza más disciplinada del Caribe cambiando conductas, no discursos.",
+      "tarjetas": [
+        {
+          "id": "cap-01-t01",
+          "texto": "¿Qué es de verdad la cultura de una empresa? Horowitz responde por descarte. No es la lista de valores en la web, ni la fruta gratis de la cocina, ni el discurso del fundador. Es cómo actúa tu gente cuando tú no estás delante y nadie tiene tiempo de pensar. Es el conjunto de hábitos y supuestos que deciden por defecto. De ahí el título: lo que haces es quien eres. Y si la cultura es conducta, se puede diseñar."
+        },
+        {
+          "id": "cap-01-t02",
+          "texto": "Para probarlo, Horowitz elige el caso más extremo posible. Toussaint Louverture nació esclavo en 1743, en la colonia francesa de Saint-Domingue. Cuando estalló la gran revuelta de 1791, tomó a cientos de miles de personas rotas por siglos de esclavitud y las convirtió en el ejército más disciplinado del Caribe, capaz de derrotar a las potencias de la época. Fue la única revuelta de esclavos que acabó fundando una nación: Haití. Su arma central no fue táctica, sino cultural."
+        },
+        {
+          "id": "cap-01-t03",
+          "texto": "El reto era enorme. Sus soldados arrastraban hábitos impuestos por la opresión: desconfianza, saqueo, supervivencia a cualquier precio. Ningún discurso de libertad bastaba para cambiarlos. Toussaint necesitaba diseñar conductas nuevas que hicieran a su gente distinta de cualquier otro ejército. Buscaba una fuerza tan disciplinada y honorable que sus propios enemigos prefirieran unírsele antes que combatirla. Y lo consiguió con reglas concretas, visibles y a veces desconcertantes, no con arengas."
+        },
+        {
+          "id": "cap-01-t04",
+          "texto": "Una de sus técnicas fue la regla de choque: normas tan extrañas que obligaban a preguntar por qué. Prohibió a sus oficiales casados tener amantes. En un ejército del Caribe del siglo XVIII, sonaba absurdo. Pero comunicaba algo profundo: quien traiciona a su esposa también puede traicionar a sus soldados. La fidelidad doméstica se volvió señal pública de fiabilidad. Lo contraintuitivo: una norma sin relación aparente con la guerra enseñó lealtad militar mejor que cualquier orden directa.",
+          "casoId": "reglas-choque"
+        },
+        {
+          "id": "cap-01-t05",
+          "texto": "Toussaint también supo conservar lo que funcionaba. Tras la revuelta no arrasó la economía: mantuvo las plantaciones y hasta dejó volver a antiguos colonos blancos para gestionarlas, ahora con trabajadores pagados. Muchos lo vieron como traición. Para él era pragmatismo: la isla necesitaba una economía viva para sostener la libertad. Lo contraintuitivo: conservó el sistema que lo había esclavizado, porque destruirlo todo por pureza ideológica habría hundido la nación que quería construir."
+        },
+        {
+          "id": "cap-01-t06",
+          "texto": "Otra decisión llamativa: incorporar a antiguos enemigos. Reclutó a colonos y oficiales franceses para que entrenaran y organizaran a sus tropas. Podía haberse rodeado solo de leales, pero prefirió el talento allí donde estuviera. Al integrar a quienes sabían de guerra y administración, elevó el nivel de todo su ejército. La lección de Horowitz: una cultura fuerte no teme absorber gente de fuera; la usa para mejorar, siempre que acepten las reglas de la casa."
+        },
+        {
+          "id": "cap-01-t07",
+          "texto": "Nada habría cuajado sin ejemplo. Toussaint vivía con austeridad, trabajaba sin descanso y trataba a los prisioneros con una humanidad que desconcertaba a sus rivales. Sus soldados no seguían un manual: imitaban lo que veían en su líder. Horowitz insiste en que la conducta del jefe es el mensaje más ruidoso de una organización. Lo que el fundador tolera, premia o hace en persona define la cultura mucho más que cualquier declaración colgada en la pared."
+        },
+        {
+          "id": "cap-01-t08",
+          "texto": "El resultado fue una reputación temible en el mejor sentido. Su ejército se hizo famoso por no saquear, respetar a los civiles y cumplir su palabra. Esa honradez tenía efecto militar: ciudades enteras y tropas rivales preferían rendirse o cambiar de bando antes que enfrentarse a él. Lo contraintuitivo: la ética no era adorno moral, sino ventaja estratégica. Cuando tu cultura es creíble, la gente confía, y la confianza gana batallas que ni siquiera hay que librar.",
+          "casoId": "reputacion-honor"
+        },
+        {
+          "id": "cap-01-t09",
+          "texto": "El fondo del capítulo: Toussaint no cambió a su gente con palabras, sino diseñando lo que hacían cada día. Eligió unas pocas conductas visibles, las cargó de significado y las sostuvo con su propio ejemplo. Así una masa de personas esclavizadas se volvió una identidad colectiva orgullosa y disciplinada. La cultura, dice Horowitz, se construye con actos repetidos hasta volverse quién eres. Toussaint murió preso en Francia en 1803, pero su ejército siguió hasta fundar Haití."
+        }
+      ],
+      "casos": [
+        {
+          "id": "reglas-choque",
+          "titulo": "La regla que parecía absurda",
+          "entradilla": "Por qué Toussaint prohibió a sus oficiales tener amantes.",
+          "cuerpo": "Cuando Toussaint Louverture organizaba su ejército, hacia la década de 1790, introdujo una norma que dejó perpleja a media isla: sus oficiales casados no podían tener amantes. En el Saint-Domingue de la época, donde la infidelidad entre hombres poderosos se daba por descontada, la orden parecía un capricho moralista sin relación con la guerra.\n\nPero Toussaint sabía lo que hacía. Una regla que choca obliga a preguntarse por qué existe, y en esa pregunta viaja el valor de fondo. El razonamiento era simple y demoledor: un oficial que traiciona a la persona con la que ha hecho un juramento íntimo también es capaz de traicionar a los soldados que dependen de él. La fidelidad en casa se convertía en prueba pública de lealtad en el campo.\n\nLa norma tenía además un efecto práctico. En campaña, las intrigas amorosas eran fuente constante de distracción, celos y filtraciones. Al cortarlas de raíz, Toussaint mantenía a sus mandos concentrados en la misión.\n\nHorowitz usa el episodio para explicar su herramienta favorita: la regla de choque. Debe ser tan inusual que nadie pueda ignorarla, provocar la pregunta '¿por qué?' y apuntar a un principio que quieres grabar. Amazon lo hizo con escritorios fabricados con puertas de ferretería para simbolizar la frugalidad. El propio Horowitz lo hizo en su firma con una multa de diez dólares por minuto para el socio que llegara tarde a ver a un emprendedor. En los tres casos, una norma extraña enseñó a toda la organización qué se valoraba de verdad, sin un solo discurso."
+        },
+        {
+          "id": "reputacion-honor",
+          "titulo": "Ganar sin luchar",
+          "entradilla": "La honradez del ejército de Toussaint como arma de guerra.",
+          "cuerpo": "El ejército de Toussaint Louverture se ganó una fama poco común para su tiempo: no saqueaba las ciudades que tomaba, respetaba a los civiles y trataba a los prisioneros con una corrección que desconcertaba a sus enemigos. En una guerra que solía significar pillaje y venganza, aquella conducta parecía ingenua.\n\nNo lo era. Esa reputación se convirtió en una de sus mayores ventajas militares. Cuando una guarnición rival sabía que rendirse a Toussaint no significaba masacre ni humillación, resistir perdía sentido. Ciudades enteras abrían las puertas. Soldados de otros bandos desertaban para unirse a él, porque preferían servir en un ejército con honor a enfrentarse a él. La cultura de su fuerza hacía el trabajo que de otro modo habrían tenido que hacer las armas.\n\nToussaint entendía que la ética no es un lujo para cuando sobran recursos, sino un instrumento estratégico. Un ejército creíble genera confianza, y la confianza reduce la fricción de cada negociación, cada rendición, cada alianza.\n\nHorowitz traslada la idea a la empresa. Una compañía cuya palabra vale de verdad negocia mejor, contrata mejor y retiene mejor, porque la gente sabe a qué atenerse. La integridad no es lo contrario del interés propio bien entendido: a largo plazo es su forma más eficaz. Toussaint lo demostró en el campo de batalla mucho antes de que existieran los manuales de gestión. Su historia terminó mal en lo personal, pues murió preso en el Fort de Joux, en Francia, en 1803, pero la cultura que diseñó sobrevivió: dos años después, su ejército selló la independencia de Haití."
+        }
+      ],
+      "examen": {
+        "preguntas": [
+          {
+            "q": "Según Horowitz, ¿qué es de verdad la cultura de una empresa?",
+            "opciones": [
+              "La lista de valores publicada en la web",
+              "Lo que la gente hace cuando nadie la vigila",
+              "El discurso del fundador",
+              "Los beneficios de la oficina, como la fruta gratis"
+            ],
+            "correcta": 1,
+            "porque": "La cultura es el conjunto de hábitos y conductas que deciden por defecto cuando nadie mira."
+          },
+          {
+            "q": "¿Por qué prohibió Toussaint que sus oficiales casados tuvieran amantes?",
+            "opciones": [
+              "Para ahorrar dinero al ejército",
+              "Para castigar a los oficiales por estar casados",
+              "Porque quien es infiel en casa también puede traicionar a sus soldados",
+              "Para imitar a otros ejércitos del Caribe"
+            ],
+            "correcta": 2,
+            "porque": "La fidelidad doméstica se volvió una señal pública de lealtad militar."
+          },
+          {
+            "q": "¿Qué hizo Toussaint con las plantaciones tras la revuelta?",
+            "opciones": [
+              "Destruyó todo el sistema por pureza ideológica",
+              "Mantuvo las plantaciones y dejó volver a colonos porque la isla necesitaba una economía viva",
+              "Repartió las tierras a partes iguales entre sus soldados",
+              "Prohibió toda actividad económica en la isla"
+            ],
+            "correcta": 1,
+            "porque": "Conservó lo que funcionaba porque destruirlo todo habría hundido la nación que quería construir."
+          },
+          {
+            "q": "¿Qué papel tuvo la honradez del ejército de Toussaint (no saquear, respetar civiles)?",
+            "opciones": [
+              "Era solo un adorno moral sin efecto en la guerra",
+              "Ahuyentaba a los posibles aliados",
+              "Servía para justificar el saqueo de ciudades",
+              "Era una ventaja estratégica: ciudades y tropas preferían rendirse o cambiar de bando"
+            ],
+            "correcta": 3,
+            "porque": "La cultura creíble genera confianza, y la confianza ganaba batallas que no había que librar."
+          }
+        ],
+        "reflexion": "Con tus palabras, explica por qué Toussaint cambió a su gente diseñando conductas concretas en lugar de dar discursos."
+      }
+    },
+    {
+      "id": "cap-02",
+      "numero": 2,
+      "titulo": "Toussaint Louverture aplicado",
+      "tesis": "Las técnicas de Toussaint funcionan igual en una empresa moderna: reglas de choque, conservar lo que sirve, integrar a los de fuera, decisiones que muestran prioridades y predicar con el ejemplo. La cultura se diseña, no se hereda.",
+      "tarjetas": [
+        {
+          "id": "cap-02-t01",
+          "texto": "Horowitz toma las siete tácticas de Toussaint y las lleva al terreno empresarial. Su tesis: un fundador afronta un problema parecido al del líder haitiano, reunir a desconocidos y lograr que actúen como una sola cosa. No se consigue con un documento de valores, sino con decisiones diseñadas. Cada técnica de Toussaint tiene su equivalente moderno, y el capítulo las traduce una a una con ejemplos de compañías reales, para bien y para mal."
+        },
+        {
+          "id": "cap-02-t02",
+          "texto": "La regla de choque tiene un caso célebre en Amazon: los escritorios hechos con puertas viejas. Jeff Bezos atornilló patas a puertas de ferretería en vez de comprar mobiliario. No era un ahorro relevante en dólares, sino un símbolo. Cada empleado nuevo veía esa mesa tosca, preguntaba por qué, y la respuesta grababa el valor central: la frugalidad, gastar solo en lo que llega al cliente. Como la fidelidad de los oficiales de Toussaint, una rareza física enseñaba una prioridad sin sermones.",
+          "casoId": "puertas-amazon"
+        },
+        {
+          "id": "cap-02-t03",
+          "texto": "Conservar lo que funciona también aplica. Cuando un líder llega a una organización, la tentación es arrasar con todo lo anterior para imponer su sello. Horowitz advierte contra eso. Toda cultura heredada tiene partes valiosas que costó años construir. El buen diseñador cultural distingue lo que hay que cambiar de lo que conviene proteger, con precisión quirúrgica. Destruir por destruir ahuyenta a la gente buena y borra ventajas que ni siquiera sabías que tenías."
+        },
+        {
+          "id": "cap-02-t04",
+          "texto": "Otra técnica es tomar decisiones que muestren prioridades sin ambigüedad. Las culturas no se definen en los momentos fáciles, sino cuando algo cuesta caro. Si dices que el cliente es lo primero pero sacrificas su experiencia para cerrar el trimestre, tu gente aprende la verdad al instante. Lo contraintuitivo: cada decisión difícil es una clase pública sobre lo que de verdad importa, más elocuente que cualquier valor escrito. Conviene elegir esos momentos con plena conciencia."
+        },
+        {
+          "id": "cap-02-t05",
+          "texto": "Predicar con el ejemplo sigue siendo la técnica más potente y la más difícil de fingir. La gente no hace lo que dices; hace lo que ve que haces tú. Si el fundador pide austeridad y viaja en primera, la austeridad muere. Si exige honestidad pero castiga las malas noticias, aprende a que le mientan. Horowitz repite que la conducta del líder es el altavoz más ruidoso de la empresa, para bien y para mal."
+        },
+        {
+          "id": "cap-02-t06",
+          "texto": "El contraste lo pone Enron. Tenía cuatro valores preciosos, respeto, integridad, comunicación y excelencia, impresos y colgados en sus oficinas. Mientras tanto cometía uno de los mayores fraudes contables de la historia y quebró en 2001. La moraleja de Horowitz es dura: los valores escritos no valen nada si las conductas los contradicen. Lo contraintuitivo: un lema noble junto a una práctica corrupta es peor que nada, porque enseña a todos que la empresa miente.",
+          "casoId": "enron-valores"
+        },
+        {
+          "id": "cap-02-t07",
+          "texto": "Integrar talento de fuera es otra pieza. Muchas empresas se vuelven endogámicas y solo promueven a quien ya piensa como ellas. Toussaint reclutó a antiguos enemigos porque sabían de guerra; una compañía debe fichar a gente que aporte lo que le falta, aunque venga de otra cultura. El truco está en integrarla de verdad: darle poder real y, a la vez, dejar claras las reglas innegociables de la casa. Diversidad de origen, unidad de conducta."
+        },
+        {
+          "id": "cap-02-t08",
+          "texto": "Horowitz añade un criterio propio: una regla cultural solo sirve si la gente puede usarla para decidir en un caso concreto. 'Sé íntegro' no ayuda a nadie a las tres de la tarde ante un dilema real. 'No cerramos una venta prometiendo lo que no podemos entregar' sí. Los valores útiles son verbos, no adjetivos; describen conductas observables ligadas a tu negocio. Si no cambian ninguna decisión, son pura decoración."
+        },
+        {
+          "id": "cap-02-t09",
+          "texto": "El mensaje del capítulo: la cultura es una elección, no un accidente. Puedes dejar que se forme sola, y será la suma de los peores hábitos que toleras, o diseñarla con las herramientas que usó un exesclavo para fundar una nación. Reglas que chocan, decisiones que enseñan, ejemplo personal y ética visible. Ninguna es mágica; todas exigen constancia. La cultura se gana cada día o se pierde cada día."
+        }
+      ],
+      "casos": [
+        {
+          "id": "puertas-amazon",
+          "titulo": "Los escritorios de puerta",
+          "entradilla": "Por qué Amazon trabajaba sobre mesas hechas con puertas viejas.",
+          "cuerpo": "En los primeros años de Amazon, Jeff Bezos necesitaba mesas de trabajo baratas. En lugar de comprar mobiliario de oficina, alguien compró puertas de madera en una ferretería, les atornilló patas y las convirtió en escritorios. La solución era fea y práctica, y con el tiempo se volvió leyenda dentro de la empresa.\n\nLo interesante es que Amazon mantuvo esos escritorios mucho después de poder permitirse cualquier lujo. Los conservó porque servían de símbolo. Cada empleado nuevo veía aquella mesa hecha con una puerta y, tarde o temprano, preguntaba por qué una de las compañías más ricas del mundo trabajaba sobre tablones. La respuesta transmitía el valor que Bezos quería en el centro de todo: la frugalidad. En Amazon no se gasta en cosas que no mejoran la vida del cliente; cada dólar ahorrado en oficina es un dólar para bajar precios o invertir en el servicio.\n\nHorowitz lo señala como caso de manual de 'regla de choque'. El escritorio no ahorraba una cantidad significativa; su valor era pedagógico. Era tan inusual que nadie podía ignorarlo, provocaba la pregunta correcta y la respuesta grababa una prioridad estratégica en la memoria de toda la plantilla.\n\nEs el mismo mecanismo que usó Toussaint con la fidelidad de sus oficiales, en versión corporativa. Un objeto extraño, colocado a la vista, enseña a miles de personas qué valora la empresa sin necesidad de un discurso ni de un cartel motivacional. La cultura entra por los ojos y por los hábitos, no por los folletos. Bezos, de hecho, llegó a crear un premio interno, el 'Door Desk Award', para empleados con buenas ideas de ahorro."
+        },
+        {
+          "id": "enron-valores",
+          "titulo": "Los valores colgados en la pared",
+          "entradilla": "Enron tenía integridad impresa mientras cometía un fraude histórico.",
+          "cuerpo": "Enron era, sobre el papel, un modelo de cultura corporativa. Sus cuatro valores, respeto, integridad, comunicación y excelencia, aparecían en su informe anual, en las paredes de sus oficinas y en un manual entregado a los empleados. Cualquiera que leyera esos documentos habría concluido que trabajaba en una de las empresas más íntegras del país.\n\nLa realidad era la contraria. Mientras proclamaba integridad, Enron montaba uno de los fraudes contables más grandes de la historia: ocultaba pérdidas en sociedades opacas e inflaba beneficios para engañar a inversores y empleados. Cuando el engaño se desplomó, en diciembre de 2001, la compañía quebró, unos 20.000 empleados perdieron su trabajo y muchos sus ahorros, y varios directivos acabaron condenados.\n\nHorowitz usa Enron como el contraejemplo perfecto de su tesis. Los valores escritos no son cultura. La cultura es lo que la gente hace, sobre todo cuando hacerlo bien cuesta dinero o carrera. En Enron, las conductas premiadas eran las que inflaban las cifras, no las que respetaban la verdad; esos fueron los valores reales, por mucho que dijera el póster de la entrada.\n\nHay una lección todavía más incómoda. Colgar valores nobles junto a prácticas corruptas no es neutral: es dañino. Enseña a toda la organización que la empresa dice una cosa y hace otra, y con ello legitima el cinismo. La gente aprende que las palabras son teatro. Por eso Horowitz insiste en que la ética debe volverse explícita en decisiones concretas y visibles. Un valor que no cambia ninguna conducta no solo es inútil: erosiona la confianza que dice defender."
+        }
+      ],
+      "examen": {
+        "preguntas": [
+          {
+            "q": "¿Qué valor grababan los escritorios hechos con puertas viejas en Amazon?",
+            "opciones": [
+              "La innovación tecnológica",
+              "La frugalidad: gastar solo en lo que llega al cliente",
+              "El trabajo en equipo",
+              "La rapidez de ejecución"
+            ],
+            "correcta": 1,
+            "porque": "El escritorio no ahorraba dinero relevante, pero simbolizaba gastar solo en lo que mejora la vida del cliente."
+          },
+          {
+            "q": "¿Qué enseña el caso de Enron sobre los valores escritos?",
+            "opciones": [
+              "Que basta con imprimir buenos valores para tener buena cultura",
+              "Que sus valores funcionaron hasta el final",
+              "Que un lema noble junto a una práctica corrupta es peor que nada, porque enseña que la empresa miente",
+              "Que cayó por no tener valores escritos"
+            ],
+            "correcta": 2,
+            "porque": "Colgar integridad mientras se comete un fraude legitima el cinismo y erosiona la confianza."
+          },
+          {
+            "q": "Según Horowitz, los valores útiles son sobre todo...",
+            "opciones": [
+              "Adjetivos inspiradores como 'íntegro' o 'excelente'",
+              "Verbos que describen conductas observables ligadas a tu negocio",
+              "Listas largas que cubran todas las situaciones",
+              "Frases copiadas de empresas admiradas"
+            ],
+            "correcta": 1,
+            "porque": "Si una regla no cambia ninguna decisión concreta, es pura decoración."
+          },
+          {
+            "q": "¿Cuál es la técnica más potente y la más difícil de fingir?",
+            "opciones": [
+              "Colgar los valores en la pared",
+              "Repartir un manual de valores",
+              "Organizar un taller anual",
+              "Predicar con el ejemplo"
+            ],
+            "correcta": 3,
+            "porque": "La gente no hace lo que dices, hace lo que ve que haces tú."
+          }
+        ],
+        "reflexion": "Resume por qué Horowitz dice que la cultura es una elección y no un accidente, usando alguna de las técnicas del capítulo."
+      }
+    },
+    {
+      "id": "cap-03",
+      "numero": 3,
+      "titulo": "El camino del guerrero",
+      "tesis": "El bushido samurái duró siglos porque no era un credo, sino un conjunto de prácticas. Las virtudes se sostienen cuando se traducen en acciones concretas y cotidianas, no en creencias.",
+      "tarjetas": [
+        {
+          "id": "cap-03-t01",
+          "texto": "Horowitz cambia de continente y de siglo para estudiar el bushido, el código de los samuráis. Le fascina un dato: esa cultura guerrera moldeó Japón durante siglos y su influencia sigue viva hoy. ¿Cómo puede un sistema de valores durar tanto? Su respuesta es la clave del capítulo: el bushido no era un conjunto de creencias que uno profesaba, sino un conjunto de prácticas que uno ejecutaba. Se sostenía en actos, no en fe."
+        },
+        {
+          "id": "cap-03-t02",
+          "texto": "Aquí está la idea central del libro entero. Solemos pensar en los valores como cosas en las que uno cree. El bushido los entendía como cosas que uno hace. El coraje no era una convicción íntima, sino una manera de comportarse bajo el miedo. El honor no era un sentimiento, sino conductas observables. Lo contraintuitivo: las creencias se diluyen con las generaciones, pero las prácticas se transmiten intactas de maestro a discípulo. Por eso el código resistió siglos."
+        },
+        {
+          "id": "cap-03-t03",
+          "texto": "El bushido articulaba virtudes concretas. La sistematización más citada, la de Nitobe Inazo en 1900, enumera siete: rectitud o justicia, coraje, benevolencia, cortesía, sinceridad, honor y lealtad. Ninguna quedaba en abstracto: cada una venía con formas precisas de manifestarla en la vida diaria, desde cómo te dirigías a un superior hasta cómo cumplías una promesa. Horowitz destaca que la fuerza de un valor está en su concreción. Cuanto más claro es el acto que lo representa, más difícil es fingirlo o ignorarlo."
+        },
+        {
+          "id": "cap-03-t04",
+          "texto": "Sorprende que un código de guerreros diera tanto peso a la cortesía. ¿Por qué obsesionarse con los modales si tu oficio es matar? Porque en una sociedad de hombres con dos espadas, la buena educación era literalmente cuestión de vida o muerte: los rituales de respeto evitaban roces que acababan en duelo. Lo contraintuitivo: la cortesía era compasión en acción, una virtud aparentemente blanda que cumplía una función dura. No era adorno, era infraestructura de supervivencia.",
+          "casoId": "cortesia-samurai"
+        },
+        {
+          "id": "cap-03-t05",
+          "texto": "Otra práctica desconcertante: meditar sobre la muerte a diario. El Hagakure lo resume: el camino del samurái se halla en la muerte. El guerrero debía vivir como si ya estuviera muerto, contemplando cada mañana las formas en que podía caer. Lejos del morbo, era una técnica de libertad. Quien ha aceptado su muerte deja de temerla y actúa con claridad. Horowitz ve ahí una enseñanza para cualquier líder: enfrentar lo peor de antemano libera para decidir bien hoy."
+        },
+        {
+          "id": "cap-03-t06",
+          "texto": "La expresión más extrema del código era el seppuku, el suicidio ritual con el que un samurái deshonrado recuperaba su honor. A ojos modernos resulta brutal, pero revela hasta qué punto el honor era una conducta con consecuencias reales, no un adorno. Lo contraintuitivo: cuando fallar tiene un precio tan alto y tan público, el valor deja de ser retórica. Horowitz no propone imitarlo, sino entender su lógica: los valores solo pesan cuando hay algo real en juego al romperlos.",
+          "casoId": "seppuku-honor"
+        },
+        {
+          "id": "cap-03-t07",
+          "texto": "El bushido también reconocía que las virtudes chocan entre sí. La lealtad a tu señor podía contradecir tu sentido de la justicia; el coraje podía enfrentarse a la prudencia. El código no fingía que todo encajaba sin fricción. Al contrario, obligaba al guerrero a sopesar cuál virtud pesaba más en cada situación. Horowitz lo subraya porque las culturas reales viven en esas tensiones: definir tus valores es también decidir cuál gana cuando dos entran en conflicto."
+        },
+        {
+          "id": "cap-03-t08",
+          "texto": "Lo que más impresiona a Horowitz es la durabilidad. El bushido sobrevivió a guerras, cambios de régimen y al fin oficial de la clase samurái en el siglo XIX. Siguió moldeando la ética del trabajo, la empresa y la vida japonesas. La razón, insiste, es que estaba codificado en prácticas repetidas hasta volverse segunda naturaleza. Una creencia se olvida en una generación; un hábito arraigado se hereda. Ahí está el secreto de las culturas que perduran."
+        },
+        {
+          "id": "cap-03-t09",
+          "texto": "La lección del capítulo es sencilla de enunciar y difícil de aplicar: si quieres que un valor sobreviva, conviértelo en una práctica. No basta con creer en la integridad o la excelencia; hay que definir qué se hace exactamente para encarnarlas cada día. El bushido duró siglos porque respondió a esa pregunta con un detalle casi obsesivo. Las empresas que solo enuncian virtudes abstractas las ven evaporarse en cuanto cambian las personas."
+        }
+      ],
+      "casos": [
+        {
+          "id": "cortesia-samurai",
+          "titulo": "Por qué un guerrero cuida los modales",
+          "entradilla": "La cortesía como infraestructura, no como adorno.",
+          "cuerpo": "A primera vista, no hay nada más extraño que un código de guerreros que pone la cortesía en el centro. Los samuráis eran soldados profesionales entrenados para matar, y sin embargo el bushido la convertía en una virtud tan importante como el coraje. En su influyente 'Bushido: el alma de Japón' (1900), Nitobe Inazo la sitúa entre las siete virtudes cardinales. Horowitz se detiene en esta aparente contradicción porque encierra una de sus ideas favoritas.\n\nLa cortesía samurái no era etiqueta hueca. En una sociedad donde cualquier hombre de rango llevaba dos espadas y podía usarlas, una falta de respeto podía escalar hasta un duelo mortal en segundos. Los rituales minuciosos de saludo, de trato, de orden en la conversación, funcionaban como un sistema para evitar la violencia innecesaria. La buena educación era, literalmente, un mecanismo de supervivencia.\n\nPero había algo más profundo. Para el pensamiento samurái, la cortesía era la forma exterior de la compasión: la costumbre de tener presentes los sentimientos de los demás en cada gesto. Un guerrero verdaderamente fuerte no necesitaba humillar a nadie; su dominio de sí se notaba en la consideración con que trataba incluso a inferiores y enemigos.\n\nHorowitz extrae una lección para las organizaciones. A menudo despreciamos las conductas 'blandas', el respeto, la escucha, las formas, como secundarias frente a los resultados. El bushido demuestra lo contrario: esas conductas son infraestructura. Sostienen la confianza que hace posible trabajar juntos bajo presión. Una cultura que cuida cómo se trata la gente entre sí no es débil; ha entendido que el respeto cotidiano previene conflictos que la destruirían desde dentro."
+        },
+        {
+          "id": "seppuku-honor",
+          "titulo": "El honor con consecuencias",
+          "entradilla": "El seppuku y la idea de que un valor solo pesa si romperlo cuesta caro.",
+          "cuerpo": "El seppuku, el suicidio ritual del samurái, es probablemente la práctica del bushido que más choca a la mentalidad contemporánea. Un guerrero caído en deshonra, por una traición, una derrota vergonzosa o un fracaso grave, podía recuperar su honor y el de su familia mediante una muerte ceremonial ejecutada según reglas estrictas. Horowitz no lo trae para admirarlo, sino para explicar una lógica que solemos pasar por alto.\n\nEl seppuku demuestra hasta qué punto el honor era, en aquella cultura, una conducta con consecuencias reales y no una palabra bonita. Fallar no salía gratis. El coste era el más alto imaginable, y además público. La misma mentalidad aparece en el Hagakure, el manual del siglo XVIII que pedía al samurái vivir como si ya estuviera muerto. En un sistema así, el honor deja de ser retórica y se convierte en algo por lo que la gente estructura su vida entera.\n\nAquí está el punto que a Horowitz le interesa. Muchas empresas presumen de valores que no cuestan nada. Dicen valorar la integridad, pero mienten sin consecuencias; dicen valorar la calidad, pero premian a quien recorta por lo bajo. Un valor sin coste al incumplirlo es un valor de mentira. La gente detecta enseguida qué se castiga y qué se tolera, y ajusta su conducta a esa realidad, no al discurso.\n\nLa enseñanza no es imponer castigos brutales, por supuesto. Es entender que los valores solo se vuelven creíbles cuando hay algo en juego al romperlos: una consecuencia visible, coherente y sostenida. Si violar un principio central no cambia nada en tu organización, ese principio no forma parte de tu cultura, por mucho que lo repitas. El bushido lo entendió en su forma más extrema."
+        }
+      ],
+      "examen": {
+        "preguntas": [
+          {
+            "q": "¿Por qué duró siglos el bushido, según Horowitz?",
+            "opciones": [
+              "Porque era un conjunto de creencias muy convincentes",
+              "Porque era un conjunto de prácticas que se ejecutaban, no de creencias que se profesaban",
+              "Porque un gobierno lo imponía por ley",
+              "Porque estaba escrito en un único libro sagrado"
+            ],
+            "correcta": 1,
+            "porque": "Las creencias se diluyen con las generaciones, pero las prácticas se transmiten intactas de maestro a discípulo."
+          },
+          {
+            "q": "¿Por qué un código de guerreros daba tanto peso a la cortesía?",
+            "opciones": [
+              "Porque era un adorno decorativo sin función",
+              "Para impresionar a los nobles",
+              "Porque los rituales de respeto evitaban duelos mortales y eran compasión en acción",
+              "Porque lo exigía la religión"
+            ],
+            "correcta": 2,
+            "porque": "En una sociedad de hombres armados, la buena educación era infraestructura de supervivencia."
+          },
+          {
+            "q": "¿Para qué servía meditar sobre la muerte a diario (Hagakure)?",
+            "opciones": [
+              "Para cultivar el morbo y el miedo",
+              "Para actuar con claridad al dejar de temer la muerte",
+              "Para justificar la cobardía",
+              "Para evitar cualquier riesgo"
+            ],
+            "correcta": 1,
+            "porque": "Quien ha aceptado su muerte deja de temerla y decide con libertad."
+          },
+          {
+            "q": "¿Qué demuestra la práctica del seppuku?",
+            "opciones": [
+              "Que el honor era solo una palabra bonita",
+              "Que los samuráis despreciaban la vida",
+              "Que las virtudes daban igual en la práctica",
+              "Que un valor solo pesa de verdad cuando romperlo tiene un precio real"
+            ],
+            "correcta": 3,
+            "porque": "Cuando fallar tiene un coste alto y público, el valor deja de ser retórica."
+          }
+        ],
+        "reflexion": "Explica con tus palabras la diferencia entre un valor que se cree y un valor que se practica."
+      }
+    },
+    {
+      "id": "cap-04",
+      "numero": 4,
+      "titulo": "El bushido en la práctica",
+      "tesis": "Para que una virtud dure, debe convertirse en una práctica concreta, memorable, ligada a tu negocio y respaldada por consecuencias. Los valores abstractos no cambian ninguna conducta.",
+      "tarjetas": [
+        {
+          "id": "cap-04-t01",
+          "texto": "Del código samurái, Horowitz saca reglas prácticas para diseñar valores que de verdad funcionen. La pregunta que guía el capítulo: cómo evitar que tus valores acaben como los de tantas empresas, bonitos, olvidados e ignorados. La respuesta pasa por imitar lo que hizo el bushido: no enunciar creencias, sino definir prácticas. Un valor útil se puede ejecutar, se puede observar y se puede reconocer cuando alguien lo cumple o lo incumple."
+        },
+        {
+          "id": "cap-04-t02",
+          "texto": "El primer requisito: que un valor sea accionable. 'Ser honesto' no dice qué hacer; es un deseo, no una instrucción. Compáralo con una regla como 'si no vas a cumplir un plazo, avisa en cuanto lo sepas, no el día de la entrega'. La segunda cambia conductas reales porque describe un acto concreto. Horowitz recomienda formular cada valor como algo que se puede hacer o no hacer hoy, en una situación identificable.",
+          "casoId": "netflix-candor"
+        },
+        {
+          "id": "cap-04-t03",
+          "texto": "Segundo requisito: el valor debe conectar con tu negocio concreto. Los valores genéricos que servirían para cualquier empresa no sirven para ninguna. Una compañía de seguridad informática necesitará una cultura obsesionada con la desconfianza y la verificación; una de diseño, con el detalle y el gusto. Copiar la lista de valores de otra empresa es como ponerse el uniforme de un ejército ajeno. La cultura tiene que reflejar lo que tu estrategia exige para ganar."
+        },
+        {
+          "id": "cap-04-t04",
+          "texto": "Tercero: el valor debe ser memorable, y a veces eso exige que resulte chocante. Un principio que nadie recuerda no gobierna ninguna decisión. Por eso funcionan las formulaciones extremas o contraintuitivas, las que obligan a detenerse y preguntar por qué. Horowitz vuelve a la regla de choque: si tu valor suena razonable y previsible, se pierde en el ruido; si sorprende, se queda. Lo cómodo se olvida; lo incómodo se comenta y se recuerda."
+        },
+        {
+          "id": "cap-04-t05",
+          "texto": "Cuarto: hay que decidir qué virtud gana cuando dos chocan. El bushido ya sabía que la lealtad y la justicia pueden enfrentarse. En una empresa se contradicen a menudo la velocidad y la calidad, la transparencia y la discreción, la ambición y la honestidad. Una cultura seria no finge que todo cabe: establece jerarquías. Horowitz pide a los líderes que digan en voz alta cuál valor pesa más en los dilemas típicos de su sector, antes de que lleguen.",
+          "casoId": "facebook-lema"
+        },
+        {
+          "id": "cap-04-t06",
+          "texto": "Ningún valor sobrevive si el líder no lo encarna, igual que el maestro samurái enseñaba con su conducta. Horowitz insiste en que la cultura se aprende por imitación, no por memorización. Si predicas austeridad y derrochas, si exiges verdad y matas al mensajero, tus prácticas reales sustituyen a las declaradas. La gente calibra el valor auténtico observando qué haces bajo presión, no leyendo el manual. El ejemplo del jefe es la práctica que más pesa."
+        },
+        {
+          "id": "cap-04-t07",
+          "texto": "Como el honor samurái, un valor necesita consecuencias para ser creíble. Si cumplirlo no se reconoce y romperlo no cuesta nada, deja de gobernar. Eso implica premiar visiblemente a quien lo encarna, aunque incomode, y actuar cuando alguien lo viola, aunque sea brillante. Lo contraintuitivo: el mensaje más potente sobre tu cultura es cómo tratas a la estrella que consigue resultados pisoteando tus principios. Ahí se ve si tus valores existen de verdad."
+        },
+        {
+          "id": "cap-04-t08",
+          "texto": "Por último, la repetición. El bushido no se enseñaba una vez; se practicaba a diario hasta volverse instinto. Una empresa no fija su cultura con un taller anual ni con un correo del fundador. La fija repitiendo las mismas conductas en mil decisiones pequeñas, hasta que dejan de necesitar recordatorio. La cultura, dice Horowitz, es un hábito colectivo. Y los hábitos no se declaran: se construyen a fuerza de repetición constante y coherente."
+        },
+        {
+          "id": "cap-04-t09",
+          "texto": "El resumen práctico cabe en una lista: haz tus valores accionables, ligados a tu negocio, memorables, jerarquizados cuando choquen, vividos por el líder, respaldados por consecuencias y repetidos hasta el cansancio. Ninguno de esos pasos es glamuroso, y todos exigen disciplina sostenida. Pero es la diferencia entre una cultura que dura siglos, como la samurái, y una que se evapora en cuanto cambia el organigrama. Los valores se hacen; no se anuncian."
+        }
+      ],
+      "casos": [
+        {
+          "id": "netflix-candor",
+          "titulo": "Valores que se pueden ejecutar",
+          "entradilla": "Cómo Netflix traduce sus principios en conductas concretas.",
+          "cuerpo": "Netflix es uno de los ejemplos que mejor ilustran la diferencia entre un valor declarado y un valor accionable. Hacia 2009, la empresa publicó un documento de cultura, el célebre 'culture deck', que Reed Hastings difundió abiertamente y que fue visto millones de veces. En lugar de colgar palabras abstractas como 'excelencia' o 'respeto', cada principio venía traducido en conductas concretas que cualquiera podía ejecutar o reconocer.\n\nUno de sus pilares es la franqueza. Pero Netflix no se limita a pedir 'honestidad'. La define en actos: se espera que los empleados den y reciban crítica directa, que digan a la cara lo que dirían a las espaldas, que compartan sus desacuerdos en lugar de guardárselos. Otro principio, la libertad con responsabilidad, se concreta en reglas como la ausencia de una política formal de vacaciones o de gastos, sustituida por una guía simple: actúa en el mejor interés de la empresa, como lo harías con tu propio dinero.\n\nHorowitz valora este enfoque porque cumple varios de sus requisitos a la vez. Los valores son accionables: describen qué hacer en una situación real. Están ligados al negocio de Netflix, que necesita adaptarse rápido y depende de gente muy autónoma. Y son memorables, a veces incómodos, porque rompen con lo que se hace en la mayoría de las empresas.\n\nLo esencial es que estos principios cambian decisiones. Un empleado que duda de si dar una crítica dura tiene una respuesta clara; uno que no sabe si un gasto está justificado, también. Ese es el examen de un valor verdadero: si no altera ninguna conducta concreta, no es un valor, es un adorno. Netflix convirtió sus creencias en prácticas, que es exactamente lo que hizo durar al bushido."
+        },
+        {
+          "id": "facebook-lema",
+          "titulo": "Cuando un lema empieza a estorbar",
+          "entradilla": "Facebook cambió 'muévete rápido y rompe cosas' cuando el valor generó demasiado conflicto.",
+          "cuerpo": "Durante sus primeros años, Facebook resumió su cultura en una frase que se hizo famosa en todo el sector: 'muévete rápido y rompe cosas' (move fast and break things). El lema tenía sentido para una empresa joven que necesitaba iterar a toda velocidad y prefería equivocarse rápido antes que quedarse quieta. Era accionable, memorable y estaba ligado a su estrategia. Cumplía casi todos los requisitos de un buen valor.\n\nEl problema llegó con la escala. A medida que la plataforma crecía y miles de millones de personas dependían de ella, 'romper cosas' dejó de ser un coste asumible. Cada avería afectaba a más usuarios y a más negocio. La velocidad, elevada a valor supremo, empezaba a chocar de frente con la fiabilidad, otra cosa que la empresa necesitaba con urgencia. Dos virtudes entraban en conflicto.\n\nHacia 2014, en su conferencia de desarrolladores F8, Facebook reformuló el lema como 'muévete rápido con una infraestructura estable' (move fast with stable infrastructure). El cambio parece menor, pero encierra la lección que a Horowitz le interesa: una cultura seria no finge que todos sus valores conviven sin fricción. Cuando dos principios chocan, hay que decidir cuál pesa más, y esa decisión puede cambiar con el tiempo y el tamaño de la empresa.\n\nEl caso enseña dos cosas. Primera, que los valores no son eternos: sirven a una estrategia, y cuando la estrategia madura, algunos deben ajustarse. Segunda, que reconocer la tensión entre virtudes es parte del trabajo de diseñar una cultura. El bushido ya sabía que la lealtad podía enfrentarse a la justicia. Facebook descubrió que la velocidad podía enfrentarse a la estabilidad, y tuvo la honestidad de recalibrar en voz alta."
+        }
+      ],
+      "examen": {
+        "preguntas": [
+          {
+            "q": "¿Cuál de estas formulaciones es un valor accionable?",
+            "opciones": [
+              "'Ser honesto'",
+              "'Si no vas a cumplir un plazo, avisa en cuanto lo sepas, no el día de la entrega'",
+              "'La excelencia'",
+              "'Respeto y comunicación'"
+            ],
+            "correcta": 1,
+            "porque": "Un valor útil describe un acto concreto que se puede hacer o no hacer hoy, en una situación identificable."
+          },
+          {
+            "q": "¿Cómo concreta Netflix el principio de libertad con responsabilidad?",
+            "opciones": [
+              "Con controles estrictos de cada gasto",
+              "Con una política formal y detallada de vacaciones",
+              "Prohibiendo las críticas directas entre empleados",
+              "Sin política formal de vacaciones ni gastos, guiándose por el mejor interés de la empresa"
+            ],
+            "correcta": 3,
+            "porque": "El principio se traduce en una conducta concreta que cualquiera puede ejecutar y reconocer."
+          },
+          {
+            "q": "¿Por qué cambió Facebook el lema 'muévete rápido y rompe cosas'?",
+            "opciones": [
+              "Porque el lema no era memorable",
+              "Porque, al crecer, la velocidad empezó a chocar con la fiabilidad que la empresa necesitaba",
+              "Porque copiaba a otra empresa",
+              "Porque nunca sirvió a su estrategia"
+            ],
+            "correcta": 1,
+            "porque": "Cuando dos virtudes chocan hay que decidir cuál pesa más, y esa decisión puede cambiar con el tamaño de la empresa."
+          },
+          {
+            "q": "¿Cuál es el mensaje más potente sobre tu cultura?",
+            "opciones": [
+              "El taller anual de valores",
+              "El correo del fundador",
+              "El cartel de la entrada",
+              "Cómo tratas a la estrella que consigue resultados pisoteando tus principios"
+            ],
+            "correcta": 3,
+            "porque": "Ahí se ve si tus valores existen de verdad o son decoración."
+          }
+        ],
+        "reflexion": "Enumera con tus palabras qué requisitos debe cumplir un valor para que de verdad cambie conductas."
+      }
+    },
+    {
+      "id": "cap-05",
+      "numero": 5,
+      "titulo": "Shaka Senghor: reglas para el respeto",
+      "tesis": "En la cárcel, la cultura no escrita gobierna con más fuerza que cualquier norma oficial. La historia de Shaka Senghor muestra cómo un entorno moldea conductas y cómo un líder puede reescribir ese código.",
+      "tarjetas": [
+        {
+          "id": "cap-05-t01",
+          "texto": "Horowitz busca a Shaka Senghor para entender una cultura en su forma más pura y despiadada: la de la cárcel. Senghor entró en prisión con diecinueve años, condenado por un homicidio en Michigan, y pasó cerca de dos décadas dentro, unos siete años en aislamiento. Salió convertido en escritor y activista de la reforma penal, autor de 'Writing My Wrongs' (2016). Entre medias vivió, obedeció y llegó a dirigir uno de los sistemas culturales más estrictos que existen."
+        },
+        {
+          "id": "cap-05-t02",
+          "texto": "Lo primero que aprendió Senghor: en la cárcel manda la cultura no escrita. Existen reglas oficiales, guardias y reglamentos, pero la conducta real la dictan los códigos entre presos. Esos códigos no están en ningún papel; se transmiten de boca en boca y se hacen cumplir con dureza. Horowitz lo usa como caso extremo de una verdad general: en cualquier organización, la cultura que de verdad gobierna casi nunca coincide con el manual colgado en la pared."
+        },
+        {
+          "id": "cap-05-t03",
+          "texto": "Nada más llegar, un preso veterano tomó a Senghor bajo su tutela y le explicó las reglas de supervivencia. Eran precisas y aparentemente arbitrarias: con quién sentarse, qué mirar, qué no aceptar jamás, cómo responder a una ofensa. Ese aprendizaje no era opcional; ignorarlo significaba convertirse en víctima. Horowitz señala que así se transmite toda cultura fuerte: alguien que ya está dentro te enseña los códigos, y tú los interiorizas antes de entender del todo por qué existen.",
+          "casoId": "escuela-carcel"
+        },
+        {
+          "id": "cap-05-t04",
+          "texto": "El código giraba en torno al respeto. Una falta que fuera parecería trivial, una mirada, un roce, una palabra, dentro exigía respuesta, a menudo violenta. Visto desde fuera parece pura brutalidad irracional. Senghor le explica a Horowitz su lógica: en un entorno sin ley donde la debilidad se castiga, la reputación de no dejar pasar una ofensa es lo único que te protege. Lo contraintuitivo: la conducta extrema tenía una función. Las culturas se entienden cuando descubres qué problema resuelven."
+        },
+        {
+          "id": "cap-05-t05",
+          "texto": "De ahí una idea que Horowitz repite: la cultura la moldea el entorno. Las reglas de la cárcel no eran caprichosas; respondían a un mundo de escasez, miedo y ausencia de justicia formal. Cambia el entorno y cambiarán las conductas que tienen sentido. Esto importa para cualquier líder: antes de juzgar una cultura como buena o mala, conviene preguntarse a qué condiciones responde. Muchas conductas 'tóxicas' son adaptaciones racionales a incentivos torcidos que alguien puso ahí."
+        },
+        {
+          "id": "cap-05-t06",
+          "texto": "Con los años, Senghor ascendió en la jerarquía interna y llegó a liderar a otros presos. Descubrió entonces el otro lado del poder cultural: como líder, sus decisiones fijaban las reglas que los demás seguirían. Lo que él castigaba o toleraba se convertía en norma para todo su grupo. Horowitz aprovecha para recordar que la cultura fluye desde quien manda, incluso en los entornos más informales. El que dirige no solo cumple el código: lo escribe con cada acto."
+        },
+        {
+          "id": "cap-05-t07",
+          "texto": "El giro llegó en el aislamiento. Encerrado años en una celda, Senghor empezó a leer, a escribir y a examinar la lógica que había gobernado su vida. Un mensaje de su hijo y algún gesto inesperado de trato humano lo obligaron a mirarse por dentro. Comprendió que el código que lo había mantenido vivo también lo estaba destruyendo. Lo contraintuitivo: decidió cambiar de conducta, no de opiniones. La transformación empezó por lo que hacía, no por lo que creía.",
+          "casoId": "giro-senghor"
+        },
+        {
+          "id": "cap-05-t08",
+          "texto": "Transformarse a sí mismo fue solo el principio; después Senghor intentó cambiar la cultura a su alrededor. Como figura respetada, empezó a resolver conflictos sin recurrir al reflejo violento, a mediar en vez de escalar. Al principio muchos lo leyeron como debilidad. Con el tiempo, su ejemplo abrió espacio para otra forma de convivir. Horowitz lo presenta como prueba de que incluso la cultura más rígida se puede reescribir, pero solo desde dentro y solo con conductas, no con sermones."
+        },
+        {
+          "id": "cap-05-t09",
+          "texto": "La historia de Senghor condensa la tesis del libro en un entorno donde equivocarse se paga con sangre. La cultura real es la que la gente practica, no la que figura en el reglamento. Se aprende por imitación de los veteranos, se sostiene por consecuencias y responde siempre a un entorno concreto. Y se puede cambiar, aunque cueste, cuando alguien con autoridad decide encarnar conductas nuevas. Lo que haces, insiste Horowitz, acaba siendo quien eres, para bien y para mal."
+        }
+      ],
+      "casos": [
+        {
+          "id": "escuela-carcel",
+          "titulo": "La primera lección",
+          "entradilla": "Cómo un preso veterano enseñó a Senghor las reglas invisibles.",
+          "cuerpo": "Cuando Shaka Senghor entró en prisión, con diecinueve años y una condena por homicidio en Michigan, no sabía leer el mundo en el que acababa de caer. Ese mundo tenía sus propias leyes, invisibles para un recién llegado y mucho más determinantes que el reglamento oficial de la institución. Un preso veterano se encargó de enseñárselas.\n\nLas lecciones eran concretas y no admitían dudas. Con quién podía sentarse a comer y con quién no. A quién mirar a los ojos y a quién no. Qué favores no aceptar jamás, porque cobrarían un precio impensable. Cómo reaccionar ante una ofensa para no quedar marcado como presa fácil. Cada regla parecía arbitraria, pero todas juntas formaban un sistema coherente cuyo objetivo era la supervivencia.\n\nSenghor no tuvo que creer en esas reglas para empezar a obedecerlas. Las interiorizó porque ignorarlas significaba peligro inmediato, y solo con el tiempo entendió la lógica que las sostenía. Horowitz subraya que así se transmite cualquier cultura fuerte. Nadie te entrega un documento de valores el primer día; alguien que ya está dentro te muestra cómo se hacen las cosas, y tú copias esas conductas hasta que se vuelven automáticas.\n\nEl episodio ilustra por qué el manual corporativo casi nunca describe la cultura verdadera de una empresa. La cultura real es la que aprende un empleado nuevo observando a los veteranos: qué se puede decir y qué no, cómo se trata a quien comete un error, a quién se escucha de verdad. Esas lecciones no escritas moldean la conducta mucho más que cualquier lista de valores. En la cárcel se ve sin adornos, porque el precio de no aprenderlas es brutal."
+        },
+        {
+          "id": "giro-senghor",
+          "titulo": "El cambio empezó por los actos",
+          "entradilla": "Senghor se transformó cambiando su conducta, no primero sus ideas.",
+          "cuerpo": "Durante años, el código de la cárcel mantuvo vivo a Shaka Senghor. Responder a cada ofensa, no mostrar nunca debilidad, imponer respeto por la fuerza: esas conductas eran su armadura en un entorno donde bajarla podía ser mortal. El mismo código que lo protegía lo estaba convirtiendo, sin embargo, en alguien cada vez más atrapado en la violencia.\n\nEl cambio no llegó en un momento dramático, sino en el lugar más aislado posible: años de confinamiento en solitario. Encerrado casi sin contacto humano, Senghor empezó a leer y a escribir. Se enfrentó a preguntas que antes no había tenido tiempo ni espacio de hacerse. Un mensaje de su hijo, que le pedía cuentas por el crimen que lo había llevado allí, y algún gesto inesperado de trato humano en un sistema deshumanizado, lo empujaron a mirarse por dentro.\n\nLo que Horowitz destaca de esta transformación es su mecánica. Senghor no cambió primero de creencias para después cambiar de conducta. Empezó por los actos: dejó de responder de forma automática a las provocaciones, escogió mediar en vez de escalar, se comportó de otra manera aunque todavía sintiera los viejos impulsos. La nueva identidad vino después, construida sobre esas conductas repetidas.\n\nEs exactamente la tesis del libro puesta a prueba en las condiciones más extremas. No te vuelves otra persona convenciéndote con argumentos; te vuelves otra persona haciendo cosas distintas hasta que dejan de costarte. Senghor salió de prisión convertido en escritor y en una voz de la reforma penal, y contó su historia en 'Writing My Wrongs' (2016). No adoptó ideas nuevas en abstracto: cambió lo que hacía cada día, empezando dentro de una celda de aislamiento. Lo que haces termina siendo quien eres."
+        }
+      ],
+      "examen": {
+        "preguntas": [
+          {
+            "q": "En la cárcel, ¿quién dicta la conducta real de los presos?",
+            "opciones": [
+              "El reglamento oficial y los guardias",
+              "La cultura no escrita, los códigos que se transmiten entre presos",
+              "La dirección de la prisión",
+              "Las leyes del estado de Michigan"
+            ],
+            "correcta": 1,
+            "porque": "La cultura que gobierna casi nunca coincide con el manual colgado en la pared."
+          },
+          {
+            "q": "¿Qué le explica Senghor a Horowitz sobre responder con violencia a una ofensa mínima?",
+            "opciones": [
+              "Que era pura brutalidad irracional sin lógica",
+              "Que servía solo para divertirse",
+              "Que tenía una función: en un entorno sin ley, la reputación de no dejar pasar una ofensa protegía",
+              "Que la imponían los guardias"
+            ],
+            "correcta": 2,
+            "porque": "Las culturas se entienden cuando descubres qué problema resuelven."
+          },
+          {
+            "q": "¿Cómo empezó la transformación de Senghor en el aislamiento?",
+            "opciones": [
+              "Cambiando primero sus opiniones y creencias",
+              "Cambiando su conducta antes que sus ideas",
+              "Recibiendo un nuevo reglamento de la prisión",
+              "Solo al salir en libertad"
+            ],
+            "correcta": 1,
+            "porque": "La transformación empezó por lo que hacía, no por lo que creía."
+          },
+          {
+            "q": "Al ascender y liderar a otros presos, ¿qué descubrió Senghor?",
+            "opciones": [
+              "Que el líder solo cumple el código, no lo escribe",
+              "Que la cultura no depende de quien manda",
+              "Que los guardias fijaban todas las reglas",
+              "Que lo que él castigaba o toleraba se convertía en norma para su grupo"
+            ],
+            "correcta": 3,
+            "porque": "La cultura fluye desde quien manda, incluso en los entornos más informales."
+          }
+        ],
+        "reflexion": "Con tus palabras, explica por qué la cultura real de un lugar rara vez es la que figura en su reglamento."
+      }
+    },
+    {
+      "id": "cap-06",
+      "numero": 6,
+      "titulo": "Shaka Senghor aplicado",
+      "tesis": "Las culturas responden a los incentivos del entorno; para cambiar la conducta, cambia las condiciones y lidera desde cualquier posición. La historia de Senghor traducida al management.",
+      "tarjetas": [
+        {
+          "id": "cap-06-t01",
+          "texto": "Horowitz extrae de la experiencia de Senghor lecciones directas para dirigir empresas. Puede parecer un salto enorme, de una prisión a una startup, pero el mecanismo cultural es el mismo. La gente adopta las conductas que su entorno premia y castiga, aprende de los veteranos y responde a los incentivos reales, no a los declarados. Entender eso permite diagnosticar por qué una cultura se ha torcido y qué haría falta para enderezarla."
+        },
+        {
+          "id": "cap-06-t02",
+          "texto": "La primera lección: casi ninguna cultura tóxica lo es por maldad. Suele ser una respuesta racional a incentivos mal puestos. Si premias solo el resultado a corto plazo, tu gente ocultará problemas y quemará el futuro. Si castigas al que trae malas noticias, dejarás de recibirlas. Lo contraintuitivo: antes de culpar a las personas, mira el sistema. ¿Qué conducta recompensa de verdad tu empresa, aunque prediques la contraria? La respuesta suele explicarlo todo."
+        },
+        {
+          "id": "cap-06-t03",
+          "texto": "De ahí se sigue que para cambiar conductas hay que cambiar el entorno, no repetir consignas. Si quieres que la gente colabore, deja de premiar solo los logros individuales. Si quieres honestidad sobre los errores, recompensa a quien los saca a la luz a tiempo. Las reglas de la cárcel tenían sentido en su contexto; cambia el contexto y cambiarán las conductas sensatas. Rediseñar incentivos es más lento y menos vistoso que un discurso, pero es lo único que funciona.",
+          "casoId": "wells-fargo"
+        },
+        {
+          "id": "cap-06-t04",
+          "texto": "Segunda lección: se puede liderar la cultura desde cualquier posición, no solo desde la cúpula. Senghor influyó en su entorno mucho antes de tener un cargo, por cómo se comportaba y qué toleraba a su alrededor. En una empresa ocurre igual: un mando intermedio o incluso un empleado sin galones marca el tono de su equipo con su conducta diaria. La cultura no es solo cosa del fundador. Cada persona con influencia sobre otras la está escribiendo un poco."
+        },
+        {
+          "id": "cap-06-t05",
+          "texto": "Horowitz advierte sobre las subculturas. Una empresa grande casi nunca tiene una sola cultura; tiene muchas, una por equipo, y algunas pueden contradecir por completo los valores oficiales. Ventas puede vivir por reglas opuestas a las de ingeniería. En la cárcel, cada bloque tenía sus códigos. El líder que cree que su cultura declarada gobierna en todas partes se engaña. Hay que bajar al terreno y ver qué se practica de verdad en cada rincón."
+        },
+        {
+          "id": "cap-06-t06",
+          "texto": "Otra enseñanza: entender antes de juzgar. Cuando Senghor le explica a Horowitz por qué una ofensa mínima exigía respuesta violenta, la conducta deja de parecer absurda y revela su lógica. Un líder que ve una práctica extraña en su empresa debería preguntar qué problema resuelve antes de prohibirla. A veces esa conducta protege algo importante que nadie ha sabido nombrar. Cambiar una cultura sin entenderla primero suele romper cosas valiosas junto a las malas."
+        },
+        {
+          "id": "cap-06-t07",
+          "texto": "La historia de Senghor deja un mensaje esperanzador y exigente a la vez: hasta la cultura más dura se puede transformar, pero no con anuncios. Él cambió su entorno cambiando primero su propia conducta de forma sostenida, aguantando que al principio lo tomaran por débil. En una empresa, revertir una cultura enferma exige esa misma paciencia: nuevas conductas repetidas por los líderes hasta que se contagian. No hay atajo retórico. La cultura se reescribe acto a acto.",
+          "casoId": "uber-cambio"
+        },
+        {
+          "id": "cap-06-t08",
+          "texto": "Como en la cárcel, las consecuencias tienen que ser coherentes. Si el código dice una cosa pero se aplica según la cara del infractor, deja de gobernar y la gente aprende que todo es negociable. Lo contraintuitivo: la coherencia importa más que la severidad. Un principio moderado aplicado siempre pesa más que uno duro aplicado a ratos. La arbitrariedad destruye cualquier cultura, porque enseña que lo que manda no son las reglas, sino los favores."
+        },
+        {
+          "id": "cap-06-t09",
+          "texto": "El capítulo cierra uniendo los hilos. La cultura es la respuesta de un grupo a su entorno; se lidera desde cualquier posición; se fragmenta en subculturas; se entiende preguntando qué problema resuelve; y se cambia rediseñando incentivos y conductas, no repartiendo eslóganes. La cárcel es un laboratorio brutal donde todo esto se ve sin maquillaje. Si funciona allí, dice Horowitz, funciona en cualquier oficina. Lo que tu gente hace de verdad es, otra vez, quien tu empresa es."
+        }
+      ],
+      "casos": [
+        {
+          "id": "wells-fargo",
+          "titulo": "Las cuentas que nadie pidió",
+          "entradilla": "Cómo unos incentivos torcidos crearon un fraude masivo en Wells Fargo.",
+          "cuerpo": "Durante años, el banco Wells Fargo presumió de una cultura centrada en el cliente y en la venta cruzada de productos. El problema es que, por debajo del discurso, había un sistema de incentivos que apuntaba en otra dirección. Se presionaba a los empleados de las oficinas con objetivos de ventas muy agresivos, y su empleo y sus bonus dependían de cumplirlos.\n\nLa gente respondió a los incentivos reales, no a los valores del folleto. Para alcanzar cuotas imposibles, miles de empleados empezaron a abrir cuentas y tarjetas que los clientes nunca habían solicitado, a veces usando sus datos sin permiso. Con el tiempo se destaparon millones de cuentas falsas. Cuando el escándalo estalló en 2016, el banco pagó 185 millones de dólares en el acuerdo inicial, despidió a unos 5.300 empleados y sufrió un golpe reputacional del que tardó años en recuperarse. Las multas posteriores acabaron siendo mucho mayores.\n\nHorowitz usaría este caso para ilustrar una de sus tesis centrales sobre Senghor: casi ninguna cultura tóxica lo es por maldad de las personas, sino por incentivos mal puestos. Los empleados de Wells Fargo no eran peores que los de otros bancos. Estaban dentro de un sistema que premiaba una conducta concreta, abrir cuentas como fuera, y castigaba no cumplir. La cultura real fue la que dictaban esos premios y castigos, no la que decían los valores oficiales.\n\nLa lección práctica es incómoda. Si quieres cambiar la conducta de tu gente, no basta con repetir consignas ni con colgar más carteles de integridad. Hay que mirar qué está recompensando de verdad el sistema. Mientras los incentivos empujen hacia el atajo, la gente tomará el atajo, por muy noble que suene el manual. Cambia los incentivos y cambiará la conducta."
+        },
+        {
+          "id": "uber-cambio",
+          "titulo": "Reescribir una cultura desde dentro",
+          "entradilla": "La crisis cultural de Uber y el largo trabajo de enderezarla.",
+          "cuerpo": "Uber creció a una velocidad asombrosa impulsada por una cultura muy agresiva: ganar a cualquier precio, saltarse obstáculos, imponerse sobre reguladores y rivales. Esa energía le dio una ventaja brutal en sus primeros años, pero también sembró prácticas que acabarían pasando factura. La empresa optimizó ciertos valores hasta el extremo, sin apenas contrapesos.\n\nEn febrero de 2017, una ingeniera llamada Susan Fowler publicó en su blog un relato detallado del acoso sexual y la disfunción que había vivido dentro de la empresa. El texto se hizo viral y desató una crisis en cadena: investigaciones internas, dimisiones, escándalos encadenados y, en junio de 2017, la salida de su fundador y consejero delegado, Travis Kalanick. Quedó claro que la cultura que había impulsado el crecimiento también había producido abusos serios.\n\nLo que vino después ilustra la lección que Horowitz extrae de Senghor: una cultura dañada se puede reescribir, pero no con un comunicado. Uber trajo nueva dirección, revisó a fondo sus valores y tuvo que sostener conductas distintas de forma repetida durante mucho tiempo para que el cambio calara. No bastó con anunciar principios nuevos; hubo que demostrarlos en decisiones concretas, una y otra vez, hasta que la organización empezó a creerlos.\n\nEl caso muestra dos cosas. Primera, que ningún valor es bueno o malo en abstracto: la misma determinación que hizo grande a Uber, llevada al extremo y sin límites, se volvió contra la empresa. Segunda, que transformar una cultura es lento y costoso, porque hay que cambiar hábitos arraigados, no opiniones. Como Senghor descubrió en la cárcel, el cambio real empieza por lo que la gente hace de forma sostenida, no por lo que se proclama."
+        }
+      ],
+      "examen": {
+        "preguntas": [
+          {
+            "q": "Según la lección que Horowitz extrae de Senghor, casi ninguna cultura tóxica lo es por...",
+            "opciones": [
+              "Maldad de las personas; suele ser una respuesta racional a incentivos mal puestos",
+              "Falta de carteles de integridad",
+              "Falta de talento en la plantilla",
+              "Mala suerte"
+            ],
+            "correcta": 0,
+            "porque": "Antes de culpar a las personas conviene mirar qué conducta recompensa de verdad el sistema."
+          },
+          {
+            "q": "¿Qué provocó el fraude de las cuentas falsas en Wells Fargo?",
+            "opciones": [
+              "Que sus empleados fueran peores que los de otros bancos",
+              "Objetivos de ventas muy agresivos de los que dependían el empleo y los bonus",
+              "La falta de valores escritos",
+              "Un simple fallo informático"
+            ],
+            "correcta": 1,
+            "porque": "La gente respondió a los incentivos reales, no a los valores del folleto."
+          },
+          {
+            "q": "¿Desde dónde se puede liderar la cultura?",
+            "opciones": [
+              "Solo desde la cúpula o el fundador",
+              "Solo con un cargo formal",
+              "Desde cualquier posición, mediante la conducta diaria",
+              "Solo mediante discursos"
+            ],
+            "correcta": 2,
+            "porque": "Senghor influyó en su entorno mucho antes de tener un cargo, por cómo se comportaba."
+          },
+          {
+            "q": "En las consecuencias de una cultura, ¿qué importa más?",
+            "opciones": [
+              "La severidad del castigo",
+              "La cara del infractor",
+              "La rapidez de la sanción",
+              "La coherencia: un principio moderado aplicado siempre pesa más que uno duro aplicado a ratos"
+            ],
+            "correcta": 3,
+            "porque": "La arbitrariedad destruye cualquier cultura porque enseña que mandan los favores, no las reglas."
+          }
+        ],
+        "reflexion": "Explica con tus palabras por qué cambiar los incentivos es más eficaz que repetir consignas para cambiar una conducta."
+      }
+    },
+    {
+      "id": "cap-07",
+      "numero": 7,
+      "titulo": "Genghis Khan, maestro de la inclusión",
+      "tesis": "Genghis Khan construyó el mayor imperio de la historia gracias a la meritocracia y la inclusión: promovía por talento, no por linaje, integraba a los pueblos conquistados y absorbía su conocimiento. La inclusión fue una ventaja estratégica, no un gesto moral.",
+      "tarjetas": [
+        {
+          "id": "cap-07-t01",
+          "texto": "El cuarto maestro cultural de Horowitz es Genghis Khan, que construyó el mayor imperio terrestre contiguo de la historia. Solemos recordarlo como un conquistador sanguinario, pero Horowitz se fija en otra cosa: fue un genio de la inclusión. Lo contraintuitivo: su ventaja decisiva no fue la crueldad, que compartía con muchos, sino su capacidad de integrar pueblos, talentos e ideas de todos los lugares que conquistaba. Unió tribus enfrentadas y las convirtió en una fuerza imparable."
+        },
+        {
+          "id": "cap-07-t02",
+          "texto": "Sus valores nacieron de su biografía. Temujin, el futuro Genghis, creció en la pobreza extrema: tras el envenenamiento de su padre, su clan abandonó a la familia a su suerte. Esa experiencia le enseñó que el linaje no medía el valor de una persona. Cuando llegó al poder, rompió con la costumbre de repartir cargos por nacimiento y los otorgó por mérito y lealtad. Horowitz recuerda que las culturas suelen brotar de las heridas de quien las funda."
+        },
+        {
+          "id": "cap-07-t03",
+          "texto": "La meritocracia fue el motor del imperio. En un mundo donde el mando se heredaba, Genghis ascendía a pastores y soldados rasos a general si demostraban capacidad. La lealtad y el desempeño abrían cualquier puerta; la sangre, ninguna por sí sola. Esto le dio un ejército mucho más competente que los de sus rivales, dirigidos por nobles mediocres. Horowitz lo señala como lección atemporal: la organización que promueve por talento y no por origen acumula una ventaja que crece con los años."
+        },
+        {
+          "id": "cap-07-t04",
+          "texto": "Una historia lo resume. En una batalla hacia 1201, un arquero enemigo abatió el caballo de Genghis de un disparo. Tras vencer, Genghis preguntó quién había hecho aquel tiro tan certero. El soldado capturado lo admitió sin miedo, asumiendo que lo matarían. En vez de ejecutarlo, Genghis lo nombró oficial y lo renombró Jebe, por su puntería y su franqueza. Lo contraintuitivo: prefería el talento honesto de un enemigo a la mediocridad sumisa de un aliado.",
+          "casoId": "jebe-arquero"
+        },
+        {
+          "id": "cap-07-t05",
+          "texto": "Genghis practicó una tolerancia religiosa insólita para su época. En su imperio convivían musulmanes, cristianos, budistas, taoístas y chamanes, y eximió de impuestos a los líderes espirituales de todas las creencias. No lo movía la piedad, sino el cálculo: la libertad de culto reducía revueltas y le ganaba la colaboración de pueblos muy distintos. Horowitz lo lee como inclusión estratégica temprana. Al no exigir uniformidad ideológica, absorbía sociedades enteras sin desgastarse en guerras de religión."
+        },
+        {
+          "id": "cap-07-t06",
+          "texto": "Genghis no solo integraba personas, sino conocimientos. Los mongoles eran jinetes formidables pero no sabían tomar ciudades amuralladas, así que reclutó a ingenieros chinos y persas y aprendió de ellos el arte del asedio. Adoptó administradores extranjeros para gobernar y hasta tomó prestada la escritura uigur para dar forma escrita a su lengua. Lo contraintuitivo: la cultura ganadora no presume de saberlo todo. Reconoce lo que ignora y lo toma de quien lo domina, aunque sea un pueblo vencido.",
+          "casoId": "ingenieros-imperio"
+        },
+        {
+          "id": "cap-07-t07",
+          "texto": "Aunque premiaba integrar a enemigos, Genghis castigaba la traición incluso cuando le beneficiaba. Cuando algunos hombres entregaban a su propio señor derrotado esperando recompensa, él solía ejecutarlos: quien traiciona a uno traicionará a cualquiera. Con ese gesto enseñaba a todo su imperio que la lealtad era sagrada y valía más que una victoria fácil. Horowitz lo conecta con la fidelidad que exigía Toussaint. Las culturas fuertes premian la lealtad demostrada, no la conveniencia oportunista del momento."
+        },
+        {
+          "id": "cap-07-t08",
+          "texto": "El fondo del capítulo: la inclusión fue una ventaja competitiva, no un gesto moral. Al reclutar por mérito, tolerar todas las creencias y absorber el saber de cada cultura, Genghis dispuso de más talento, más ideas y más lealtad que cualquier rival encerrado en su propia casta. Horowitz traslada la idea a la empresa moderna: la organización que sabe integrar a personas distintas y aprender de ellas supera a la que solo confía en los suyos. La diversidad bien gestionada rinde."
+        },
+        {
+          "id": "cap-07-t09",
+          "texto": "Genghis Khan deja una enseñanza incómoda por venir de quien viene: la fuerza de una cultura puede medirse por su capacidad de incluir. No por abrir la puerta a cualquiera sin criterio, sino por saber captar el mejor talento venga de donde venga, exigirle lealtad y aprender de lo que trae. El conquistador entendió antes que nadie que un imperio de una sola tribu tiene techo, y que quien suma a los demás, en cambio, casi no lo tiene."
+        }
+      ],
+      "casos": [
+        {
+          "id": "jebe-arquero",
+          "titulo": "El arquero que mató su caballo",
+          "entradilla": "Genghis ascendió a un enemigo por su talento y su franqueza.",
+          "cuerpo": "Una de las historias que se cuentan sobre Genghis Khan ocurre en pleno campo de batalla, hacia el año 1201, durante las guerras por unificar las tribus de la estepa. Una flecha certera alcanzó y mató al caballo del propio Genghis. El disparo, hecho a distancia y en movimiento, era una proeza de puntería. El bando de Genghis terminó ganando la batalla y tomó prisioneros a los enemigos supervivientes.\n\nDespués, Genghis quiso saber quién había realizado aquel tiro extraordinario. Preguntó abiertamente, y uno de los cautivos dio un paso al frente y confesó que había sido él. Cualquiera esperaría que admitir haber estado a punto de matar al gran kan fuera una sentencia de muerte inmediata. El soldado lo asumió y respondió con la verdad de todos modos.\n\nGenghis hizo justo lo contrario de lo previsible. En lugar de ejecutarlo, lo incorporó a su ejército, lo ascendió a un puesto de mando y le puso el nombre de Jebe, que significa 'flecha' o 'arma'. Valoraba dos cosas por encima del rencor: la habilidad excepcional del arquero y su franqueza al reconocer lo que había hecho. Jebe llegaría a ser uno de sus mejores generales. El nombre original del arquero varía según la fuente, pero la anécdota es la que Horowitz usa como emblema.\n\nHorowitz la emplea para ilustrar que la inclusión de Genghis no era bondad, sino una estrategia fría y brillante. Estaba dispuesto a acoger el talento allí donde lo encontrara, incluso entre quienes acababan de intentar matarlo, siempre que fueran capaces y honestos. Mientras sus rivales confiaban solo en su propia casta, Genghis convertía a los mejores enemigos en sus mejores hombres. Esa disposición a sumar talento sin prejuicios fue una de las claves de su imperio."
+        },
+        {
+          "id": "ingenieros-imperio",
+          "titulo": "Aprender del conquistado",
+          "entradilla": "Cómo los mongoles tomaron ciudades que no sabían asediar.",
+          "cuerpo": "Los mongoles de Genghis Khan eran, sin discusión, los mejores jinetes y arqueros a caballo de su tiempo. En campo abierto resultaban casi invencibles. Pero tenían una debilidad seria: no sabían cómo tomar una ciudad amurallada. Su forma de guerra, basada en la velocidad y el movimiento, se estrellaba contra murallas de piedra que la caballería no podía atravesar.\n\nUn conquistador orgulloso habría insistido en sus métodos hasta agotarse. Genghis hizo otra cosa: aprendió de quienes sí sabían. A medida que sometía territorios en China y en el mundo persa, reclutaba a sus ingenieros y artesanos, los que dominaban las catapultas, las torres de asedio y las técnicas para derribar defensas. Los integraba en su maquinaria militar y absorbía su conocimiento hasta convertir a los mongoles en expertos también en ese tipo de guerra.\n\nLa misma lógica se extendía a todo lo demás. Para administrar un imperio inmenso adoptó a funcionarios extranjeros que sabían gobernar y llevar cuentas. Como su lengua carecía de escritura, tomó prestado el alfabeto uigur para poder poner sus leyes por escrito. Cada pueblo conquistado aportaba algo que el imperio incorporaba sin complejos.\n\nHorowitz subraya la humildad práctica que hay detrás de esta actitud. La cultura ganadora no es la que presume de saberlo todo, sino la que reconoce lo que no sabe y lo toma de quien lo domina. Trasladado a la empresa, significa contratar a personas que sepan lo que a ti te falta, aprender de otros sectores y no despreciar una buena idea por venir de fuera. Genghis construyó su imperio, en buena parte, sobre el talento y el conocimiento de aquellos a quienes había vencido."
+        }
+      ],
+      "examen": {
+        "preguntas": [
+          {
+            "q": "Según Horowitz, ¿cuál fue la ventaja decisiva de Genghis Khan?",
+            "opciones": [
+              "La crueldad, que compartía con muchos de su época",
+              "Su capacidad de integrar pueblos, talentos e ideas de todos los lugares que conquistaba",
+              "El tamaño de su caballería y nada más",
+              "Haber heredado un imperio ya formado"
+            ],
+            "correcta": 1,
+            "porque": "Su ventaja no fue la crueldad, sino la inclusión que unió tribus enfrentadas en una fuerza imparable."
+          },
+          {
+            "q": "¿Por qué ascendió Genghis al arquero que había matado su caballo?",
+            "opciones": [
+              "Por lástima",
+              "Porque era pariente suyo",
+              "Por su talento excepcional y su franqueza al confesar",
+              "Para humillar a su propio ejército"
+            ],
+            "correcta": 2,
+            "porque": "Prefería el talento honesto de un enemigo a la mediocridad sumisa de un aliado."
+          },
+          {
+            "q": "¿En qué consistía la meritocracia de Genghis?",
+            "opciones": [
+              "En repartir los cargos por linaje y nacimiento",
+              "En ascender por mérito y lealtad, no por la sangre",
+              "En elegir solo a miembros de su propia tribu",
+              "En vender los cargos al mejor postor"
+            ],
+            "correcta": 1,
+            "porque": "Ascendía a pastores y soldados rasos si demostraban capacidad, lo que le dio un ejército más competente."
+          },
+          {
+            "q": "La tolerancia religiosa y el reclutar ingenieros extranjeros respondían sobre todo a...",
+            "opciones": [
+              "Pura piedad y bondad personal",
+              "La presión de sus enemigos",
+              "Una moda pasajera de la época",
+              "Un cálculo estratégico: reducían revueltas y aportaban el conocimiento que le faltaba"
+            ],
+            "correcta": 3,
+            "porque": "La cultura ganadora reconoce lo que ignora y lo toma de quien lo domina, aunque sea un pueblo vencido."
+          }
+        ],
+        "reflexion": "Con tus palabras, explica por qué Horowitz presenta la inclusión como una ventaja competitiva y no como un gesto moral."
+      }
+    },
+    {
+      "id": "cap-08",
+      "numero": 8,
+      "titulo": "Diseña tu propia cultura",
+      "tesis": "No puedes copiar la cultura de otro; debes diseñar una que encaje con quién eres, con tu estrategia y con el mundo en que operas. Empieza por conductas concretas que reflejen tus prioridades y sostenlas hasta volverlas hábito.",
+      "tarjetas": [
+        {
+          "id": "cap-08-t01",
+          "texto": "Tras recorrer cuatro culturas históricas, Horowitz llega a la pregunta práctica: ¿cómo diseñas la tuya? Su primer consejo es tan sencillo como difícil: sé tú mismo. No puedes copiar la cultura de otra empresa como quien copia una receta, porque una cultura solo funciona si encaja con la personalidad de quien la lidera. Un fundador callado y analítico no puede imponer una cultura de arenga sin que suene falsa. La autenticidad no es un adorno; es un requisito."
+        },
+        {
+          "id": "cap-08-t02",
+          "texto": "Horowitz insiste en construir sobre tus fortalezas reales, no sobre las que admiras en otros. Él mismo, como fundador, aprendió que imitar el estilo de directivos que respetaba no le funcionaba; tenía que dirigir desde su propio carácter. Si eres exigente y directo, haz de eso una virtud cultural honesta en lugar de fingir calidez. Lo contraintuitivo: la gente detecta al instante la impostura, y una cultura que el líder no encarna se derrumba en la primera prueba seria.",
+          "casoId": "se-tu-mismo"
+        },
+        {
+          "id": "cap-08-t03",
+          "texto": "La cultura también debe servir a tu estrategia, no ir por libre. No existe una cultura buena en abstracto; existe la adecuada para lo que tu empresa necesita ganar. Si compites por precio, la frugalidad será central; si compites por innovación, tendrás que tolerar el error y el riesgo. Horowitz avisa contra copiar los valores de una empresa admirada cuya estrategia es opuesta a la tuya. Cada virtud debe justificar por qué te ayuda a vencer en tu terreno."
+        },
+        {
+          "id": "cap-08-t04",
+          "texto": "Otro consejo: no diluirse. Una lista de quince valores no la recuerda ni la usa nadie; equivale a no tener ninguno. Es mejor elegir unas pocas conductas que de verdad definan cómo quieres que se decida cuando tú no estás. Genghis apostó por el mérito y la lealtad; Toussaint, por la fidelidad y el honor. Horowitz recomienda concentrarse en los valores que marcan la diferencia en tu negocio y renunciar al resto, aunque suenen bien sobre el papel."
+        },
+        {
+          "id": "cap-08-t05",
+          "texto": "Para grabar un valor, Horowitz recurre otra vez a la regla de choque. En su propia firma de inversión impuso una norma llamativa: el socio que llegue tarde a una reunión con un emprendedor paga diez dólares por cada minuto de retraso. La cantidad no es lo importante; el mensaje sí. La regla comunica que en esa casa se respeta el tiempo de los fundadores por encima de todo. Una norma incómoda y memorable enseña la prioridad mejor que mil correos.",
+          "casoId": "multa-a16z"
+        },
+        {
+          "id": "cap-08-t06",
+          "texto": "Cada valor debe poder traducirse en una conducta observable. 'Nos importa el cliente' no significa nada; 'respondemos a cualquier queja en menos de un día' sí. La prueba, dice Horowitz, es preguntarse si el valor cambia alguna decisión concreta. Si dos personas razonables pueden invocarlo para justificar cosas opuestas, es demasiado vago. Los valores útiles se pueden verificar: puedes mirar la conducta de alguien y decir con claridad si lo cumplió o no."
+        },
+        {
+          "id": "cap-08-t07",
+          "texto": "Una cultura se instala en las rutinas, no en los discursos. Horowitz recomienda incrustar los valores en cómo contratas, promocionas, despides y celebras. Lo contraintuitivo: a quién asciendes envía el mensaje más claro sobre lo que valoras de verdad, más que cualquier charla. Los rituales, cómo empiezan las reuniones, cómo se dan las malas noticias, cómo se reconoce un logro, repiten el valor hasta volverlo hábito. Diseñar cultura es, en buena medida, diseñar esas rutinas."
+        },
+        {
+          "id": "cap-08-t08",
+          "texto": "Por último, la cultura no se termina nunca. No es un proyecto que se lanza y se olvida, sino un jardín que hay que atender. Cada persona nueva, cada crisis, cada éxito la pone a prueba y puede desviarla. Horowitz avisa a los fundadores de que tendrán que revisar y reforzar sus valores continuamente, sobre todo al crecer, cuando ya no conocen a cada empleado. Una cultura descuidada no se queda quieta: deriva hacia los peores hábitos que se toleran."
+        },
+        {
+          "id": "cap-08-t09",
+          "texto": "Diseñar tu cultura, en resumen, es elegir conscientemente unas pocas conductas que reflejen quién eres, sirvan a tu estrategia, se puedan verificar y se repitan hasta volverse instinto. No hay plantilla universal, y ese es el punto: la cultura que copias de otro nunca será la tuya. Horowitz cierra devolviendo la responsabilidad al lector. La cultura de tu empresa será, al final, el retrato fiel de lo que tú hagas y toleres cada día, te guste o no."
+        }
+      ],
+      "casos": [
+        {
+          "id": "se-tu-mismo",
+          "titulo": "No puedes copiar la cultura de otro",
+          "entradilla": "Por qué imitar el estilo de un líder admirado suele fracasar.",
+          "cuerpo": "Uno de los errores más comunes que ve Horowitz en los fundadores es intentar clonar la cultura de una empresa que admiran. Leen sobre los valores de Amazon, de Netflix o de Apple y tratan de trasplantarlos tal cual a su propia compañía, convencidos de que copiar la receta traerá los mismos resultados. Casi nunca funciona.\n\nEl motivo es que una cultura no es una lista de valores portátil, sino la expresión de quién es la persona que la lidera y de lo que su negocio concreto necesita. Los valores de Amazon encajan con la personalidad de su fundador y con una estrategia de costes bajos; imponérselos a una empresa con otro líder y otra estrategia produce algo falso, un disfraz que la gente detecta enseguida.\n\nHorowitz habla también desde su propia experiencia como emprendedor. Cuenta que, al principio, trató de dirigir imitando a los directivos que respetaba, adoptando gestos y estilos que no eran suyos. No le funcionó. Solo empezó a liderar bien cuando aceptó hacerlo desde su propio carácter, con sus fortalezas y sus asperezas reales, en lugar de fingir ser otro.\n\nDe ahí su consejo de partida para diseñar una cultura: sé tú mismo. Si eres directo y exigente, construye una cultura honesta alrededor de esa exigencia en vez de fingir una calidez que no sientes. Si eres reservado y analítico, no montes una cultura de arengas efusivas. La autenticidad no es un lujo moral, es una condición técnica: una cultura que el líder no encarna de verdad se desmorona en cuanto llega la primera situación difícil, porque nadie sigue un ejemplo que su propio autor no da."
+        },
+        {
+          "id": "multa-a16z",
+          "titulo": "Diez dólares por minuto",
+          "entradilla": "La multa por llegar tarde que resume una prioridad en la firma de Horowitz.",
+          "cuerpo": "Cuando Ben Horowitz y Marc Andreessen fundaron su firma de capital riesgo, Andreessen Horowitz, en 2009, tenían una convicción clara sobre cómo querían diferenciarse. En un sector donde muchos inversores tratan a los emprendedores con cierta displicencia, ellos querían construir una cultura de respeto absoluto hacia los fundadores. El problema, como siempre, era cómo convertir esa intención en conducta real y no en un eslogan más.\n\nLa solución fue una regla llamativa. Cualquier socio que llegara tarde a una reunión con un emprendedor tendría que pagar diez dólares por cada minuto de retraso. Si llegabas diez minutos tarde, aparecías con cien dólares de multa. La cifra concreta importaba poco frente al gesto: penalizar de forma tangible algo que en otras firmas se daba por normal, hacer esperar a un fundador.\n\nHorowitz explica que el valor de la norma es pedagógico, no recaudatorio. Es una regla de choque, como los escritorios de puerta de Amazon o la fidelidad que exigía Toussaint a sus oficiales. Resulta tan inusual que obliga a preguntarse por qué existe, y la respuesta transmite la prioridad de forma inolvidable: aquí el tiempo del emprendedor vale, y llegar tarde no es un descuido menor, sino una falta de respeto que cuesta dinero.\n\nEl mecanismo enseña algo más amplio sobre el diseño cultural. Podrían haber colgado un cartel que dijera 'respetamos a los fundadores' y no habría cambiado nada. En cambio, una norma incómoda, aplicada a los propios socios de más rango, comunica el valor con una fuerza que ningún discurso alcanza. La cultura, una vez más, se construye con lo que haces cumplir, no con lo que declaras admirar."
+        }
+      ],
+      "examen": {
+        "preguntas": [
+          {
+            "q": "¿Cuál es el primer consejo de Horowitz para diseñar tu cultura?",
+            "opciones": [
+              "Copiar la cultura de una empresa admirada",
+              "Sé tú mismo: una cultura solo funciona si encaja con la personalidad de quien la lidera",
+              "Tener quince valores para cubrir todas las situaciones",
+              "Imitar el estilo de los directivos que respetas"
+            ],
+            "correcta": 1,
+            "porque": "La gente detecta la impostura, y una cultura que el líder no encarna se derrumba en la primera prueba seria."
+          },
+          {
+            "q": "¿Qué comunica la multa de diez dólares por minuto en la firma de Horowitz?",
+            "opciones": [
+              "Que la firma necesita recaudar dinero",
+              "Que sus socios suelen ser impuntuales",
+              "Que en esa casa se respeta el tiempo de los emprendedores por encima de todo",
+              "Que las reuniones no tienen importancia"
+            ],
+            "correcta": 2,
+            "porque": "La cantidad da igual; es una regla de choque que graba una prioridad de forma memorable."
+          },
+          {
+            "q": "¿Qué envía el mensaje más claro sobre lo que valoras de verdad?",
+            "opciones": [
+              "Las charlas sobre valores",
+              "A quién asciendes",
+              "El manual de la empresa",
+              "El discurso anual del fundador"
+            ],
+            "correcta": 1,
+            "porque": "La cultura se instala en las rutinas de contratar, promocionar, despedir y celebrar, no en los discursos."
+          },
+          {
+            "q": "¿Por qué desaconseja Horowitz una lista de quince valores?",
+            "opciones": [
+              "Porque es cara de imprimir",
+              "Porque suena poco ambiciosa",
+              "Porque a la competencia le gusta",
+              "Porque nadie la recuerda ni la usa, y eso equivale a no tener ninguno"
+            ],
+            "correcta": 3,
+            "porque": "Conviene concentrarse en las pocas conductas que de verdad definen cómo se decide cuando el líder no está."
+          }
+        ],
+        "reflexion": "Explica con tus palabras por qué no se puede copiar la cultura de otra empresa como si fuera una receta."
+      }
+    },
+    {
+      "id": "cap-09",
+      "numero": 9,
+      "titulo": "Casos límite y objetos de borde",
+      "tesis": "La cultura se revela en los casos difíciles y ambiguos, no en los fáciles. Las acciones dramáticas y las decisiones límite enseñan a toda la organización qué es realmente innegociable, y cualquier virtud llevada al extremo se convierte en vicio.",
+      "tarjetas": [
+        {
+          "id": "cap-09-t01",
+          "texto": "Horowitz dedica un capítulo a lo que llama casos límite: las situaciones raras, difíciles y ambiguas donde no está claro qué hacer. Su tesis: ahí, y no en las decisiones fáciles, se define de verdad una cultura. Cualquiera respeta sus valores cuando cumplirlos no cuesta nada. La prueba llega cuando respetarlos implica perder dinero, prescindir de un empleado brillante o renunciar a una venta. Lo que decides en esos momentos enseña a todos qué es realmente innegociable."
+        },
+        {
+          "id": "cap-09-t02",
+          "texto": "Introduce también la idea de objeto lección: una acción tan visible y contundente que graba un principio en la memoria colectiva. No es un discurso, es un hecho ejemplar. Cuando un líder toma una decisión dramática y coherente con sus valores en un caso difícil, esa historia se cuenta y se recuerda durante años. Una sola acción bien elegida enseña más sobre la cultura que un año entero de charlas y presentaciones sobre valores."
+        },
+        {
+          "id": "cap-09-t03",
+          "texto": "El caso límite más revelador, dice Horowitz, es qué haces con la estrella que da grandes resultados pero pisotea tus valores. Todos los ojos están puestos ahí. Si la toleras porque factura, tu gente aprende que los valores se doblegan ante los números y que el talento compra impunidad. Si actúas, aunque duela perderla, envías el mensaje contrario con enorme fuerza. Prescindir de un empleado excelente por violar la cultura es uno de los objetos lección más potentes que existen.",
+          "casoId": "estrella-toxica"
+        },
+        {
+          "id": "cap-09-t04",
+          "texto": "Otro tipo de objeto lección es el gesto que elimina la vuelta atrás. La historia clásica es la de Hernán Cortés, que en 1519, al llegar a México, inutilizó sus propias naves para que sus hombres entendieran que no había retirada: o triunfaban o morían allí. Al margen del juicio sobre la conquista, la maniobra ilustra cómo una acción irreversible comunica un compromiso total. Un líder puede usar gestos así, menos brutales, para dejar claro que no hay plan B.",
+          "casoId": "cortes-naves"
+        },
+        {
+          "id": "cap-09-t05",
+          "texto": "Horowitz advierte de un peligro sutil: cualquier virtud llevada al extremo se convierte en vicio. La ambición sin límite se vuelve imprudencia; la lealtad absoluta, encubrimiento; la franqueza total, crueldad. Lo contraintuitivo: una cultura que optimiza un solo valor hasta el extremo termina rompiéndose por otro lado. Por eso los casos límite importan tanto: obligan a equilibrar virtudes que chocan. Diseñar cultura no es maximizar un principio, sino saber dónde parar antes de que la fortaleza se vuelva defecto."
+        },
+        {
+          "id": "cap-09-t06",
+          "texto": "El ejemplo que suele citarse es Uber. Su cultura premiaba la agresividad, la iniciativa sin permiso y la voluntad de ganar a cualquier precio. Esos valores ayudaron a la empresa a crecer a una velocidad brutal, pero llevados al extremo produjeron abusos, escándalos y una crisis reputacional grave que costó el puesto a su consejero delegado en 2017. No es que los valores fueran malos en sí; es que, sin contrapesos, se desbordaron y se volvieron contra su propia empresa."
+        },
+        {
+          "id": "cap-09-t07",
+          "texto": "Entre los dilemas límite, Horowitz aborda uno espinoso: ¿es aceptable mentir alguna vez? Su respuesta matizada: la honestidad debe ser la norma, porque una cultura donde se tolera la mentira se pudre rápido, pero reconoce que existen zonas grises reales. Lo importante es tener claro de antemano dónde está la línea que no se cruza. Dejar esas fronteras sin definir es peligroso: en el caso difícil, cada uno improvisará la suya, y la cultura se disolverá en excepciones."
+        },
+        {
+          "id": "cap-09-t08",
+          "texto": "La clave en todos estos casos es la coherencia. Un valor que se respeta en lo fácil y se abandona en lo difícil no es un valor, es una preferencia cómoda. La gente observa con lupa cómo resuelves las excepciones, porque ahí ve tus prioridades sin maquillaje. Horowitz recomienda anticipar los casos límite típicos de tu negocio y decidir de antemano cómo actuarás, para no improvisar bajo presión, que es cuando peor se decide y más se traiciona uno."
+        },
+        {
+          "id": "cap-09-t09",
+          "texto": "El mensaje del capítulo: la cultura vive en los bordes. Se define por lo que haces cuando cumplir tus valores cuesta caro, por cómo tratas a la estrella problemática, por dónde pones el límite de lo innegociable. Las acciones dramáticas y coherentes en esos momentos enseñan más que cualquier manual. Y el peligro no está solo en no tener valores, sino en llevar uno al extremo hasta convertirlo en vicio. La madurez cultural está en el equilibrio y la coherencia."
+        }
+      ],
+      "casos": [
+        {
+          "id": "estrella-toxica",
+          "titulo": "La estrella que había que despedir",
+          "entradilla": "Qué haces con quien factura mucho y viola tus valores.",
+          "cuerpo": "Casi todas las empresas presumen de sus valores hasta que aparece el caso que de verdad los pone a prueba: un empleado que produce resultados espectaculares mientras viola sistemáticamente la cultura. Es el mejor vendedor, el ingeniero más brillante o el directivo que más ingresos trae, y a la vez maltrata a sus compañeros, miente o pisotea las reglas que la empresa dice defender. Horowitz considera este el caso límite más revelador de todos.\n\nLa razón es que toda la organización está mirando. Cuando la gente ve que ese individuo sigue premiado y ascendido a pesar de su conducta, aprende una lección inequívoca: los valores son negociables si traes suficiente dinero, y el talento compra impunidad. A partir de ahí, cualquier discurso sobre la cultura suena a farsa, porque los hechos dicen lo contrario. Los mejores empleados, los que respetaban las reglas, empiezan a preguntarse por qué molestarse.\n\nActuar tiene un efecto igual de potente en dirección opuesta. Cuando un líder prescinde de una estrella por violar la cultura, asumiendo el coste real de perder su rendimiento, envía el mensaje más creíble posible: aquí los valores pesan más que los números. Esa decisión duele, y precisamente porque duele resulta convincente. Nadie sacrifica algo valioso por un principio en el que no cree.\n\nHorowitz lo describe como uno de los objetos lección más eficaces que existen. Una sola decisión de este tipo, contada y recordada durante años, enseña a la plantilla dónde está la línea con más fuerza que cualquier taller. La cultura se define en el momento en que cumplirla cuesta caro, y despedir a quien más factura es una de las formas más caras, y más elocuentes, de demostrarla."
+        },
+        {
+          "id": "cortes-naves",
+          "titulo": "Quemar las naves",
+          "entradilla": "Un gesto irreversible que elimina la opción de rendirse.",
+          "cuerpo": "Cuando Hernán Cortés desembarcó en la costa de México, en 1519, sabía que se enfrentaba a una empresa desesperada: un puñado de hombres frente a un imperio inmenso. Muchos de sus soldados dudaban y algunos preferían dar media vuelta antes que internarse en territorio hostil. Para cortar esa tentación de raíz, Cortés tomó una decisión extraordinaria: inutilizó sus propias naves, las hundió y varó en la playa, dejando a la expedición sin forma de regresar. La imagen popular de que 'quemó las naves' es, en rigor, un mito posterior; lo que hizo fue barrenarlas.\n\nEl gesto era brutal y calculado a la vez. Al eliminar físicamente la posibilidad de retirada, obligaba a todos a comprometerse por completo con la misión. Ya no había un plan B al que aferrarse en el primer momento de miedo; solo quedaba seguir adelante. La energía que se habría gastado en dudar se volcó en avanzar.\n\nHorowitz no trae la anécdota para admirar la conquista, un episodio de enorme violencia histórica, sino para ilustrar el poder de lo que llama un objeto lección. Una acción irreversible y visible comunica un compromiso con una claridad que ningún discurso alcanza. Los hombres de Cortés no necesitaron que les explicara cuánto creía en la misión; lo entendieron viendo que ya no había barcos.\n\nLa lección para un líder es que ciertos gestos, mucho menos drásticos que este, comunican determinación mejor que mil palabras. Renunciar públicamente a una alternativa cómoda, cerrar una puerta de salida, apostar de forma visible por un rumbo, deja claro al equipo que no hay marcha atrás. La cultura se refuerza cuando el líder demuestra con hechos irreversibles aquello en lo que dice creer, en vez de limitarse a enunciarlo."
+        }
+      ],
+      "examen": {
+        "preguntas": [
+          {
+            "q": "¿Dónde se define de verdad una cultura, según Horowitz?",
+            "opciones": [
+              "En las decisiones fáciles, donde cumplir no cuesta nada",
+              "En los casos límite, cuando respetar los valores cuesta caro",
+              "En el manual de la empresa",
+              "En la reunión anual de valores"
+            ],
+            "correcta": 1,
+            "porque": "Cualquiera respeta sus valores cuando no cuesta nada; la prueba llega cuando implica perder algo."
+          },
+          {
+            "q": "¿Cuál es el caso límite más revelador?",
+            "opciones": [
+              "Contratar a un becario nuevo",
+              "Elegir el color de la oficina",
+              "Qué haces con la estrella que da grandes resultados pero pisotea tus valores",
+              "Fijar el horario de entrada"
+            ],
+            "correcta": 2,
+            "porque": "Si toleras a esa estrella porque factura, tu gente aprende que el talento compra impunidad."
+          },
+          {
+            "q": "¿Qué ilustra el gesto de Cortés de inutilizar sus naves en 1519?",
+            "opciones": [
+              "Que conviene tener siempre un plan B",
+              "Cómo una acción irreversible y visible comunica un compromiso total",
+              "Que hay que admirar la conquista",
+              "Que la retirada suele ser la mejor opción"
+            ],
+            "correcta": 1,
+            "porque": "Un objeto lección irreversible comunica determinación mejor que cualquier discurso."
+          },
+          {
+            "q": "Según el capítulo, cualquier virtud llevada al extremo...",
+            "opciones": [
+              "Se vuelve aún más valiosa",
+              "No cambia nada",
+              "Garantiza el éxito de la empresa",
+              "Se convierte en vicio"
+            ],
+            "correcta": 3,
+            "porque": "Una cultura que optimiza un solo valor hasta el extremo termina rompiéndose por otro lado."
+          }
+        ],
+        "reflexion": "Con tus palabras, explica por qué Horowitz dice que la cultura vive en los bordes y no en lo fácil."
+      }
+    },
+    {
+      "id": "cap-10",
+      "numero": 10,
+      "titulo": "Rasgos y técnicas finales",
+      "tesis": "Ninguna cultura es perfecta; conviene elegir las pocas virtudes que definirán tu identidad y sostenerlas con técnicas concretas. La confianza, la honestidad y la lealtad bien entendida son cimientos que casi cualquier organización necesita.",
+      "tarjetas": [
+        {
+          "id": "cap-10-t01",
+          "texto": "En su tramo final, Horowitz recopila rasgos y técnicas sueltas y hace una advertencia realista: ninguna cultura es perfecta. Toda cultura potencia unas conductas a costa de otras, y cada fortaleza trae su sombra. Una empresa muy orientada al detalle será lenta; una muy rápida cometerá más errores. El objetivo no es una cultura sin defectos, sino una consciente de sus concesiones. Elegir tus virtudes es también aceptar los vicios que vienen de la mano de cada una."
+        },
+        {
+          "id": "cap-10-t02",
+          "texto": "Entre los rasgos que Horowitz considera cimiento está la confianza. Una organización donde la gente confía en la palabra de los demás se mueve mucho más rápido, porque no necesita verificarlo todo ni protegerse de todos. La confianza se construye con coherencia: cuando lo que dices y lo que haces coinciden una y otra vez, la gente deja de dudar. Es lenta de ganar y rápida de perder. Sin ella, cada interacción se llena de fricción, control y sospecha."
+        },
+        {
+          "id": "cap-10-t03",
+          "texto": "La honestidad ocupa un lugar central, sobre todo la capacidad de decir verdades incómodas. Horowitz valora las culturas donde se puede dar una mala noticia sin miedo a que maten al mensajero. Lo contraintuitivo: si castigas los problemas cuando salen a la luz, la gente aprende a esconderlos, y los problemas escondidos crecen hasta estallar. Una cultura de franqueza duele más a corto plazo, pero permite corregir a tiempo. La empresa que solo oye buenas noticias vuela ciega.",
+          "casoId": "verdad-dificil"
+        },
+        {
+          "id": "cap-10-t04",
+          "texto": "La lealtad es otra virtud potente, pero Horowitz la matiza. No se trata de encubrir a los tuyos ni de premiar la sumisión, como recordaba el ejemplo de Genghis. Es un compromiso recíproco: la empresa cuida a su gente y la gente responde con compromiso. La lealtad mal entendida se vuelve amiguismo y protección de incompetentes; bien entendida, crea el vínculo que sostiene a un equipo en los momentos duros. La clave está en distinguir la lealtad de la complicidad."
+        },
+        {
+          "id": "cap-10-t05",
+          "texto": "Horowitz repasa otros rasgos que una empresa puede elegir según su estrategia: el sentido de urgencia, la orientación al cliente o la disposición a asumir riesgos. Ninguno es obligatorio para todos; cada cual escoge los que su terreno exige. Lo importante es que cada rasgo se traduzca en conductas verificables. 'Tenemos urgencia' no significa nada hasta que se concreta en cómo respondéis a un problema del cliente o en qué plazos os imponéis de verdad."
+        },
+        {
+          "id": "cap-10-t06",
+          "texto": "El autor recuerda las técnicas que ha ido desgranando, porque son las herramientas del oficio. Reglas de choque que graban una prioridad. Predicar con el ejemplo, ya que el líder es el altavoz más ruidoso. Objetos lección: acciones dramáticas y coherentes que se recuerdan. Integrar talento de fuera sin diluir lo innegociable. Y decidir bien los casos límite, donde la cultura se define. Ninguna es mágica por separado; juntas y sostenidas en el tiempo, moldean una identidad."
+        },
+        {
+          "id": "cap-10-t07",
+          "texto": "Recogiendo la lección de Genghis, Horowitz defiende la inclusión como ventaja práctica, no como gesto. Una organización que integra a personas de orígenes distintos accede a más talento y más puntos de vista, y evita los puntos ciegos de un grupo homogéneo. Pero incluir bien no es solo contratar diverso; es lograr que esas personas puedan aportar de verdad dentro de una misma cultura de conducta. Diversidad de perspectivas, unidad de valores: esa combinación es la que rinde.",
+          "casoId": "inclusion-ventaja"
+        },
+        {
+          "id": "cap-10-t08",
+          "texto": "Un aviso que Horowitz repite hasta el final: la cultura no se termina jamás. Cada contratación la diluye un poco, cada crisis la tensa, cada etapa de crecimiento la pone a prueba. Lo que hoy funciona puede quedarse corto mañana, como le pasó a Facebook con su lema. El líder tiene que revisar, reforzar y a veces recalibrar sus valores de forma continua. Dejar la cultura en piloto automático equivale a verla derivar hacia los peores hábitos que se toleran."
+        },
+        {
+          "id": "cap-10-t09",
+          "texto": "El libro termina devolviendo la responsabilidad a quien manda. La cultura de una empresa no es un misterio ni un accidente: es el reflejo acumulado de lo que su líder hace, premia y tolera. Si no te gusta la cultura que tienes, mira primero tus propias conductas, porque son su origen. Horowitz no ofrece atajos ni fórmulas mágicas. Ofrece una responsabilidad incómoda y liberadora: puedes diseñar quién sois, un acto a la vez."
+        },
+        {
+          "id": "cap-10-t10",
+          "texto": "El título lo dice todo: lo que haces es quien eres. No lo que declaras, no lo que cuelgas en la pared, no lo que sientes en privado, sino lo que tu gente hace de verdad cuando nadie mira. Toussaint, los samuráis, Senghor y Genghis lo entendieron cada uno a su modo, en mundos separados por siglos. La cultura, al final, es un conjunto de actos repetidos hasta volverse identidad. Y esos actos, siempre, se pueden elegir."
+        }
+      ],
+      "casos": [
+        {
+          "id": "verdad-dificil",
+          "titulo": "Matar al mensajero",
+          "entradilla": "Por qué castigar las malas noticias vuelve ciega a una empresa.",
+          "cuerpo": "Una de las pruebas más fiables de la salud de una cultura, según Horowitz, es lo que le ocurre a quien trae malas noticias. En muchas empresas, el mensajero que avisa de un problema, un proyecto que se retrasa, un cliente enfadado, un error grave, acaba pagando el enfado del jefe como si fuera el causante y no el detector del problema. El resultado es predecible: la gente aprende rápido que informar de lo que va mal es peligroso.\n\nY lo que la gente aprende, lo aplica. En una cultura que castiga las malas noticias, los problemas no desaparecen; simplemente se ocultan. Se maquillan los informes, se retrasan las alarmas, se confía en que la cosa se arregle sola antes de que alguien tenga que confesarla. Mientras tanto, el problema escondido crece en silencio, hasta que estalla en un momento en que ya es mucho más caro o imposible de resolver.\n\nPor eso Horowitz valora tanto las culturas de franqueza, donde decir una verdad incómoda no solo se permite, sino que se agradece. Cuesta construirlas, porque exige que los líderes aguanten oír cosas que no quieren y reaccionen con calma en lugar de con castigo. Duele más a corto plazo: significa enfrentarse antes a la realidad.\n\nLa técnica concreta es sencilla de enunciar y difícil de sostener: premiar visiblemente a quien saca un problema a la luz, aunque la noticia sea mala y aunque implique reconocer un fallo propio. Cada vez que un líder agradece de verdad una verdad incómoda, enseña a toda la organización que ahí se puede ser honesto. Una empresa que se dice la verdad a sí misma puede arreglarse; la que solo oye buenas noticias vuela a ciegas."
+        },
+        {
+          "id": "inclusion-ventaja",
+          "titulo": "El punto ciego del grupo homogéneo",
+          "entradilla": "Por qué la inclusión rinde, más allá del gesto.",
+          "cuerpo": "Horowitz recoge de Genghis Khan una idea que traslada al presente: la inclusión no es principalmente una cuestión moral, sino una ventaja competitiva concreta. Un grupo homogéneo, formado por personas con el mismo origen, la misma formación y las mismas experiencias, tiende a compartir también los mismos puntos ciegos. Ve el mundo desde un único ángulo y da por obvias cosas que no lo son.\n\nUna organización que integra a personas distintas accede, en cambio, a más talento y a más perspectivas. Alguien con una trayectoria diferente detecta un riesgo que los demás no ven, entiende a un tipo de cliente que al resto se le escapa o propone una solución que a nadie del grupo original se le habría ocurrido. Genghis lo aprovechó reclutando ingenieros, administradores y soldados de todos los pueblos que conquistaba; una empresa lo aprovecha contratando fuera de su molde habitual.\n\nPero Horowitz añade un matiz importante. Incluir bien no consiste solo en contratar gente diversa y colocarla en la plantilla. Consiste en lograr que esas personas puedan aportar de verdad, que sus ideas lleguen a las decisiones y no se pierdan por el camino. Para eso hace falta una cultura de conducta común y clara, dentro de la cual convivan perspectivas muy distintas.\n\nLa fórmula que propone es diversidad de puntos de vista con unidad de valores. La primera aporta las ideas y los ángulos que evitan los puntos ciegos; la segunda proporciona el marco compartido que permite trabajar juntos sin desintegrarse. Una empresa que consigue ese equilibrio dispone de una ventaja que la organización cerrada sobre sí misma, por muy cohesionada que esté, no puede igualar. La inclusión, bien hecha, no es caridad: es inteligencia colectiva."
+        }
+      ],
+      "examen": {
+        "preguntas": [
+          {
+            "q": "¿Qué ocurre en una cultura que castiga a quien trae malas noticias?",
+            "opciones": [
+              "La gente resuelve los problemas más rápido",
+              "La gente aprende a esconder los problemas, que crecen hasta estallar",
+              "Mejora la honestidad general",
+              "No pasa nada relevante"
+            ],
+            "correcta": 1,
+            "porque": "La empresa que solo oye buenas noticias vuela ciega, porque los problemas ocultos crecen en silencio."
+          },
+          {
+            "q": "Según el capítulo, la confianza es...",
+            "opciones": [
+              "Rápida de ganar y lenta de perder",
+              "Irrelevante para la velocidad de la empresa",
+              "Lenta de ganar y rápida de perder, y se construye con coherencia",
+              "Un adorno sin efecto práctico"
+            ],
+            "correcta": 2,
+            "porque": "Cuando lo que dices y lo que haces coinciden una y otra vez, la gente deja de dudar."
+          },
+          {
+            "q": "¿En qué consiste la lealtad bien entendida?",
+            "opciones": [
+              "En encubrir a los tuyos y premiar la sumisión",
+              "En un compromiso recíproco entre empresa y gente, distinta de la complicidad",
+              "En proteger a los incompetentes",
+              "En obedecer sin cuestionar nada"
+            ],
+            "correcta": 1,
+            "porque": "La clave está en distinguir la lealtad del amiguismo y la protección de incompetentes."
+          },
+          {
+            "q": "¿Qué es, según el cierre del libro, la cultura de una empresa?",
+            "opciones": [
+              "Un misterio impredecible",
+              "Un accidente sin causa",
+              "Obra exclusiva del departamento de recursos humanos",
+              "El reflejo acumulado de lo que su líder hace, premia y tolera"
+            ],
+            "correcta": 3,
+            "porque": "Si no te gusta la cultura que tienes, el origen está en tus propias conductas."
+          }
+        ],
+        "reflexion": "Resume con tus palabras la idea del título: por qué lo que haces acaba siendo quien eres."
+      }
+    }
+  ]
+}
